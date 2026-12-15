@@ -14,6 +14,9 @@ Fonte desta ficha: KV "Diretrizes para redes sociais", abril de 2026 (`KV-diretr
 | Verde médio | #818D61 | apoio |
 | Branco | #FFFFFF | texto sobre verde, fundos |
 | Cinza claro | #F1F1F1 | fundos claros |
+| Oliva do logo | #4C4F1F | só no logo escuro |
+| Verde do logo | #9CA469 | só no logo |
+| Bege do logo | #F8F1E1 | só no logo claro |
 
 Combinações vistas no KV (a confirmar): texto #33402C sobre verde #93A16E e sobre #F1F1F1; texto branco sobre #33402C e sobre foto escurecida. Combinações proibidas: A PREENCHER.
 
@@ -26,7 +29,7 @@ Combinações vistas no KV (a confirmar): texto #33402C sobre verde #93A16E e so
 
 ## Logo e assinatura
 
-- Versões: assinatura "ESPAÇO mova mais, Pilates Clínico & Funcional", com curva de onda sobre o nome; versões em verde e em branco no KV. Arquivos do logo: pedir à cliente ou à agência (`identidade/logo/`)
+- Versões (vetor, em `identidade/logo/`): `logo-escuro-sobre-fundo-claro` (verde-oliva escuro #4C4F1F e verde #9CA469) e `logo-claro-sobre-fundo-escuro` (verde #9CA469 e bege #F8F1E1). Assinatura: "ESPAÇO mova mais, Pilates & Recovery", com curva de onda sobre o nome. Atenção: o KV de abril usa "Pilates Clínico & Funcional" na assinatura; a Thaís confirma qual vale
 - Onde entra no post: no KV, rodapé centralizado sobre foto ou canto superior esquerdo nos cards de pessoa
 - Assinatura dos posts: A PREENCHER (ex.: @ digitado na fonte de texto)
 - Tamanho mínimo e área de proteção: A PREENCHER
