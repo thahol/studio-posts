@@ -28,8 +28,8 @@ Este é o input da marca: o que ela é, para quem fala e como trabalha. A skill 
 | Perfis | Instagram: @espacomovamais · Site: studiomovamais.com.br (a confirmar, o KV traz outro domínio só da agência) · LinkedIn: nenhum |
 | Nicho | Pilates com fisioterapia e recovery, em São Paulo (assinatura do logo: "Pilates & Recovery"; o perfil ainda se descreve como Pilates Clínico e Funcional) |
 | Público (quem decide e quem influencia) | Hipóteses do documento de contexto, a confirmar: adultos que buscam mobilidade, fortalecimento e qualidade de vida; pessoas com dor ou em reabilitação; praticantes de atividade física que precisam de recuperação |
-| O que o público quer | A PREENCHER |
-| O que trava o público (dúvidas e objeções) | A PREENCHER (nos posts aparece o medo de se mexer por causa de lesão) |
+| O que o público quer | Voltar a se mexer sem dor e ter acompanhamento de verdade |
+| O que trava o público (dúvidas e objeções) | Medo de piorar a lesão; achar que Pilates é só para quem já é flexível |
 | Objetivo do perfil | Gerar avaliações agendadas pelo WhatsApp (perfil novo, 194 seguidores em 15/12/2026) |
 | Métrica que importa | Cliques no WhatsApp e salvamentos |
 | O que vende | Pilates individual, em dupla e em grupo; fisioterapia; musculação funcional orientada; recovery (bota de compressão, liberação miofascial, banheira de gelo). A confirmar com a cliente antes de usar em material comercial |
