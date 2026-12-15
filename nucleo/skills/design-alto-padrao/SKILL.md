@@ -199,4 +199,3 @@ Sem ninguém para responder:
 | `references/efeitos.md` | Etapas 3 e 4 |
 | `references/verificacao.md` | No fim de cada fase e etapa |
 | `nucleo/modelo/LEIA.md` | Os campos do conteúdo (capa-editorial, miolo-editorial, elementos, carrossel infinito) |
-| `nucleo/estilos-prontos/` | Quando a Thaís pedir um estilo pronto num post (vale só para aquele post) |
