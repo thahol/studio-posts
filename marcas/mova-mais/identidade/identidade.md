@@ -29,7 +29,7 @@ Combinações vistas no KV (a confirmar): texto #33402C sobre verde #93A16E e so
 
 ## Logo e assinatura
 
-- Versões (vetor, em `identidade/logo/`): `logo-escuro-sobre-fundo-claro` (verde-oliva escuro #4C4F1F e verde #9CA469) e `logo-claro-sobre-fundo-escuro` (verde #9CA469 e bege #F8F1E1). Assinatura: "ESPAÇO mova mais, Pilates & Recovery", com curva de onda sobre o nome. Atenção: o KV de abril usa "Pilates Clínico & Funcional" na assinatura; a Thaís confirma qual vale
+- Versões (vetor, em `identidade/logo/`): `logo-escuro-sobre-fundo-claro` (verde-oliva escuro #4C4F1F e verde #9CA469) e `logo-claro-sobre-fundo-escuro` (verde #9CA469 e bege #F8F1E1). Assinatura: "ESPAÇO mova mais, Pilates & Recovery", com curva de onda sobre o nome. Vale "Pilates & Recovery" (confirmado pela Thaís em 2026-12-15); o KV de abril, com "Pilates Clínico & Funcional", está desatualizado nesse ponto
 - Onde entra no post: no KV, rodapé centralizado sobre foto ou canto superior esquerdo nos cards de pessoa
 - Assinatura dos posts: A PREENCHER (ex.: @ digitado na fonte de texto)
 - Tamanho mínimo e área de proteção: A PREENCHER
