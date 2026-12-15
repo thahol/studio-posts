@@ -54,7 +54,8 @@ Topo A PREENCHER% · meio A PREENCHER% · fundo A PREENCHER%. No lote, cobrir as
 
 | Chamada | Quando | Texto padrão |
 | --- | --- | --- |
-| Agende sua avaliação | fundo de funil | A PREENCHER (a bio usa "Agende sua avaliação") |
+| Agende sua avaliação pelo WhatsApp | posts de serviço e de turma fixos | "Agende sua avaliação" (texto exato vem na copy aprovada) |
+| Salvar e compartilhar | posts educativos | A PREENCHER |
 
 ## Materiais grátis (só se a marca usa "Comenta PALAVRA")
 
