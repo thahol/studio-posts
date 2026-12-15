@@ -83,7 +83,7 @@ Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprova
 | Item | Valor |
 | --- | --- |
 | Foto de gente nas capas | sim, fotos reais da equipe e do espaço (em `design/referencias/eu/`); geração de imagem só com a foto da pessoa de referência |
-| Fotos do trabalho | A PREENCHER (em `design/imagens/`; a cliente fotografa com iPhone) |
+| Fotos do trabalho | Pasta do Drive da cliente (link a confirmar); copiar para `design/imagens/` ao usar. Sem foto boa para o contexto, gerar pelo Magnific (ambiente, fundo, detalhe; a cliente fotografa com iPhone) |
 | Elementos do estilo clássico do curso | nenhum |
 | Gerador de imagem | Magnific pelo conector (plano Free em 2026-12-15: 20 imagens grátis por dia, sem vídeo nem criação de projetos); Nano Banana só se houver chave no `.env` |
 | No automático, pode gerar imagem paga? | não |
@@ -96,6 +96,7 @@ Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprova
 
 ## Ritmo e histórico de decisões
 
+- 2026-12-15: as imagens vêm da pasta do Drive da cliente; quando não houver imagem boa para o contexto, a Thaís aprova gerar pelo Magnific.
 - 2026-12-15: formatos: carrossel e post único (a Thaís indica o formato em cada pedido); Reels em geral não entram. Ritmo por pedido, sem calendário fixo (os campos ritmo e dias_de_post do topo são só padrão do modelo).
 - 2026-12-15: o conteúdo chega com copy e legenda prontas (exceções avisadas pela Thaís).
 - 2026-12-15: a Thaís aprova o conteúdo fora do estúdio e envia já aprovado; o estúdio faz a arte a partir dele (sem pautas nem aprovação no quadro por enquanto).
