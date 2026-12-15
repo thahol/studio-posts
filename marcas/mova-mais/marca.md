@@ -34,7 +34,7 @@ Este é o input da marca: o que ela é, para quem fala e como trabalha. A skill 
 | Métrica que importa | Cliques no WhatsApp e salvamentos |
 | O que vende | Pilates individual, em dupla e em grupo; fisioterapia; musculação funcional orientada; recovery (bota de compressão, liberação miofascial, banheira de gelo). A confirmar com a cliente antes de usar em material comercial |
 | Oferta de entrada (a chamada principal) | "Agende sua avaliação" (da bio). As sócias não querem aula experimental grátis |
-| Quem fala | A PREENCHER (nos posts vistos a marca fala em terceira pessoa: "Na Mova Mais, o cuidado começa pela escuta") |
+| Quem fala | Terceira pessoa na maioria ("Na Mova Mais, o cuidado começa pela escuta"). Nos posts de equipe, "a gente". Tom acolhedor, técnico sem jargão |
 | Vocativo (como chama o público no 2º slide) | não usa |
 
 ## Pilares de conteúdo
