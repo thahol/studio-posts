@@ -19,7 +19,7 @@ slides_max: 8                    # o curso usa de 6 a 8
 
 # Ficha da marca: Espaço Mova Mais
 
-Este é o input da marca: o que ela é, para quem fala e como trabalha. A skill `nova-marca` preenche; a Thaís pode editar à vontade. Tudo o que ainda não se sabe fica "A PREENCHER" ou "a confirmar".
+Este é o input da marca: o que ela é, para quem fala e como trabalha. A skill `nova-marca` preenche; a Thaís pode editar à vontade. O que ainda não se sabe fica marcado como "a confirmar".
 
 ## Quem é
 
