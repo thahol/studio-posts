@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="120">
+<title>Painel de conteúdo</title>
+<style>
+  :root { --fundo:#F2F2F7; --coluna:#E9E9EF; --card:#FFF; --texto:#1C1C1E; --mudo:#6E6E73;
+    --c1:#8E8E93; --c2:#FF9500; --c3:#007AFF; --c4:#AF52DE; --c5:#34C759; }
+  * { box-sizing:border-box; } html,body { margin:0; }
+  body { background:var(--fundo); color:var(--texto); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+  header { padding:28px 24px 4px; }
+  .rotulo { font-size:13px; font-weight:600; color:var(--mudo); text-transform:uppercase; letter-spacing:.04em; }
+  h1 { font-size:34px; line-height:1.1; font-weight:700; letter-spacing:-.02em; margin:4px 0 0; }
+  .sub { color:var(--mudo); font-size:15px; margin-top:6px; }
+  .linha { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+  .pilula { display:inline-flex; align-items:center; gap:6px; background:var(--card); border-radius:999px; padding:6px 12px; font-size:13px; font-weight:500; box-shadow:0 1px 2px rgba(0,0,0,.06); border:0; cursor:default; color:inherit; font-family:inherit; }
+  button.pilula { cursor:pointer; } button.pilula.ativa { background:var(--texto); color:#fff; }
+  .ponto { width:8px; height:8px; border-radius:50%; flex:none; }
+  main { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(270px,1fr); gap:14px; padding:16px 24px 32px; overflow-x:auto; align-items:start; }
+  .coluna { background:var(--coluna); border-radius:20px; padding:10px; }
+  .coluna h2 { display:flex; align-items:center; gap:8px; font-size:15px; font-weight:600; margin:6px 6px 12px; }
+  .conta { margin-left:auto; font-size:12px; font-weight:600; color:var(--mudo); background:var(--card); border-radius:999px; padding:2px 9px; }
+  .card { background:var(--card); border-radius:16px; padding:14px; margin-bottom:10px; box-shadow:0 1px 2px rgba(0,0,0,.05),0 6px 16px rgba(0,0,0,.04); }
+  .card.prioridade { box-shadow:0 0 0 2px var(--c2),0 6px 16px rgba(0,0,0,.04); }
+  .card.precisa { box-shadow:0 0 0 2px #C4281C,0 6px 16px rgba(0,0,0,.04); }
+  .capa { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:10px; margin-bottom:10px; background:var(--fundo); }
+  .topo { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--mudo); }
+  .num { font-weight:700; color:var(--texto); }
+  .marca { font-weight:700; text-transform:uppercase; letter-spacing:.04em; font-size:11px; color:#3C0A6D; }
+  .titulo { font-size:15px; font-weight:600; line-height:1.3; margin:6px 0 4px; }
+  .gancho { font-size:13px; line-height:1.4; color:var(--mudo); margin:0; }
+  .etiquetas { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .etq { font-size:11px; font-weight:600; border-radius:999px; padding:3px 8px; background:var(--fundo); color:#3A3A3C; }
+  .etq.calor { background:#FFF0E0; color:#B25000; } .etq.palavra { background:#E8F1FF; color:#0040DD; }
+  .etq.ajuste, .etq.precisa { background:#FFE9E7; color:#C4281C; } .etq.pilar { background:#EFE7FA; color:#3C0A6D; }
+  details { margin-top:10px; font-size:13px; } summary { cursor:pointer; color:var(--c3); font-weight:500; }
+  details ol { margin:8px 0 0; padding-left:20px; } details li { margin:3px 0; }
+  .pasta { margin-top:8px; font:11px/1.4 ui-monospace,Consolas,monospace; color:var(--mudo); word-break:break-all; }
+  .vazio { text-align:center; color:var(--mudo); font-size:13px; padding:20px 8px; }
+  .alerta { margin:12px 24px 0; padding:10px 14px; border-radius:12px; background:#FFF4E5; color:#8A4B00; font-size:13px; line-height:1.5; }
+  footer { color:var(--mudo); font-size:12px; line-height:1.5; padding:0 24px 32px; max-width:820px; }
+  @media (max-width:720px) { main { grid-auto-flow:row; grid-auto-columns:auto; } h1 { font-size:28px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="rotulo">Estúdio de posts</div>
+  <h1>Painel de conteúdo</h1>
+  <div class="sub" id="sub"></div>
+  <div class="linha" id="filtro"></div>
+  <div class="linha" id="resumo"></div>
+</header>
+<div id="alertas"></div>
+<main id="quadro"></main>
+<footer>
+  As colunas são as pastas de <b>quadro/</b> de cada marca. Para aprovar: mova o arquivo do card para <b>3-aprovado-fazer-arte</b>
+  ou escreva no Claude <b>"aprovo o card 12 da idz"</b>. Esta página se recarrega a cada 2 minutos; quem a refaz é
+  <b>node nucleo/ferramentas/quadro.mjs</b> (o Claude roda depois de mexer em qualquer card).
+</footer>
+<script>
+const DADOS = {"multimarca":true,"atualizado":"2026-12-15 16:25","marcas":[{"marca":"mova-mais","nome":"Espaço Mova Mais","cards":[{"numero":1,"coluna":3,"arquivo":"quadro/3-aprovado-fazer-arte/2026-12-15-quando-o-cuidado-vira-medo.md","titulo":"Quando o cuidado vira medo","formato":"carrossel","canal":"instagram","pilar":"educativo","funil":"topo","calor":"","palavra":"","prioridade":true,"ajuste":false,"precisa":false,"criado":"2026-12-15","postar_em":"","postado_em":"","pasta":"posts/2026-12-15-quando-o-cuidado-vira-medo/","capa":"posts/2026-12-15-quando-o-cuidado-vira-medo/arte/01.png","gancho":"Há alguns anos, você teve uma crise de dor lombar [...] até hoje você evita carregar peso.","slides":[]}],"problemas":[],"proximo":2}]};
+const COLUNAS = [
+  { n:1, nome:'1. Ideias', cor:'var(--c1)' }, { n:2, nome:'2. Texto para aprovar', cor:'var(--c2)' },
+  { n:3, nome:'3. Aprovado, fazer arte', cor:'var(--c3)' }, { n:4, nome:'4. Pronto para postar', cor:'var(--c4)' },
+  { n:5, nome:'5. Postado', cor:'var(--c5)' },
+];
+const FORMATOS = { 'carrossel':'Carrossel', 'post-unico':'Post único', 'reels':'Reels', 'linkedin':'LinkedIn', 'documento':'Documento', 'so-foto':'Só foto' };
+const MAX_POSTADOS = 12;
+let filtro = 'todas';
+const esc = (t) => String(t == null ? '' : t).replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+const dataCurta = (iso) => { const p = String(iso || '').split(/[-\s]/); return p.length >= 3 ? p[2] + '/' + p[1] : ''; };
+function cardHTML(c) {
+  const e = [];
+  if (c.formato) e.push('<span class="etq">' + esc(FORMATOS[c.formato] || c.formato) + (c.canal ? ' · ' + esc(c.canal) : '') + '</span>');
+  if (c.pilar) e.push('<span class="etq pilar">' + esc(c.pilar) + (c.funil ? ' · ' + esc(c.funil) : '') + '</span>');
+  if (c.calor) e.push('<span class="etq calor">calor ' + esc(c.calor) + '</span>');
+  if (c.palavra) e.push('<span class="etq palavra">Comenta ' + esc(c.palavra) + '</span>');
+  if (c.precisa) e.push('<span class="etq precisa">precisa de você</span>');
+  else if (c.ajuste) e.push('<span class="etq ajuste">ajuste pedido</span>');
+  let quando = '';
+  if (c.postado_em) quando = 'postado ' + dataCurta(c.postado_em);
+  else if (c.postar_em) quando = 'postar ' + dataCurta(c.postar_em);
+  else if (c.criado) quando = 'criado ' + dataCurta(c.criado);
+  const slides = (c.slides || []).length ? '<details><summary>Ver slides</summary><ol>' + c.slides.map((s) => '<li>' + esc(s) + '</li>').join('') + '</ol></details>' : '';
+  return '<article class="card' + (c.precisa ? ' precisa' : c.prioridade ? ' prioridade' : '') + '">' +
+    (c.capa ? '<img class="capa" src="' + esc(c.raiz + c.capa) + '" alt="" loading="lazy">' : '') +
+    '<div class="topo">' + (DADOS.multimarca ? '<span class="marca">' + esc(c.nomeMarca) + '</span>' : '') +
+    '<span class="num">#' + esc(c.numero) + '</span>' + (quando ? '<span>· ' + esc(quando) + '</span>' : '') + '</div>' +
+    '<div class="titulo">' + esc(c.titulo) + '</div>' + (c.gancho ? '<p class="gancho">' + esc(c.gancho) + '</p>' : '') +
+    (e.length ? '<div class="etiquetas">' + e.join('') + '</div>' : '') + slides +
+    (c.pasta ? '<div class="pasta">' + esc((DADOS.multimarca ? 'marcas/' + c.marca + '/' : '') + c.pasta) + '</div>' : '') + '</article>';
+}
+function ordenar(lista, n) {
+  const l = lista.slice();
+  if (n === 1) return l.sort((a, b) => (b.prioridade ? 1 : 0) - (a.prioridade ? 1 : 0) || (Number(b.calor) || 0) - (Number(a.calor) || 0));
+  if (n === 5) return l.sort((a, b) => String(b.postado_em || b.criado).localeCompare(String(a.postado_em || a.criado))).slice(0, MAX_POSTADOS);
+  return l.sort((a, b) => String(a.postar_em || a.criado).localeCompare(String(b.postar_em || b.criado)));
+}
+function desenhar() {
+  const todas = DADOS.marcas.flatMap((m) => m.cards.map((c) => ({ ...c, marca: m.marca, nomeMarca: m.nome, raiz: DADOS.multimarca ? 'marcas/' + m.marca + '/' : '' })));
+  const cards = filtro === 'todas' ? todas : todas.filter((c) => c.marca === filtro);
+  document.getElementById('sub').textContent = 'Atualizado em ' + DADOS.atualizado;
+  const f = document.getElementById('filtro');
+  if (f) {
+    f.innerHTML = [['todas', 'Todas as marcas']].concat(DADOS.marcas.map((m) => [m.marca, m.nome])).map(([id, nome]) =>
+      '<button class="pilula' + (filtro === id ? ' ativa' : '') + '" data-id="' + esc(id) + '">' + esc(nome) + '</button>').join('');
+    f.querySelectorAll('button').forEach((b) => b.onclick = () => { filtro = b.dataset.id; try { localStorage.setItem('filtro', filtro); } catch (e) {} desenhar(); });
+  }
+  document.getElementById('resumo').innerHTML = COLUNAS.map((col) => '<span class="pilula"><span class="ponto" style="background:' + col.cor + '"></span>' +
+    esc(col.nome) + ': ' + cards.filter((c) => c.coluna === col.n).length + '</span>').join('');
+  const probs = DADOS.marcas.filter((m) => filtro === 'todas' || m.marca === filtro).flatMap((m) => m.problemas.map((p) => m.nome + ': ' + p));
+  document.getElementById('alertas').innerHTML = probs.length ? '<div class="alerta"><b>Conferir no quadro:</b><br>' + probs.map(esc).join('<br>') + '</div>' : '';
+  document.getElementById('quadro').innerHTML = COLUNAS.map((col) => {
+    const daColuna = cards.filter((c) => c.coluna === col.n), vis = ordenar(daColuna, col.n);
+    const corpo = vis.length ? vis.map(cardHTML).join('') : '<div class="vazio">Nada aqui por enquanto</div>';
+    const resto = daColuna.length - vis.length;
+    return '<section class="coluna"><h2><span class="ponto" style="background:' + col.cor + '"></span>' + esc(col.nome) +
+      '<span class="conta">' + daColuna.length + '</span></h2>' + corpo + (resto > 0 ? '<div class="vazio">e mais ' + resto + ' na pasta</div>' : '') + '</section>';
+  }).join('');
+}
+try { const salvo = localStorage.getItem('filtro'); if (salvo && DADOS.marcas.some((m) => m.marca === salvo)) filtro = salvo; } catch (e) {}
+desenhar();
+</script>
+</body>
+</html>

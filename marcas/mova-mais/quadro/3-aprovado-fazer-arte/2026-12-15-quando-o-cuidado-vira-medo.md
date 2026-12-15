@@ -1,0 +1,58 @@
+---
+numero: 1
+marca: mova-mais
+titulo: "Quando o cuidado vira medo"
+pilar: educativo
+funil: topo
+formato: carrossel
+canal: instagram
+objetivo: salvamento
+calor:
+chamada: "Salve para consultar depois e envie para quem precisa (não entra na arte: a copy aprovada não tem chamada)"
+palavra:
+material:
+prioridade: sim
+criado: 2026-12-15
+postar_em:
+aprovado_interno:
+arte_aprovada:
+trello:
+trello_lido:
+postado_em:
+link:
+origem: "Planejamento editorial dezembro 2026, item 01 (conteudos/2026-12-planejamento-editorial.md)"
+pasta: posts/2026-12-15-quando-o-cuidado-vira-medo/
+capa: posts/2026-12-15-quando-o-cuidado-vira-medo/arte/01.png
+---
+
+# Quando o cuidado vira medo
+
+**Gancho:** "Há alguns anos, você teve uma crise de dor lombar [...] até hoje você evita carregar peso."
+
+**Resumo:** Orientações dadas durante uma crise de dor não precisam ser mantidas para sempre; os movimentos evitados podem fazer parte do tratamento. Na voz da fisioterapeuta (Talyta).
+
+**Slides (copy aprovada, sem alteração):** o texto de cada página e a legenda estão em `conteudos/2026-12-planejamento-editorial.md`, item 01.
+1. Capa: a crise passou, mas até hoje você evita carregar peso.
+2. As outras orientações (coluna reta, evitar impacto, Pilates sem impacto) e "não precisam e nem devem ser mantidas".
+3. Reavaliar as orientações; movimentos evitados podem fazer parte do tratamento.
+4. Podemos trabalhar essas dificuldades durante a fisioterapia.
+
+## Arte
+
+- PNGs: `posts/2026-12-15-quando-o-cuidado-vira-medo/arte/01.png` a `04.png`; prévia `conferir/previa.png`; teste de estilo `conferir/teste-de-estilo.jpg`; conferência `conferir/conferencia.md` (0 erro).
+- **Tese:** adaptação feita para a crise não precisa virar regra para sempre.
+- **Capa-base:** ref-01 do KV (verde, frase leve + frase forte em serifa itálica, barra vertical, onda, logo embaixo).
+- **Referências olhadas:** ref-01 (estrutura e dupla leve e forte), ref-03 (fundo gelo e barra verde), ref-04 (caixa verde escura com sombra), ref-02 (fundo escuro e caixa verde de destaque).
+- **Sequência:** verde, gelo, escuro, verde (fecha onde abriu).
+- **Efeitos:** só a sombra da caixa escura (as referências têm). Sem grão, sem desfoque, sem brilho.
+- **Ficha provisória:** feita só do KV. O teste de estilo acusa "menos contraste que as referências" porque as referências têm foto real e esta capa é só tipografia. Decisão pendente: pôr uma foto do Drive na capa.
+- Fonte: Noto Serif no lugar da Droid Serif oficial (indisponível aqui).
+
+## Pedidos de ajuste
+
+(nenhum)
+
+## Histórico
+
+- 2026-12-15 16:20 · copy do item 01 recebida da Thaís (planejamento editorial, aprovada por ela) e card criado (coluna 3)
+- 2026-12-15 16:40 · arte feita pela skill design-alto-padrao com ficha provisória; aguardando olho da Thaís

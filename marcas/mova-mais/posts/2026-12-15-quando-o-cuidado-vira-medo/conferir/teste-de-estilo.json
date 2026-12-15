@@ -194,7 +194,7 @@
       "id": "contraste",
       "prioridade": 5,
       "nome": "Contraste geral",
-      "capa": 10.2,
+      "capa": 10.6,
       "referencias": [
         67.5,
         72.5,
@@ -210,8 +210,8 @@
       ],
       "mediana": 72.5,
       "status": "longe",
-      "distancia": 49.3,
-      "frase": "A capa tem menos contraste que as referências (capa 10,2; suas referências 67,5 a 72,5, sem a mais alta e a mais baixa)."
+      "distancia": 48.9,
+      "frase": "A capa tem menos contraste que as referências (capa 10,6; suas referências 67,5 a 72,5, sem a mais alta e a mais baixa)."
     },
     {
       "id": "paleta",
@@ -296,7 +296,7 @@
       "id": "margem_esquerda",
       "prioridade": 3,
       "nome": "Margem da esquerda do texto",
-      "capa": 8.5,
+      "capa": 10.1,
       "referencias": [
         9.9,
         12.3,
@@ -313,13 +313,13 @@
       "mediana": 10,
       "status": "bate",
       "distancia": 0,
-      "frase": "Margem da esquerda do texto: bate (capa 8,5%; suas referências 9,9% a 10,7%, sem a mais alta e a mais baixa)."
+      "frase": "Margem da esquerda do texto: bate (capa 10,1%; suas referências 9,9% a 10,7%, sem a mais alta e a mais baixa)."
     },
     {
       "id": "margem_direita",
       "prioridade": 4,
       "nome": "Margem da direita do texto",
-      "capa": 20.4,
+      "capa": 18.8,
       "referencias": [
         8.2,
         24.2,
@@ -336,7 +336,7 @@
       "mediana": 11.8,
       "status": "bate",
       "distancia": 0,
-      "frase": "Margem da direita do texto: bate (capa 20,4%; suas referências 8,2% a 24,2%, sem a mais alta e a mais baixa)."
+      "frase": "Margem da direita do texto: bate (capa 18,8%; suas referências 8,2% a 24,2%, sem a mais alta e a mais baixa)."
     },
     {
       "id": "niveis",
@@ -388,7 +388,7 @@
       "id": "grao",
       "prioridade": 4,
       "nome": "Grão",
-      "capa": 0.67,
+      "capa": 0.69,
       "referencias": [
         0.43,
         2.06,
