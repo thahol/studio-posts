@@ -55,7 +55,7 @@ Topo 50% (educativo e alcance) · meio 30% (serviços e confiança) · fundo 20%
 | Chamada | Quando | Texto padrão |
 | --- | --- | --- |
 | Agende sua avaliação pelo WhatsApp | posts de serviço e de turma fixos | "Agende sua avaliação" (texto exato vem na copy aprovada) |
-| Salvar e compartilhar | posts educativos | A PREENCHER |
+| Salvar e compartilhar | posts educativos | "Salve para consultar depois e envie para quem precisa" |
 
 ## Materiais grátis (só se a marca usa "Comenta PALAVRA")
 
@@ -71,7 +71,7 @@ Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprova
 - Sem promessa de cura, resultado garantido ou exagero promocional (documento de contexto)
 - Sem aula experimental grátis (decisão das sócias)
 - Não inventar preço, serviço, credencial ou resultado clínico; serviços só depois da confirmação da cliente
-- A PREENCHER: regras do conselho (CREFITO/CREF) para publicidade
+- Regras de publicidade (CREFITO/CREF): sem antes e depois, sem promessa de resultado, sem preço no post, sem aula grátis. O resto a Talyta confere antes de postar.
 
 ## Perfis de referência e concorrentes
 
