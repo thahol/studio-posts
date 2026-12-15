@@ -18,7 +18,7 @@ Fonte desta ficha: KV "Diretrizes para redes sociais", abril de 2026 (`KV-diretr
 | Verde do logo | #9CA469 | só no logo |
 | Bege do logo | #F8F1E1 | só no logo claro |
 
-Combinações vistas no KV (a confirmar): texto #33402C sobre verde #93A16E e sobre #F1F1F1; texto branco sobre #33402C e sobre foto escurecida. Combinações proibidas: A PREENCHER.
+Combinações vistas no KV (a confirmar): texto #33402C sobre verde #93A16E e sobre #F1F1F1; texto branco sobre #33402C e sobre foto escurecida. Combinações proibidas: texto branco sobre foto clara, texto verde claro (#93A16E) sobre branco em corpo pequeno.
 
 ## Tipografia
 
@@ -31,8 +31,8 @@ Combinações vistas no KV (a confirmar): texto #33402C sobre verde #93A16E e so
 
 - Versões (vetor, em `identidade/logo/`): `logo-escuro-sobre-fundo-claro` (verde-oliva escuro #4C4F1F e verde #9CA469) e `logo-claro-sobre-fundo-escuro` (verde #9CA469 e bege #F8F1E1). Assinatura: "ESPAÇO mova mais, Pilates & Recovery", com curva de onda sobre o nome. Vale "Pilates & Recovery" (confirmado pela Thaís em 2026-12-15); o KV de abril, com "Pilates Clínico & Funcional", está desatualizado nesse ponto
 - Onde entra no post: no KV, rodapé centralizado sobre foto ou canto superior esquerdo nos cards de pessoa
-- Assinatura dos posts: A PREENCHER (ex.: @ digitado na fonte de texto)
-- Tamanho mínimo e área de proteção: A PREENCHER
+- Assinatura dos posts: logo pequeno e @espacomovamais digitado na fonte de texto (proposta adotada pela Thaís em 2026-12-15, pode mudar)
+- Tamanho mínimo e área de proteção: a definir ao medir o logo no primeiro post; área de proteção livre em volta, no mínimo a altura do "E" do logo
 
 ## Elementos gráficos da marca
 
@@ -43,4 +43,4 @@ Combinações vistas no KV (a confirmar): texto #33402C sobre verde #93A16E e so
 
 ## Nunca
 
-- A PREENCHER (ex.: logo deformado, cor fora da paleta, sombra no logo)
+- Logo deformado, cor fora da paleta, sombra no logo, foto clara demais atrás de texto branco
