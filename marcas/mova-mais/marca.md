@@ -96,6 +96,7 @@ Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprova
 
 ## Ritmo e histórico de decisões
 
+- 2026-12-15: formatos: carrossel e post único (a Thaís indica o formato em cada pedido); Reels em geral não entram. Ritmo por pedido, sem calendário fixo (os campos ritmo e dias_de_post do topo são só padrão do modelo).
 - 2026-12-15: o conteúdo chega com copy e legenda prontas (exceções avisadas pela Thaís).
 - 2026-12-15: a Thaís aprova o conteúdo fora do estúdio e envia já aprovado; o estúdio faz a arte a partir dele (sem pautas nem aprovação no quadro por enquanto).
 - 2026-12-15: ficha criada a partir do KV de abril/2026 (agência), do documento de contexto e da grade pública do Instagram. Ativa: não, até fechar as perguntas.
