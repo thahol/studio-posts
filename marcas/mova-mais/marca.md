@@ -63,7 +63,7 @@ Topo A PREENCHER% · meio A PREENCHER% · fundo A PREENCHER%. No lote, cobrir as
 
 ## Formato de entrega do texto
 
-A PREENCHER (padrão: tese, gancho escolhido e os outros dois, slides com "Para a arte", legenda, chamada).
+Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprovadas; o estúdio só faz a arte. Exceções: ela avisa no pedido.
 
 ## Assuntos proibidos e regras do setor
 
@@ -95,5 +95,6 @@ A PREENCHER (padrão: tese, gancho escolhido e os outros dois, slides com "Para 
 
 ## Ritmo e histórico de decisões
 
+- 2026-12-15: o conteúdo chega com copy e legenda prontas (exceções avisadas pela Thaís).
 - 2026-12-15: a Thaís aprova o conteúdo fora do estúdio e envia já aprovado; o estúdio faz a arte a partir dele (sem pautas nem aprovação no quadro por enquanto).
 - 2026-12-15: ficha criada a partir do KV de abril/2026 (agência), do documento de contexto e da grade pública do Instagram. Ativa: não, até fechar as perguntas.
