@@ -1,0 +1,98 @@
+---
+nome: "Espaço Mova Mais"
+slug: mova-mais
+ativa: nao                       # sim = as tarefas agendadas processam esta marca
+tipo: cliente                    # idz | cliente
+aprovacao: a confirmar           # interna (a Thaís aprova) | cliente (a Thaís e depois o cliente)
+trello:                          # endereço do quadro "Posts · <marca>" (a skill nova-marca cria; regras em nucleo/TRELLO.md)
+canais: instagram                # instagram | linkedin | instagram, linkedin
+ritmo: lote-semanal              # diario | lote-semanal
+posts_por_semana: 3              # no lote-semanal
+posts_por_dia: 1                 # no diario
+dias_de_post: seg, qua, sex
+dia_do_lote: seg                 # no lote-semanal: o dia em que as pautas da semana são escritas
+radar_modo: misto                # noticias | misto | perene
+radar_frequencia: semanal        # diario | semanal
+formatos: carrossel, post-unico  # carrossel | post-unico | reels | linkedin
+slides_max: 8                    # o curso usa de 6 a 8
+---
+
+# Ficha da marca: Espaço Mova Mais
+
+Este é o input da marca: o que ela é, para quem fala e como trabalha. A skill `nova-marca` preenche; a Thaís pode editar à vontade. Tudo o que ainda não se sabe fica "A PREENCHER" ou "a confirmar".
+
+## Quem é
+
+| | |
+| --- | --- |
+| Perfis | Instagram: @espacomovamais · Site: studiomovamais.com.br (a confirmar, o KV traz outro domínio só da agência) · LinkedIn: nenhum |
+| Nicho | Pilates clínico e funcional com fisioterapia, em São Paulo (assinatura do logo: "Pilates Clínico & Funcional") |
+| Público (quem decide e quem influencia) | Hipóteses do documento de contexto, a confirmar: adultos que buscam mobilidade, fortalecimento e qualidade de vida; pessoas com dor ou em reabilitação; praticantes de atividade física que precisam de recuperação |
+| O que o público quer | A PREENCHER |
+| O que trava o público (dúvidas e objeções) | A PREENCHER (nos posts aparece o medo de se mexer por causa de lesão) |
+| Objetivo do perfil | A PREENCHER (perfil novo, 194 seguidores em 15/12/2026) |
+| Métrica que importa | A PREENCHER (ex.: salvamento e lead valem mais que curtida) |
+| O que vende | Pilates individual, em dupla e em grupo; fisioterapia; musculação funcional orientada; recovery (bota de compressão, liberação miofascial, banheira de gelo). A confirmar com a cliente antes de usar em material comercial |
+| Oferta de entrada (a chamada principal) | "Agende sua avaliação" (da bio). As sócias não querem aula experimental grátis |
+| Quem fala | A PREENCHER (nos posts vistos a marca fala em terceira pessoa: "Na Mova Mais, o cuidado começa pela escuta") |
+| Vocativo (como chama o público no 2º slide) | não usa |
+
+## Pilares de conteúdo
+
+| Pilar | Peso | O que entra | Exemplo de pauta |
+| --- | ---: | --- | --- |
+| Institucional (o que é, nosso jeito de cuidar) | A PREENCHER | KV de abril/2026 | "Por que não somos só um estúdio de pilates" |
+| Espaço | A PREENCHER | | "Detalhes que fazem diferença" |
+| Conexão (as sócias e o time) | A PREENCHER | | "Quem está por trás da Mova Mais" |
+| Serviços, dicas e depoimentos | A PREENCHER | | |
+
+## Funil
+
+Topo A PREENCHER% · meio A PREENCHER% · fundo A PREENCHER%. No lote, cobrir as três etapas; no máximo 1 post de oferta direta a cada 3.
+
+## Chamadas permitidas
+
+| Chamada | Quando | Texto padrão |
+| --- | --- | --- |
+| Agende sua avaliação | fundo de funil | A PREENCHER (a bio usa "Agende sua avaliação") |
+
+## Materiais grátis (só se a marca usa "Comenta PALAVRA")
+
+| Palavra | Material | Como entrega | Já existe? |
+| --- | --- | --- | --- |
+
+## Formato de entrega do texto
+
+A PREENCHER (padrão: tese, gancho escolhido e os outros dois, slides com "Para a arte", legenda, chamada).
+
+## Assuntos proibidos e regras do setor
+
+- Sem promessa de cura, resultado garantido ou exagero promocional (documento de contexto)
+- Sem aula experimental grátis (decisão das sócias)
+- Não inventar preço, serviço, credencial ou resultado clínico; serviços só depois da confirmação da cliente
+- A PREENCHER: regras do conselho (CREFITO/CREF) para publicidade
+
+## Perfis de referência e concorrentes
+
+| Perfil | Por quê | O que o Claude viu |
+| --- | --- | --- |
+
+## Design
+
+| Item | Valor |
+| --- | --- |
+| Foto de gente nas capas | sim, fotos reais da equipe e do espaço (em `design/referencias/eu/`); geração de imagem só com a foto da pessoa de referência |
+| Fotos do trabalho | A PREENCHER (em `design/imagens/`; a cliente fotografa com iPhone) |
+| Elementos do estilo clássico do curso | nenhum |
+| Gerador de imagem | ainda nenhum (Magnific pelo conector ou Nano Banana pela chave no `.env`) |
+| No automático, pode gerar imagem paga? | não |
+| Entrega vetor (PDF para o Illustrator) | não |
+| Recorte de fundo | `recortar` (grátis, no computador), quando instalado |
+
+## Números
+
+(a primeira leitura do Instagram e a revisão da semana preenchem: mediana de curtidas, comentários, salvamentos; formato que mais engaja)
+
+## Ritmo e histórico de decisões
+
+- 2026-12-15: ficha criada a partir do KV de abril/2026 (agência), do documento de contexto e da grade pública do Instagram. Ativa: não, até fechar as perguntas.
