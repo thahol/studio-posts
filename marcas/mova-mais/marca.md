@@ -96,6 +96,7 @@ Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprova
 
 ## Ritmo e histórico de decisões
 
+- 2026-12-15: o Drive da cliente (conectado) tem as pastas: FOTOS INSTITUCIONAIS, FOTOS MOVA MAIS, FOTOS ALUNOS e ALUNOS FAZENDO EXERCÍCIOS, ICE FLOW, RECOVERY DAY, BOTA DE COMPRESSÃO, LIBERAÇÃO MIOFASCIAL, INAUGURAÇÃO, DEPOIMENTOS DE ALUNOS, CRIATIVOS E POSTS TALYTA E RAQUEL, LOGOTIPO e DOCUMENTOS DO STUDIO, além de vídeos soltos. Fotos de alunos só com autorização (a confirmar).
 - 2026-12-15: as imagens vêm da pasta do Drive da cliente; quando não houver imagem boa para o contexto, a Thaís aprova gerar pelo Magnific.
 - 2026-12-15: formatos: carrossel e post único (a Thaís indica o formato em cada pedido); Reels em geral não entram. Ritmo por pedido, sem calendário fixo (os campos ritmo e dias_de_post do topo são só padrão do modelo).
 - 2026-12-15: o conteúdo chega com copy e legenda prontas (exceções avisadas pela Thaís).
