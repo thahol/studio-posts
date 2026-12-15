@@ -1,0 +1,434 @@
+{
+  "capa": "01.png",
+  "referencias": [
+    "ref-01-verde-foto.png",
+    "ref-02-foto-escura.png",
+    "ref-03-claro-palavra.png",
+    "ref-04-pessoa-raquel.png",
+    "ref-05-pessoa-talyta.png"
+  ],
+  "resumo": {
+    "bate": 11,
+    "perto": 0,
+    "longe": 1,
+    "nao_medi": 10
+  },
+  "ajustar_primeiro": [
+    "contraste"
+  ],
+  "itens": [
+    {
+      "id": "titulo_tamanho",
+      "prioridade": 1,
+      "nome": "Tamanho do título",
+      "capa": null,
+      "referencias": [
+        9.26,
+        6.02,
+        15.83,
+        9.54,
+        9.54
+      ],
+      "unid": "% da largura",
+      "status": "não medi",
+      "frase": "Tamanho do título: não medi (na capa). Olhe na folha."
+    },
+    {
+      "id": "titulo_largura",
+      "prioridade": 2,
+      "nome": "Largura do título",
+      "capa": null,
+      "referencias": [
+        29.5,
+        36.7,
+        65.4,
+        44.1,
+        40
+      ],
+      "unid": "%",
+      "status": "não medi",
+      "frase": "Largura do título: não medi (na capa). Olhe na folha."
+    },
+    {
+      "id": "titulo_altura_na_capa",
+      "prioridade": 1,
+      "nome": "Onde fica o título (de cima para baixo)",
+      "capa": null,
+      "referencias": [
+        71.3,
+        42.9,
+        25.6,
+        33.3,
+        33.3
+      ],
+      "unid": "%",
+      "status": "não medi",
+      "frase": "Onde fica o título (de cima para baixo): não medi (na capa). Olhe na folha."
+    },
+    {
+      "id": "titulo_lado",
+      "prioridade": 3,
+      "nome": "Onde fica o título (da esquerda para a direita)",
+      "capa": null,
+      "referencias": [
+        76.9,
+        30.6,
+        43.4,
+        31.7,
+        30.8
+      ],
+      "unid": "%",
+      "status": "não medi",
+      "frase": "Onde fica o título (da esquerda para a direita): não medi (na capa). Olhe na folha."
+    },
+    {
+      "id": "titulo_linhas",
+      "prioridade": 4,
+      "nome": "Linhas do título",
+      "capa": null,
+      "referencias": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "unid": "",
+      "status": "não medi",
+      "frase": "Linhas do título: não medi (na capa). Olhe na folha."
+    },
+    {
+      "id": "titulo_caixa",
+      "prioridade": 2,
+      "nome": "Caixa do título",
+      "capa": null,
+      "referencias": [
+        "baixa",
+        "baixa",
+        "baixa"
+      ],
+      "status": "não medi",
+      "frase": "Caixa do título: não medi. Olhe na folha."
+    },
+    {
+      "id": "titulo_italico",
+      "prioridade": 2,
+      "nome": "Itálico do título",
+      "capa": null,
+      "referencias": [
+        "não",
+        "sim",
+        "sim",
+        "sim",
+        "sim"
+      ],
+      "status": "não medi",
+      "frase": "Itálico do título: não medi. Olhe na folha."
+    },
+    {
+      "id": "titulo_peso",
+      "prioridade": 2,
+      "nome": "Peso da letra do título",
+      "capa": null,
+      "referencias": [
+        "pesada",
+        "seminegrito",
+        "seminegrito",
+        "seminegrito"
+      ],
+      "status": "não medi",
+      "frase": "Peso da letra do título: não medi. Olhe na folha."
+    },
+    {
+      "id": "titulo_traco",
+      "prioridade": 3,
+      "nome": "Contraste do traço do título",
+      "capa": null,
+      "referencias": [
+        "uniforme",
+        "médio",
+        "médio"
+      ],
+      "status": "não medi",
+      "frase": "Contraste do traço do título: não medi. Olhe na folha."
+    },
+    {
+      "id": "titulo_cor",
+      "prioridade": 3,
+      "nome": "Cor do título",
+      "capa": null,
+      "referencias": [
+        "#afac80",
+        "#ffffff",
+        "#6b6a47",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "status": "não medi",
+      "frase": "Cor do título: não medi. Olhe na folha."
+    },
+    {
+      "id": "tom",
+      "prioridade": 1,
+      "nome": "Tom (claro ou escuro)",
+      "capa": 56.8,
+      "referencias": [
+        52.5,
+        42.8,
+        77.4,
+        63.9,
+        57.1
+      ],
+      "unid": " de luz",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        52.5,
+        63.9
+      ],
+      "mediana": 57.1,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Tom (claro ou escuro): bate (capa 56,8 de luz; suas referências 52,5 de luz a 63,9 de luz, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "contraste",
+      "prioridade": 5,
+      "nome": "Contraste geral",
+      "capa": 10.2,
+      "referencias": [
+        67.5,
+        72.5,
+        87.8,
+        72.5,
+        55.3
+      ],
+      "unid": "",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        67.5,
+        72.5
+      ],
+      "mediana": 72.5,
+      "status": "longe",
+      "distancia": 49.3,
+      "frase": "A capa tem menos contraste que as referências (capa 10,2; suas referências 67,5 a 72,5, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "paleta",
+      "prioridade": 2,
+      "nome": "Paleta",
+      "capa": 100,
+      "referencias": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "unid": "%",
+      "cores_que_nao_estao_nas_referencias": [],
+      "status": "bate",
+      "frase": "Paleta: bate (100% da capa usa cores das referências; entre elas, de 100% a 100%)."
+    },
+    {
+      "id": "fundo",
+      "prioridade": 2,
+      "nome": "Cor de fundo",
+      "capa": "#8d9b6a",
+      "referencias": [
+        "#8d9a6b",
+        "#939293",
+        "#f1f1f1",
+        "#8d9a6b",
+        "#8d9a6b"
+      ],
+      "distancia": 0.003545878515161097,
+      "status": "bate",
+      "frase": "Cor de fundo: bate (#8d9b6a)."
+    },
+    {
+      "id": "margem_cima",
+      "prioridade": 3,
+      "nome": "Margem de cima do texto",
+      "capa": 23.7,
+      "referencias": [
+        28.1,
+        39,
+        14.9,
+        16.8,
+        16.8
+      ],
+      "unid": "%",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        16.8,
+        28.1
+      ],
+      "mediana": 16.8,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Margem de cima do texto: bate (capa 23,7%; suas referências 16,8% a 28,1%, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "margem_baixo",
+      "prioridade": 4,
+      "nome": "Margem de baixo do texto",
+      "capa": 5.6,
+      "referencias": [
+        4.3,
+        18.2,
+        4.3,
+        32.6,
+        31.1
+      ],
+      "unid": "%",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        4.3,
+        31.1
+      ],
+      "mediana": 18.2,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Margem de baixo do texto: bate (capa 5,6%; suas referências 4,3% a 31,1%, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "margem_esquerda",
+      "prioridade": 3,
+      "nome": "Margem da esquerda do texto",
+      "capa": 8.5,
+      "referencias": [
+        9.9,
+        12.3,
+        10.7,
+        9.7,
+        10
+      ],
+      "unid": "%",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        9.9,
+        10.7
+      ],
+      "mediana": 10,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Margem da esquerda do texto: bate (capa 8,5%; suas referências 9,9% a 10,7%, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "margem_direita",
+      "prioridade": 4,
+      "nome": "Margem da direita do texto",
+      "capa": 20.4,
+      "referencias": [
+        8.2,
+        24.2,
+        11.8,
+        7.9,
+        45.8
+      ],
+      "unid": "%",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        8.2,
+        24.2
+      ],
+      "mediana": 11.8,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Margem da direita do texto: bate (capa 20,4%; suas referências 8,2% a 24,2%, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "niveis",
+      "prioridade": 4,
+      "nome": "Níveis de tamanho de texto",
+      "capa": 2,
+      "referencias": [
+        3,
+        4,
+        2,
+        3,
+        2
+      ],
+      "unid": "",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        2,
+        3
+      ],
+      "mediana": 3,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Níveis de tamanho de texto: bate (capa 2,0; suas referências 2,0 a 3,0, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "micro",
+      "prioridade": 5,
+      "nome": "Micro textos",
+      "capa": 1,
+      "referencias": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "unid": "",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        0,
+        0
+      ],
+      "mediana": 0,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Micro textos: bate (capa 1,0; suas referências 0,0 a 0,0, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "grao",
+      "prioridade": 4,
+      "nome": "Grão",
+      "capa": 0.67,
+      "referencias": [
+        0.43,
+        2.06,
+        0,
+        0.48,
+        0.45
+      ],
+      "unid": "",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        0.43,
+        0.48
+      ],
+      "mediana": 0.45,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Grão: bate (capa 0,7; suas referências 0,4 a 0,5, sem a mais alta e a mais baixa)."
+    },
+    {
+      "id": "vinheta",
+      "prioridade": 5,
+      "nome": "Vinheta (bordas mais escuras)",
+      "capa": 2.1,
+      "referencias": [
+        8.9,
+        2,
+        0,
+        8.1,
+        7.6
+      ],
+      "unid": " pontos",
+      "faixa_sem_as_pontas": true,
+      "faixa": [
+        2,
+        8.1
+      ],
+      "mediana": 7.6,
+      "status": "bate",
+      "distancia": 0,
+      "frase": "Vinheta (bordas mais escuras): bate (capa 2,1 pontos; suas referências 2,0 pontos a 8,1 pontos, sem a mais alta e a mais baixa)."
+    }
+  ]
+}

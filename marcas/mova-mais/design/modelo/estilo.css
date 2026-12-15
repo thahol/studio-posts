@@ -1,107 +1,129 @@
-/* ESTILO DA PESSOA: a ficha de estilo em código (os tipos capa-editorial e miolo-editorial).
+/* ESTILO DO ESPAÇO MOVA MAIS: a ficha de estilo em código.
+   Versão PROVISÓRIA (2026-12-15): feita da identidade (KV de abril/2026) e das 5 peças de exemplo do KV
+   (estilo/referencias/ref-01 a ref-05). Falta medir o perfil do Instagram e confirmar com a Thaís.
 
-   Cada linha daqui é uma linha da ficha de estilo (estilo/visual.md, seção "A ficha em código"), medida nas
-   referências da pessoa: a fonte testada lado a lado, a cor tirada com o conta-gotas, a margem medida na grade.
-   A receita 07 reescreve este arquivo inteiro a partir da ficha. Os valores abaixo são neutros, de partida:
-   enquanto estiverem assim, a arte NÃO tem a cara da pessoa.
-
-   FONTES: a linha @import abaixo carrega as fontes do Google Fonts. O nome e os pesos (e o itálico, se usar)
-   precisam ser os mesmos das variáveis --ed-fonte-*. Se uma fonte não carregar, o exportar.mjs avisa
-   ("AVISO: a fonte ... não carregou") e o PNG sairia com outra letra: conserte antes de seguir.
-   Monte o endereço em fonts.google.com (escolha a fonte, os pesos e o itálico, "Get embed code") ou escreva:
-   family=Nome+Da+Fonte:ital,wght@0,400;0,700;1,400   (0 = normal, 1 = itálico; depois do vírgula, o peso)
-*/
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=block');
+   FONTES: Droid Serif (oficial) não existe nos pacotes disponíveis aqui; usamos a Noto Serif, sua sucessora
+   quase idêntica (mesmo desenho, mesma família do Google). Mulish é a oficial. Arquivos locais em fontes/. */
+@font-face { font-family: 'MM Serif'; font-weight: 400; font-style: normal; src: url('fontes/noto-serif-latin-400-normal.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Serif'; font-weight: 400; font-style: italic; src: url('fontes/noto-serif-latin-400-italic.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Serif'; font-weight: 700; font-style: normal; src: url('fontes/noto-serif-latin-700-normal.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Serif'; font-weight: 700; font-style: italic; src: url('fontes/noto-serif-latin-700-italic.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Serif'; font-weight: 800; font-style: normal; src: url('fontes/noto-serif-latin-800-normal.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Serif'; font-weight: 800; font-style: italic; src: url('fontes/noto-serif-latin-800-italic.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Sans'; font-weight: 400; font-style: normal; src: url('fontes/mulish-latin-400-normal.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Sans'; font-weight: 600; font-style: normal; src: url('fontes/mulish-latin-600-normal.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'MM Sans'; font-weight: 700; font-style: normal; src: url('fontes/mulish-latin-700-normal.woff2') format('woff2'); font-display: block; }
 
 :root {
-  /* --- Fundo ------------------------------------------------------------------------------ */
-  --ed-fundo: #ece8e3;           /* a cor do fundo (medida com o conta-gotas nas referências) */
-  --ed-fundo-luz: #f4f1ed;       /* o centro do fundo, onde a luz bate (igual a --ed-fundo = liso) */
-  --ed-fundo-borda: #e1dbd4;     /* a borda do fundo, onde a luz não chega (igual a --ed-fundo = liso) */
-  --ed-luz-x: 60%;               /* onde fica o centro da luz (da esquerda para a direita) */
-  --ed-luz-y: 35%;               /* onde fica o centro da luz (de cima para baixo) */
+  /* Fundo verde (o tom principal, como a ref-01): degradê suave de #93A16E para #818D61 */
+  --ed-fundo: #8c9a69;
+  --ed-fundo-luz: #93a16e;
+  --ed-fundo-borda: #818d61;
+  --ed-luz-x: 30%;
+  --ed-luz-y: 25%;
 
-  /* --- A palavra grande ---------------------------------------------------------------- */
-  --ed-fonte-palavra: 'Instrument Serif', serif; /* a fonte da palavra grande (a equivalente do Google Fonts) */
-  --ed-palavra-peso: 400;        /* 100 fina ... 400 normal ... 900 pesada */
-  --ed-palavra-estilo: normal;   /* italic ou normal */
-  --ed-palavra-caixa: none;      /* none (como escrito), uppercase (CAIXA ALTA) ou lowercase */
-  --ed-palavra-espaco: -0.02em;  /* espaço entre as letras (negativo = letras juntas) */
-  --ed-palavra-altura: 0.9;      /* altura da linha, quando a palavra tem duas linhas */
-  --ed-palavra-ajustes: normal;  /* font-variation-settings. Ex.: 'opsz' 30 (serifa de contraste alto na Bodoni
-                                    Moda), 'wdth' 75 (mais estreita), 'SOFT' 100. normal = nenhum */
-  --ed-palavra-cor: #1f1a17;     /* a cor da palavra */
-  --ed-palavra-cor-2: #1f1a17;   /* a cor do fim do degradê (igual a --ed-palavra-cor = sem degradê) */
-  --ed-palavra-degrade: 50%;     /* onde o degradê começa, da esquerda para a direita */
-  --ed-palavra-angulo: 90deg;    /* direção do degradê: 90deg = esquerda para a direita; 180deg = cima para baixo */
-  --ed-contorno: 2px #1f1a17;    /* só quando a palavra é só o contorno (contorno: '...' no conteúdo) */
-  --ed-palavra-sombra: none;     /* sombra da palavra: none, ou drop-shadow(12px 12px 0 #3b1f6e) (sombra dura
-                                    deslocada, de estilo divertido) ou drop-shadow(0 10px 30px rgba(0,0,0,.3)) */
+  --ed-fonte-palavra: 'MM Serif', serif;
+  --ed-palavra-peso: 700;
+  --ed-palavra-estilo: italic;
+  --ed-palavra-caixa: none;
+  --ed-palavra-espaco: -0.01em;
+  --ed-palavra-altura: 1.05;
+  --ed-palavra-ajustes: normal;
+  --ed-palavra-cor: #33402c;
+  --ed-palavra-cor-2: #33402c;
+  --ed-palavra-degrade: 50%;
+  --ed-palavra-angulo: 90deg;
+  --ed-contorno: 2px #ffffff;
+  --ed-palavra-sombra: none;
 
-  /* --- Textos de apoio (as frases acima e abaixo da palavra, o texto do miolo) ------------- */
-  --ed-fonte-texto: 'Outfit', sans-serif; /* a fonte dos textos */
-  --ed-apoio-tam: 38px;          /* tamanho das frases de apoio da capa */
-  --ed-texto-peso: 400;          /* peso do texto normal */
-  --ed-negrito-peso: 700;        /* peso da parte em negrito (<b>) */
-  --ed-texto-espaco: -0.01em;    /* espaço entre as letras do texto */
-  --ed-texto-caixa: none;        /* none ou uppercase */
-  --ed-tinta: #2b2420;           /* a cor do texto */
-  --ed-negrito-cor: var(--ed-tinta); /* a cor da parte em negrito (no texto do miolo) */
-  --ed-apoio-altura: 1.15;       /* altura da linha das frases de apoio */
-  --ed-apoio-cor-2: var(--ed-tinta); /* o fim do degradê das frases de apoio (igual a --ed-tinta = sem degradê) */
-  --ed-apoio-degrade: 50%;       /* onde o degradê das frases começa */
-  --ed-apoio-negrito-cor: transparent; /* o negrito das frases: transparent = a mesma cor (e degradê) da frase */
-  --ed-fonte-destaque: var(--ed-fonte-palavra); /* a palavra em <em> no meio do texto (destaque) */
-  --ed-destaque-estilo: italic;  /* o destaque em itálico ou normal */
+  --ed-fonte-texto: 'MM Sans', sans-serif;
+  --ed-apoio-tam: 38px;
+  --ed-texto-peso: 400;
+  --ed-negrito-peso: 700;
+  --ed-texto-espaco: 0;
+  --ed-texto-caixa: none;
+  --ed-tinta: #ffffff;
+  --ed-negrito-cor: #ffffff;
+  --ed-apoio-altura: 1.3;
+  --ed-apoio-cor-2: var(--ed-tinta);
+  --ed-apoio-degrade: 50%;
+  --ed-apoio-negrito-cor: transparent;
+  --ed-fonte-destaque: 'MM Serif', serif;
+  --ed-destaque-estilo: italic;
   --ed-destaque-cor: var(--ed-tinta);
 
-  /* --- Micro textos de revista (os cantos) e o nome espaçado ------------------------------ */
-  --ed-fonte-micro: var(--ed-fonte-texto);
-  --ed-micro-tam: 14px;          /* tamanho dos micro textos */
-  --ed-micro-altura: 1.45;       /* altura da linha dos micro textos de duas linhas */
-  --ed-micro-peso: 500;
+  --ed-fonte-micro: 'MM Sans', sans-serif;
+  --ed-micro-tam: 14px;
+  --ed-micro-altura: 1.45;
+  --ed-micro-peso: 600;
   --ed-micro-espaco: 0.02em;
-  --ed-micro-caixa: none;        /* none ou uppercase */
-  --ed-tinta-suave: #6f655e;     /* a cor dos micro textos e dos rótulos */
-  --ed-nome-tam: 15px;           /* o nome espaçado (micro com nome: true) */
-  --ed-nome-peso: 500;
-  --ed-nome-espaco: 0.42em;      /* o espaço largo entre as letras do nome */
+  --ed-micro-caixa: none;
+  --ed-tinta-suave: #dfe6cf;
+  --ed-nome-tam: 15px;
+  --ed-nome-peso: 600;
+  --ed-nome-espaco: 0.3em;
   --ed-nome-caixa: uppercase;
-  --ed-nome-desce: 8px;          /* desce o nome até o meio dos micro textos de duas linhas */
-  --ed-margem-x: 60px;           /* distância dos micro textos até a borda esquerda e direita */
-  --ed-margem-y: 56px;           /* distância dos micro textos até a borda de cima e de baixo */
+  --ed-nome-desce: 8px;
+  --ed-margem-x: 90px;
+  --ed-margem-y: 90px;
 
-  /* --- A marca tracejada (o quadrado que aponta um detalhe) e o rótulo ---------------------- */
-  --ed-marca-cor: rgba(43, 36, 32, 0.75);
-  --ed-marca-traco: 8 6;         /* tracejado: 8 px de traço e 6 de espaço ('none' = linha lisa) */
+  --ed-marca-cor: rgba(255, 255, 255, 0.75);
+  --ed-marca-traco: 8 6;
   --ed-rotulo-tam: 14px;
   --ed-rotulo-peso: 600;
   --ed-rotulo-espaco: 0.18em;
   --ed-rotulo-caixa: uppercase;
 
-  /* --- O slide de dentro (miolo-editorial) ------------------------------------------------ */
-  --ed-fonte-titulo: var(--ed-fonte-palavra); /* o título do miolo (no sistema da palavra grande) */
-  --ed-titulo-peso: var(--ed-palavra-peso);
-  --ed-titulo-estilo: normal;
+  --ed-fonte-titulo: 'MM Serif', serif;
+  --ed-titulo-peso: 700;
+  --ed-titulo-estilo: italic;
   --ed-titulo-caixa: none;
-  --ed-titulo-espaco: -0.02em;
-  --ed-titulo-tam: 84px;
-  --ed-titulo-cor: var(--ed-palavra-cor);
-  --ed-texto-tam: 32px;
-  --ed-lado: 110px;              /* margem dos lados no miolo */
-  --ed-divisor: rgba(43, 36, 32, 0.16); /* o fio entre os itens da lista ('transparent' = sem fio) */
-  --ed-num-cor: var(--ed-palavra-cor);  /* o número dos itens da lista (na fonte da palavra) */
+  --ed-titulo-espaco: -0.01em;
+  --ed-titulo-tam: 70px;
+  --ed-titulo-cor: #33402c;
+  --ed-texto-tam: 38px;
+  --ed-lado: 90px;
+  --ed-divisor: rgba(255, 255, 255, 0.25);
+  --ed-num-cor: #33402c;
 
-  /* --- Assunto e acabamento -------------------------------------------------------------- */
-  --ed-sombra: 0.22;             /* força da sombra suave do recorte (0 = sem sombra) */
-  --ed-grao: 0.07;               /* grão por cima de tudo, só na final (0 = sem grão) */
-  --ed-grao-modo: multiply;      /* multiply em fundo claro; soft-light ou overlay em fundo escuro */
-  --ed-meio-tom: 0;              /* meio-tom (pontinhos de impressão): 0 = sem; 0.03 = leve */
+  --ed-sombra: 0;
+  --ed-grao: 0;
+  --ed-grao-modo: soft-light;
+  --ed-meio-tom: 0;
+
+  /* cores da marca para as peças */
+  --mm-escuro: #33402c;
+  --mm-verde: #93a16e;
+  --mm-verde-claro: #a7b67f;
+  --mm-verde-medio: #818d61;
+  --mm-gelo: #f1f1f1;
 }
 
-/* TONS DE FUNDO (opcional): quando a marca usa mais de um fundo e alterna dentro do carrossel, cada fundo vira uma
-   classe aqui, e o slide escolhe com tom: '<nome>'. Troque no tom tudo o que precisa mudar para o texto se ler
-   (fundo claro pede texto escuro). Exemplo:
-   .slide.ed.tom-claro { --ed-fundo: #f3efe9; --ed-fundo-luz: #ffffff; --ed-fundo-borda: #f3efe9;
-     --ed-palavra-cor: #1f1a17; --ed-palavra-cor-2: #1f1a17; --ed-tinta: #1f1a17; --ed-titulo-cor: #1f1a17;
-     --ed-tinta-suave: #4a413b; --ed-destaque-cor: #8a3b12; --ed-divisor: rgba(31, 26, 23, 0.16); } */
+/* TONS DE FUNDO */
+.slide.ed.tom-claro {
+  --ed-fundo: #f1f1f1; --ed-fundo-luz: #f6f6f4; --ed-fundo-borda: #ececea;
+  --ed-palavra-cor: #33402c; --ed-tinta: #33402c; --ed-negrito-cor: #33402c; --ed-titulo-cor: #33402c;
+  --ed-tinta-suave: #5d6a4d; --ed-divisor: rgba(51, 64, 44, 0.18);
+}
+.slide.ed.tom-escuro {
+  --ed-fundo: #3d4a35; --ed-fundo-luz: #46533d; --ed-fundo-borda: #33402c;
+  --ed-palavra-cor: #ffffff; --ed-tinta: #ffffff; --ed-negrito-cor: #ffffff; --ed-titulo-cor: #ffffff;
+  --ed-tinta-suave: #c9d3b6; --ed-divisor: rgba(255, 255, 255, 0.22);
+}
+
+/* PEÇAS DA MARCA (usadas nos blocos dos conteúdos) */
+.mm-serif-leve { font-family: 'MM Serif', serif; font-style: italic; font-weight: 400; color: var(--mm-escuro); line-height: 1.2; }
+.mm-serif-forte { font-family: 'MM Serif', serif; font-style: italic; font-weight: 700; color: var(--mm-escuro); line-height: 1.12; }
+.mm-texto { font-family: 'MM Sans', sans-serif; font-weight: 400; color: #fff; line-height: 1.35; }
+.mm-texto b { font-weight: 700; }
+.mm-barra { border-left: 7px solid var(--mm-escuro); padding-left: 28px; }
+.mm-barra-clara { border-left: 7px solid var(--mm-verde); padding-left: 28px; }
+.mm-caixa-escura { background: var(--mm-escuro); border-radius: 6px; padding: 38px 44px; box-shadow: 0 14px 30px rgba(20, 28, 16, 0.28);
+  font-family: 'MM Serif', serif; color: #fff; line-height: 1.38; }
+.mm-caixa-escura b { font-weight: 700; }
+.mm-caixa-verde { background: var(--mm-verde); border-radius: 18px; padding: 26px 40px; font-family: 'MM Serif', serif; font-style: italic; color: #fff; line-height: 1.3; }
+.mm-caixa-verde b { font-weight: 700; }
+.mm-lista { list-style: none; margin: 0; padding: 0; }
+.mm-lista li { position: relative; padding-left: 38px; margin-bottom: 18px; }
+.mm-lista li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 14px; height: 14px; border-radius: 50%; background: var(--mm-verde-claro); }
+.mm-onda { position: absolute; inset: 0; pointer-events: none; }
