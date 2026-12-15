@@ -48,7 +48,7 @@ Este é o input da marca: o que ela é, para quem fala e como trabalha. A skill 
 
 ## Funil
 
-Topo A PREENCHER% · meio A PREENCHER% · fundo A PREENCHER%. No lote, cobrir as três etapas; no máximo 1 post de oferta direta a cada 3.
+Topo 50% (educativo e alcance) · meio 30% (serviços e confiança) · fundo 20% (agende sua avaliação). No lote, cobrir as três etapas; no máximo 1 post de oferta direta a cada 3.
 
 ## Chamadas permitidas
 
