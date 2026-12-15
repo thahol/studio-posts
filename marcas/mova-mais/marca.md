@@ -85,7 +85,7 @@ Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprova
 | Foto de gente nas capas | sim, fotos reais da equipe e do espaço (em `design/referencias/eu/`); geração de imagem só com a foto da pessoa de referência |
 | Fotos do trabalho | A PREENCHER (em `design/imagens/`; a cliente fotografa com iPhone) |
 | Elementos do estilo clássico do curso | nenhum |
-| Gerador de imagem | ainda nenhum (Magnific pelo conector ou Nano Banana pela chave no `.env`) |
+| Gerador de imagem | Magnific pelo conector (plano Free em 2026-12-15: 20 imagens grátis por dia, sem vídeo nem criação de projetos); Nano Banana só se houver chave no `.env` |
 | No automático, pode gerar imagem paga? | não |
 | Entrega vetor (PDF para o Illustrator) | não |
 | Recorte de fundo | `recortar` (grátis, no computador), quando instalado |
