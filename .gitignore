@@ -1,0 +1,6 @@
+node_modules/
+.env
+nucleo/ferramentas/modelos/
+desktop.ini
+*.zip
+package-lock.json

@@ -1,0 +1,3 @@
+# Chaves do estudio de posts (uma vez so, para todas as marcas).
+# NUNCA compartilhe este arquivo, nem em print.
+# A chave do Nano Banana (Google) entra aqui, se um dia for usada: GEMINI_API_KEY=
