@@ -41,10 +41,10 @@ Este é o input da marca: o que ela é, para quem fala e como trabalha. A skill 
 
 | Pilar | Peso | O que entra | Exemplo de pauta |
 | --- | ---: | --- | --- |
-| Institucional (o que é, nosso jeito de cuidar) | A PREENCHER | KV de abril/2026 | "Por que não somos só um estúdio de pilates" |
-| Espaço | A PREENCHER | | "Detalhes que fazem diferença" |
-| Conexão (as sócias e o time) | A PREENCHER | | "Quem está por trás da Mova Mais" |
-| Serviços, dicas e depoimentos | A PREENCHER | | |
+| Educativo (dicas, mitos, dúvidas) | 40% | movimento, dor, medo de se mexer, recovery | "Nem sempre o medo de se mexer começa com uma lesão" |
+| Serviços e turmas | 30% | Pilates, fisioterapia, recovery, Ice Flow, turmas novas | "Novas turmas aos sábados" |
+| Equipe e espaço | 20% | as sócias, o time, o estúdio, detalhes do espaço | "Quem está por trás da Mova Mais" |
+| Depoimentos | 10% | só com ok da cliente e do aluno quando houver nome | |
 
 ## Funil
 
