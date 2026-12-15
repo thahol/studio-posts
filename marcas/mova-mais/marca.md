@@ -3,7 +3,7 @@ nome: "Espaço Mova Mais"
 slug: mova-mais
 ativa: nao                       # sim = as tarefas agendadas processam esta marca
 tipo: cliente                    # idz | cliente
-aprovacao: a confirmar           # interna (a Thaís aprova) | cliente (a Thaís e depois o cliente)
+aprovacao: externa              # interna (a Thaís aprova) | cliente (a Thaís e depois o cliente)
 trello:                          # endereço do quadro "Posts · <marca>" (a skill nova-marca cria; regras em nucleo/TRELLO.md)
 canais: instagram                # instagram | linkedin | instagram, linkedin
 ritmo: lote-semanal              # diario | lote-semanal
@@ -95,4 +95,5 @@ A PREENCHER (padrão: tese, gancho escolhido e os outros dois, slides com "Para 
 
 ## Ritmo e histórico de decisões
 
+- 2026-12-15: a Thaís aprova o conteúdo fora do estúdio e envia já aprovado; o estúdio faz a arte a partir dele (sem pautas nem aprovação no quadro por enquanto).
 - 2026-12-15: ficha criada a partir do KV de abril/2026 (agência), do documento de contexto e da grade pública do Instagram. Ativa: não, até fechar as perguntas.
