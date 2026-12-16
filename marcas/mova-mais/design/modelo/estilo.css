@@ -64,8 +64,8 @@
   --ed-nome-espaco: 0.3em;
   --ed-nome-caixa: uppercase;
   --ed-nome-desce: 8px;
-  --ed-margem-x: 107px;
-  --ed-margem-y: 107px;
+  --ed-margem-x: 80px;
+  --ed-margem-y: 80px;
 
   --ed-marca-cor: rgba(255, 255, 255, 0.75);
   --ed-marca-traco: 8 6;
@@ -82,7 +82,7 @@
   --ed-titulo-tam: 70px;
   --ed-titulo-cor: #33402c;
   --ed-texto-tam: 38px;
-  --ed-lado: 107px;
+  --ed-lado: 80px;
   --ed-divisor: rgba(255, 255, 255, 0.25);
   --ed-num-cor: #33402c;
 
