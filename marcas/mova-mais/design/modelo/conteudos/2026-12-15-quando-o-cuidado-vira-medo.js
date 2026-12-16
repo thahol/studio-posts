@@ -23,6 +23,13 @@ const circulos = (cor, op, cs) => ({
 });
 const cab = (n, extra = '') => ({ tipo: 'bloco', classe: 'mm-mic' + extra, x: 80, y: 80, w: 920, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
 const cabEsq = (n) => ({ tipo: 'bloco', classe: 'mm-mic mm-mic-esq mm-sobre-foto', x: 80, y: 80, w: 920, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
+// MARCA DISCRETA v3: bolinha verde com o simbolo + @ (topo esquerdo); pagina no canto de baixo a direita.
+const marca = () => [
+  { tipo: 'bloco', classe: 'mm-dot', nome: 'bolinha', x: 80, y: 80, w: 96, h: 96, html: '' },
+  { tipo: 'imagem', arq: 'simbolo-claro.png', x: 96, y: 115, w: 64 },
+  { tipo: 'bloco', classe: 'mm-mic', x: 198, y: 111, w: 600, html: '<span>@espacomovamais</span>' },
+];
+const pag = (n, seta = '') => ({ tipo: 'bloco', classe: 'mm-pg' + (seta ? ' mm-pg-claro' : ''), x: 700, y: 1236, w: 300, html: seta ? `${n} / 4 <svg width="40" height="16" viewBox="0 0 40 16" style="margin-left:14px;vertical-align:middle"><path d="M1 8h36M30 1.5L37 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>` : `${n} / 4` });
 const bloco = (classe, html, x, y, w, extra = {}) => ({ tipo: 'bloco', classe, html, x, y, w, ...extra });
 
 window.CARROSSEL = {
@@ -35,47 +42,55 @@ window.CARROSSEL = {
     'Parte do meu trabalho como fisioterapeuta é entender quais atividades o paciente deixou de realizar, por que deixou de realizá-las e o que podemos fazer para recuperá-las.',
   ].join('\n\n'),
   slides: [
-    // 1. A CAPA EDITORIAL (foto de detalhe na metade de baixo quando chegar; metade de cima reservada ao texto).
+    // 1. CAPA EXPRESSIVA: "passou," monumental, faixa de contraste em "carregar peso.", foto de detalhe embaixo.
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
         foto('post01-capa-bola-pilates-tratada.png'),
-        cab(1, ' mm-sobre-foto'),
-        bloco('mm-ap mm-sobre-foto', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 80, 170, 780, { css: 'font-size:31px' }),
-        bloco('mm-h mm-sobre-foto', 'A crise passou, mas<br>até hoje você evita<br><i>carregar peso.</i>', 80, 345, 920, { css: 'font-size:96px' }),
-        logoCanto(LOGO_ESCURO),
+        ...marca(),
+        bloco('mm-ap mm-sobre-foto', 'Há alguns anos, você teve uma crise de dor lombar e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 80, 205, 900, { css: 'font-size:28px' }),
+        bloco('mm-h', 'A crise', 80, 305, 600, { css: 'font-size:66px' }),
+        bloco('mm-h', 'passou,', 80, 352, 980, { css: 'font-size:160px;line-height:1' }),
+        bloco('mm-ap mm-sobre-foto', 'mas até hoje você evita', 80, 527, 700, { css: 'font-size:34px' }),
+        bloco('mm-h', '<span class="mm-faixa">carregar peso.</span>', 80, 598, 980, { css: 'font-size:84px' }),
+        pag(1, true),
       ],
     },
-    // 2. B PAGINA TEXTUAL (claro, so tipografia): contexto e lista com fios finos.
+    // 2. LEITURA: off-white quente, lista numerada, a conclusao e o destaque da pagina.
     {
-      tipo: 'capa-editorial', tom: 'claro',
+      tipo: 'capa-editorial', tom: 'creme',
       elementos: [
-        cab(2),
-        circulos('#33402c', 0.2, [[1000, 1000, 520]]),
-        bloco('mm-h', 'Talvez você também tenha recebido <i>outras orientações</i> ao longo da vida:', 80, 165, 920, { css: 'font-size:64px' }),
-        bloco('mm-fio', '<p>Mantenha a coluna reta ao se abaixar.</p><p>Evite exercícios de impacto.</p><p>Procure o Pilates por ser uma atividade sem impacto.</p>', 80, 470, 920, { css: 'font-size:36px' }),
-        bloco('mm-h', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 80, 880, 920, { css: 'font-size:44px' }),
+        ...marca(),
+        circulos('#33402c', 0.16, [[1010, 1180, 480]]),
+        bloco('mm-h', 'Talvez você também tenha recebido <i>outras orientações</i> ao longo da vida:', 80, 235, 920, { css: 'font-size:46px' }),
+        bloco('mm-num', '<p><b>01</b><span>Mantenha a coluna reta ao se abaixar.</span></p><p><b>02</b><span>Evite exercícios de impacto.</span></p><p><b>03</b><span>Procure o Pilates por ser uma atividade sem impacto.</span></p>', 80, 440, 920, { css: 'font-size:34px' }),
+        bloco('mm-h', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 80, 850, 920, { css: 'font-size:62px' }),
+        pag(2),
       ],
     },
-    // 3. D MANIFESTO TIPOGRAFICO (sálvia, sem foto): a pausa que vira a narrativa. Frase grande no topo, apoio embaixo.
+    // 3. CLIMAX: manifesto centralizado, "tratamento." monumental.
     {
       tipo: 'capa-editorial', tom: 'salvia',
       elementos: [
-        cab(3),
-        circulos('#2e3a28', 0.3, [[120, 1100, 520], [1000, 300, 440]]),
-        bloco('mm-h', 'Inclusive, os movimentos<br>que você precisou evitar<br>durante uma crise podem<br>fazer parte do <i>tratamento.</i>', 80, 190, 920, { css: 'font-size:72px' }),
-        bloco('mm-ap', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 80, 930, 780, { css: 'font-size:32px' }),
+        ...marca(),
+        circulos('#2e3a28', 0.3, [[540, 770, 400], [540, 770, 540]]),
+        bloco('mm-h mm-centro', 'Inclusive, os movimentos que você precisou evitar durante uma crise podem fazer parte do', 130, 410, 820, { css: 'font-size:44px' }),
+        bloco('mm-h mm-centro', '<i>tratamento.</i>', 40, 610, 1000, { css: 'font-size:168px;line-height:1' }),
+        bloco('mm-ap mm-centro', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 160, 930, 760, { css: 'font-size:32px' }),
+        pag(3),
       ],
     },
-    // 4. F ENCERRAMENTO (fundo da capa; still life no alto quando chegar; texto na metade de baixo, composição invertida).
+    // 4. FECHO: foto do magic circle no alto, frase com variacao de escala.
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
-        foto('post01-fecho-magic-circle.png'),
-        cabEsq(4),
-        bloco('mm-ap mm-sobre-foto', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 80, 690, 800, { css: 'font-size:31px' }),
-        bloco('mm-h mm-sobre-foto', 'podemos trabalhar<br><i>justamente essas</i><br><i>dificuldades</i> durante<br>a fisioterapia.', 90, 790, 920, { css: 'font-size:70px' }),
-        logoCanto(LOGO_ESCURO),
+        { ...foto('post01-fecho-magic-circle.png'), w: 1188, h: 1485 },
+        ...marca(),
+        bloco('mm-ap mm-sobre-foto', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 80, 745, 760, { css: 'font-size:30px' }),
+        bloco('mm-h mm-sobre-foto', 'podemos trabalhar', 80, 835, 920, { css: 'font-size:58px' }),
+        bloco('mm-h mm-sobre-foto', '<i>justamente essas dificuldades</i>', 90, 900, 960, { css: 'font-size:88px;line-height:1.02' }),
+        bloco('mm-h mm-sobre-foto', 'durante a fisioterapia.', 80, 1100, 920, { css: 'font-size:58px' }),
+        pag(4),
       ],
     },
   ],

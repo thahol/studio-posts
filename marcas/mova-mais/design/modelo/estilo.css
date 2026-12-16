@@ -170,3 +170,25 @@
 /* Cabecalho com a pagina colada no arroba (quando a foto ocupa o canto de cima a direita). */
 .mm-mic.mm-mic-esq { justify-content: flex-start; gap: 28px; }
 .tom-claro .mm-ap.mm-sobre-foto, .tom-claro .mm-mic.mm-sobre-foto { color: #26311f; }
+
+/* ===== v3 DESIGN EDITORIAL EXPRESSIVO (2026-12-16, estilo/analise-carrossel-01-e-design-editorial-expressivo.md) ===== */
+.slide.ed.tom-creme {
+  --ed-fundo: #f0ebe0; --ed-fundo-luz: #f5f1e8; --ed-fundo-borda: #e8e2d4;
+  --ed-palavra-cor: #33402c; --ed-tinta: #33402c; --ed-negrito-cor: #33402c; --ed-titulo-cor: #33402c;
+  --ed-tinta-suave: #5d6a4d; --ed-divisor: rgba(51, 64, 44, 0.18);
+}
+.tom-creme .mm-h, .tom-creme .mm-ap, .tom-creme .mm-mic, .tom-creme .mm-pg { color: #33402c; }
+.tom-creme .mm-h i { color: #5f7a4a; }
+/* marca discreta: bolinha verde com o simbolo + arroba (topo esquerdo); pagina no canto de baixo a direita */
+.mm-dot { border-radius: 50%; background: #33402c; }
+.mm-pg { font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 27px; letter-spacing: 0.05em; text-align: right; color: #33402c; }
+.tom-salvia .mm-pg, .tom-claro .mm-pg { color: #26311f; }
+/* faixa de contraste: palavra-chave em fundo escuro, texto claro */
+.mm-h .mm-faixa { background: #33402c; color: #f1f1f1; padding: 0 0.2em 0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; font-style: italic; }
+/* lista numerada com fios finos */
+.mm-num { font-family: 'MM Sans', sans-serif; color: #33402c; }
+.mm-num p { display: flex; align-items: baseline; gap: 30px; margin: 0; padding: 20px 0; border-top: 2px solid rgba(51, 64, 44, 0.28); line-height: 1.25; }
+.mm-num p:last-child { border-bottom: 2px solid rgba(51, 64, 44, 0.28); }
+.mm-num b { font-family: 'MM Serif', serif; font-style: italic; font-weight: 400; font-size: 1.15em; color: #5f7a4a; min-width: 2.2em; }
+.mm-centro { text-align: center; }
+.tom-claro .mm-pg.mm-pg-claro { color: #ffffff; }
