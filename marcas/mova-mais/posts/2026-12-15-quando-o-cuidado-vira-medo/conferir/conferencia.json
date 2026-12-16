@@ -7,7 +7,14 @@
   4
  ],
  "erros": [],
- "avisos": [],
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "slide": 1,
+   "id": "texto-coberto",
+   "texto": "\"peso.\": 14% do texto está coberto por post02-capa-sujeito: confira se ainda se lê"
+  }
+ ],
  "travessias": [],
  "medidas": [
   {
@@ -61,159 +68,7 @@
      "id": "t1",
      "papel": "texto",
      "classe": "ed-el",
-     "texto": "A crise passou, / mas até hoje / você evita / carregar peso.",
-     "tam": 80,
-     "fonte": "MM Serif",
-     "opacidade": 1,
-     "desfoque": 0,
-     "girado": false,
-     "decorativo": false,
-     "naCaixa": null,
-     "caixa": {
-      "x": 453.6,
-      "y": 112,
-      "x2": 984.4,
-      "y2": 447.4,
-      "w": 530.8,
-      "h": 335.4
-     },
-     "linhas": [
-      {
-       "texto": "A crise passou,",
-       "tam": 80,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 453.6,
-        "y": 112,
-        "x2": 984.4,
-        "y2": 193,
-        "w": 530.8,
-        "h": 81
-       }
-      },
-      {
-       "texto": "mas até hoje",
-       "tam": 80,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 495,
-        "y": 195.8,
-        "x2": 945.2,
-        "y2": 277.8,
-        "w": 450.3,
-        "h": 82
-       }
-      },
-      {
-       "texto": "você evita",
-       "tam": 80,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 538.3,
-        "y": 280.6,
-        "x2": 900.6,
-        "y2": 343.6,
-        "w": 362.3,
-        "h": 63
-       }
-      },
-      {
-       "texto": "carregar peso.",
-       "tam": 80,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 469.2,
-        "y": 380.4,
-        "x2": 968.8,
-        "y2": 447.4,
-        "w": 499.7,
-        "h": 67
-       }
-      }
-     ],
-     "margens": {
-      "esquerda": 453.6,
-      "direita": 95.6,
-      "cima": 112,
-      "baixo": 902.6
-     },
-     "visivel": true,
-     "sobre": [
-      "frente-1"
-     ],
-     "cobertura": 0.001,
-     "contraste": {
-      "c": 7.41,
-      "de": 64
-     }
-    },
-    {
-     "id": "t2",
-     "papel": "texto",
-     "classe": "ed-el",
-     "texto": "ESPAÇO / MOVA MAIS",
-     "tam": 26,
-     "fonte": "MM Sans",
-     "opacidade": 1,
-     "desfoque": 0,
-     "girado": false,
-     "decorativo": false,
-     "naCaixa": null,
-     "caixa": {
-      "x": 82,
-      "y": 1138,
-      "x2": 259.3,
-      "y2": 1193.1,
-      "w": 177.3,
-      "h": 55.1
-     },
-     "linhas": [
-      {
-       "texto": "ESPAÇO",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 82,
-        "y": 1138,
-        "x2": 200.2,
-        "y2": 1163,
-        "w": 118.2,
-        "h": 25
-       }
-      },
-      {
-       "texto": "MOVA MAIS",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 82,
-        "y": 1173.1,
-        "x2": 259.3,
-        "y2": 1193.1,
-        "w": 177.3,
-        "h": 20
-       }
-      }
-     ],
-     "margens": {
-      "esquerda": 82,
-      "direita": 820.7,
-      "cima": 1138,
-      "baixo": 156.9
-     },
-     "visivel": true,
-     "sobre": [],
-     "cobertura": 0,
-     "contraste": {
-      "c": 6.75,
-      "de": 62
-     }
-    },
-    {
-     "id": "t3",
-     "papel": "texto",
-     "classe": "ed-el",
-     "texto": "01 / 04",
+     "texto": "Há alguns anos, você teve uma crise de dor lombar, foi ao / médico e recebeu a orientação ",
      "tam": 26,
      "fonte": "MM Sans",
      "opacidade": 1,
@@ -223,39 +78,295 @@
      "naCaixa": null,
      "caixa": {
       "x": 81,
-      "y": 1244,
-      "x2": 186.3,
-      "y2": 1266,
-      "w": 105.3,
-      "h": 22
+      "y": 87,
+      "x2": 779.6,
+      "y2": 183.2,
+      "w": 698.6,
+      "h": 96.2
      },
      "linhas": [
       {
-       "texto": "01 / 04",
+       "texto": "Há alguns anos, você teve uma crise de dor lombar, foi ao",
+       "tam": 26,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 82,
+        "y": 87,
+        "x2": 779.6,
+        "y2": 113,
+        "w": 697.6,
+        "h": 26
+       }
+      },
+      {
+       "texto": "médico e recebeu a orientação de evitar carregar peso",
        "tam": 26,
        "fonte": "MM Sans",
        "caixa": {
         "x": 81,
-        "y": 1244,
-        "x2": 186.3,
-        "y2": 1266,
-        "w": 105.3,
-        "h": 22
+        "y": 122.1,
+        "x2": 739.6,
+        "y2": 148.1,
+        "w": 658.6,
+        "h": 26
+       }
+      },
+      {
+       "texto": "enquanto estivesse com dor.",
+       "tam": 26,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 81,
+        "y": 157.2,
+        "x2": 424.2,
+        "y2": 183.2,
+        "w": 343.2,
+        "h": 26
        }
       }
      ],
      "margens": {
       "esquerda": 81,
-      "direita": 893.7,
-      "cima": 1244,
-      "baixo": 84
+      "direita": 300.4,
+      "cima": 87,
+      "baixo": 1166.8
+     },
+     "visivel": true,
+     "sobre": [
+      "frente-1"
+     ],
+     "cobertura": 0,
+     "contraste": {
+      "c": 3.35,
+      "de": 38
+     }
+    },
+    {
+     "id": "t2",
+     "papel": "texto",
+     "classe": "ed-el",
+     "texto": "A crise passou, / mas até hoje / você evita",
+     "tam": 54,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 409,
+      "y": 310,
+      "x2": 787.9,
+      "y2": 466.6,
+      "w": 378.9,
+      "h": 156.6
+     },
+     "linhas": [
+      {
+       "texto": "A crise passou,",
+       "tam": 54,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 410,
+        "y": 310,
+        "x2": 787.9,
+        "y2": 361,
+        "w": 377.9,
+        "h": 51
+       }
+      },
+      {
+       "texto": "mas até hoje",
+       "tam": 54,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 413,
+        "y": 366.3,
+        "x2": 732.6,
+        "y2": 419.3,
+        "w": 319.6,
+        "h": 53
+       }
+      },
+      {
+       "texto": "você evita",
+       "tam": 54,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 409,
+        "y": 424.6,
+        "x2": 661.1,
+        "y2": 466.6,
+        "w": 252.1,
+        "h": 42
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 409,
+      "direita": 292.1,
+      "cima": 310,
+      "baixo": 883.4
+     },
+     "visivel": true,
+     "sobre": [
+      "frente-1"
+     ],
+     "cobertura": 0,
+     "contraste": {
+      "c": 7.05,
+      "de": 63
+     }
+    },
+    {
+     "id": "t3",
+     "papel": "texto",
+     "classe": "ed-el",
+     "texto": "carregar",
+     "tam": 92,
+     "fonte": "MM Serif",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 413,
+      "y": 495,
+      "x2": 773.3,
+      "y2": 572,
+      "w": 360.3,
+      "h": 77
+     },
+     "linhas": [
+      {
+       "texto": "carregar",
+       "tam": 92,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 413,
+        "y": 495,
+        "x2": 773.3,
+        "y2": 572,
+        "w": 360.3,
+        "h": 77
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 413,
+      "direita": 306.7,
+      "cima": 495,
+      "baixo": 778
+     },
+     "visivel": true,
+     "sobre": [
+      "frente-1"
+     ],
+     "cobertura": 0,
+     "contraste": {
+      "c": 6.94,
+      "de": 62
+     }
+    },
+    {
+     "id": "t4",
+     "papel": "texto",
+     "classe": "ed-el",
+     "texto": "peso.",
+     "tam": 250,
+     "fonte": "MM Serif",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 408,
+      "y": 600,
+      "x2": 956,
+      "y2": 797,
+      "w": 548,
+      "h": 197
+     },
+     "linhas": [
+      {
+       "texto": "peso.",
+       "tam": 250,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 408,
+        "y": 600,
+        "x2": 956,
+        "y2": 797,
+        "w": 548,
+        "h": 197
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 408,
+      "direita": 124,
+      "cima": 600,
+      "baixo": 553
+     },
+     "visivel": true,
+     "sobre": [
+      "frente-1"
+     ],
+     "cobertura": 0.136,
+     "contraste": {
+      "c": 6.11,
+      "de": 55
+     }
+    },
+    {
+     "id": "t5",
+     "papel": "texto",
+     "classe": "ed-el",
+     "texto": "@espacomovamais",
+     "tam": 26,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 410.5,
+      "y": 1229,
+      "x2": 668,
+      "y2": 1254,
+      "w": 257.5,
+      "h": 25
+     },
+     "linhas": [
+      {
+       "texto": "@espacomovamais",
+       "tam": 26,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 410.5,
+        "y": 1229,
+        "x2": 668,
+        "y2": 1254,
+        "w": 257.5,
+        "h": 25
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 410.5,
+      "direita": 412,
+      "cima": 1229,
+      "baixo": 96
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 8.29,
-      "de": 67
+      "c": 9.73,
+      "de": 71
      }
     }
    ],
@@ -263,7 +374,7 @@
    "elementos": [
     {
      "id": "atras-1",
-     "arq": "post01-capa-curvada-base",
+     "arq": "post02-capa-base",
      "camada": "atras",
      "z": null,
      "zMapa": 0,
@@ -325,7 +436,7 @@
     },
     {
      "id": "frente-1",
-     "arq": "post01-capa-curvada-sujeito",
+     "arq": "post02-capa-sujeito",
      "camada": "frente",
      "z": null,
      "zMapa": 0,
@@ -382,68 +493,6 @@
      "vetor": false,
      "escala": 1,
      "especie": "post",
-     "visivel": true,
-     "atravessa": null
-    },
-    {
-     "id": "frente-2",
-     "arq": "simbolo-claro",
-     "camada": "frente",
-     "z": null,
-     "zMapa": 0,
-     "blur": 0,
-     "op": 1,
-     "sat": null,
-     "luz": null,
-     "sombra": null,
-     "rastro": null,
-     "fundo": false,
-     "suave": false,
-     "vidro": false,
-     "contorno": false,
-     "escurece": false,
-     "mistura": null,
-     "caixaDeTexto": false,
-     "soEscala": false,
-     "naJanela": false,
-     "cartao": {
-      "cantos": [
-       [
-        80,
-        1068.1
-       ],
-       [
-        154,
-        1068.1
-       ],
-       [
-        154,
-        1098.1
-       ],
-       [
-        80,
-        1098.1
-       ]
-      ],
-      "raio": 0,
-      "sombra": false,
-      "contorno": false
-     },
-     "caixa": {
-      "x": 80,
-      "y": 1068,
-      "x2": 154,
-      "y2": 1098.1,
-      "w": 74,
-      "h": 30.1
-     },
-     "largura": 74,
-     "altura": 30,
-     "angulo": 0,
-     "natural": 462,
-     "vetor": false,
-     "escala": 0.16,
-     "especie": "simbolo",
      "visivel": true,
      "atravessa": null
     }

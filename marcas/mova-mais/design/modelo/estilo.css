@@ -201,3 +201,6 @@
 .tom-profundo .mm-h.mm-claro, .tom-profundo .mm-h.mm-claro i { color: #f1f1f1; }
 .tom-profundo .mm-ap { color: #b9c5a6; }
 .mm-grande { font-family: 'MM Serif', serif; font-style: italic; font-weight: 400; color: #5f7a4a; line-height: 1; }
+.mm-sans { font-family: 'MM Sans', sans-serif; font-weight: 700; letter-spacing: -0.01em; }
+.mm-serif-i { font-family: 'MM Serif', serif; font-style: italic; font-weight: 400; letter-spacing: -0.02em; white-space: nowrap; }
+.mm-pilula { font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: 0.06em; color: #f1f1f1; background: #33402c; border-radius: 999px; padding: 16px 0; text-align: center; box-shadow: 0 10px 28px rgba(38,49,31,.28); }
