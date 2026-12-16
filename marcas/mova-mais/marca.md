@@ -85,7 +85,7 @@ Não se aplica: a Thaís manda a copy de cada slide e a legenda prontas e aprova
 | Foto de gente nas capas | sim, fotos reais da equipe e do espaço (em `design/referencias/eu/`); geração de imagem só com a foto da pessoa de referência |
 | Fotos do trabalho | Pasta do Drive da cliente (https://drive.google.com/drive/folders/1ISCfv71qmcLS4BEBOz7V0TIuO9SUA-SX); copiar para `design/imagens/` ao usar. Sem foto boa para o contexto, gerar pelo Magnific (ambiente, fundo, detalhe; a cliente fotografa com iPhone) |
 | Elementos do estilo clássico do curso | nenhum |
-| Gerador de imagem | Magnific pelo conector (plano Free em 2026-12-15: 20 imagens grátis por dia, sem vídeo nem criação de projetos); Nano Banana só se houver chave no `.env` |
+| Gerador de imagem | A Thaís gera as imagens fora do estúdio: o Claude envia o prompt pronto e espera a imagem voltar (decisão de 2026-12-16). Disponível só se ela pedir: Magnific pelo conector (plano Free em 2026-12-15: 20 imagens grátis por dia, sem vídeo nem criação de projetos); Nano Banana só se houver chave no `.env` |
 | No automático, pode gerar imagem paga? | não |
 | Entrega vetor (PDF para o Illustrator) | não |
 | Recorte de fundo | `recortar` (grátis, no computador), quando instalado |
