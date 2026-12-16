@@ -34,3 +34,14 @@ Capa: fundo verde escuro com círculos finos; frase em serifa grande com "medo" 
 - IA: sem rosto quando possível, close de corpo, gesto, tecido, still life, luz de janela, sem texto/logo na imagem, espaço negativo planejado para o texto.
 - Imagem gerada que possa ser confundida com registro real deve ser identificada como ilustrativa.
 - Antes de gerar: prompt = conceito + assunto + linguagem + composição + luz + cor + espaço do texto + master prompt + restrições. Magnific só com "pode".
+
+## Guia de design editorial sequencial (Thaís, 2026-12-16: estilo/guia-design-editorial-sequencial.pdf)
+Carrossel = pequena edição de revista: consistência sem repetição compositiva. Valem para todos os carrosséis da Mova Mais:
+- Cada tela tem UMA função narrativa (capa, contexto, desenvolvimento, pausa/transição, aprofundamento, síntese, encerramento). Nº de telas vem do conteúdo.
+- Arquétipos, não template: A capa editorial, B texto, C foto+texto, D manifesto tipográfico, E camadas, F encerramento.
+- Ritmo: alternar impacto, leitura e respiro; nem toda tela leva foto; alternar claro, intermediário, escuro, foto.
+- Tipografia em 4 níveis fixos (1080x1350): headline de capa 90-150; monumental 180-400; títulos 60-90; subtítulos 42-55; texto corrido 36-44; secundário 28-34; micro 22-28. Duas famílias, variar peso/escala/itálico.
+- Grid 6 colunas, gutter 24, unidade 8px, margens 72-90 horizontal e 72-100 vertical (guia). Atenção: o estúdio usa 107px (medido nas referências do KV); decidir qual vale.
+- Continuidade por linguagem (cabeçalho/rodapé discreto, numeração, alternância cromática), não por panorâmica contínua em todo carrossel.
+- Fotos IA: pequeno ensaio coerente (mesma luz e tratamento), enquadramentos variados (expressivo, detalhe, still life, atmosférico); 3-4 imagens em 7 telas; nunca ensaio fictício de atendimento. Fluxo: roteiro, conceito, storyboard, direção fotográfica, assets, diagramação, revisão da sequência.
+- Checklist de 14 itens do guia = revisão final de cada carrossel.
