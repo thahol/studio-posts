@@ -71,3 +71,4 @@ capa: posts/2026-12-15-quando-o-cuidado-vira-medo/arte/01.png
 - 2026-12-16: v9: paleta tipografica oficial (Mulish base + Droid/Noto Serif italico bold nos destaques), mesma diagramacao da v8. Conferencia 0 erro/0 aviso.
 
 - 2026-12-16 v10: quadro de vidro verde abracando pre-titulo e titulo na capa; negrito nas palavras-chave do paragrafo; entrelinha de "carregar peso." reduzida; @espacomovamais fixo na mesma posicao (embaixo a direita) nas 4 telas. Conferencia 0 erros.
+- 2026-12-16 v11: quadro de vidro mais translucido e leve (blur real, borda de luz); paragrafo maior (30px); palavra fantasma "peso" corrigida para a paleta oficial (Noto Serif italico bold; antes ainda estava em Instrument Serif) e inteira, passando atras do ombro.

@@ -155,8 +155,8 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 5.65,
-      "de": 51
+      "c": 5.58,
+      "de": 50
      }
     },
     {
@@ -164,7 +164,7 @@
      "papel": "texto",
      "classe": "ed-el",
      "texto": "Há alguns anos, você teve uma crise de dor lombar , / foi ao médico e recebeu a orientação",
-     "tam": 26,
+     "tam": 30,
      "fonte": "MM Sans",
      "opacidade": 1,
      "desfoque": 0,
@@ -173,58 +173,58 @@
      "naCaixa": null,
      "caixa": {
       "x": 104,
-      "y": 171,
-      "x2": 728.5,
-      "y2": 269.8,
-      "w": 624.5,
-      "h": 98.8
+      "y": 168,
+      "x2": 823.8,
+      "y2": 280.8,
+      "w": 719.8,
+      "h": 112.8
      },
      "linhas": [
       {
        "texto": "Há alguns anos, você teve uma crise de dor lombar ,",
-       "tam": 26,
+       "tam": 30,
        "fonte": "MM Sans",
        "caixa": {
         "x": 106,
-        "y": 171,
-        "x2": 728.5,
-        "y2": 197,
-        "w": 622.5,
-        "h": 26
+        "y": 168,
+        "x2": 823.8,
+        "y2": 198,
+        "w": 717.8,
+        "h": 30
        }
       },
       {
        "texto": "foi ao médico e recebeu a orientação de evitar",
-       "tam": 26,
+       "tam": 30,
        "fonte": "MM Sans",
        "caixa": {
         "x": 104,
-        "y": 207.4,
-        "x2": 658.7,
-        "y2": 232.4,
-        "w": 554.7,
-        "h": 25
+        "y": 209.4,
+        "x2": 743.3,
+        "y2": 238.4,
+        "w": 639.3,
+        "h": 29
        }
       },
       {
        "texto": "carregar peso enquanto estivesse com dor.",
-       "tam": 26,
+       "tam": 30,
        "fonte": "MM Sans",
        "caixa": {
         "x": 105,
-        "y": 243.8,
-        "x2": 622.4,
-        "y2": 269.8,
-        "w": 517.4,
-        "h": 26
+        "y": 250.8,
+        "x2": 701.3,
+        "y2": 280.8,
+        "w": 596.3,
+        "h": 30
        }
       }
      ],
      "margens": {
       "esquerda": 104,
-      "direita": 351.5,
-      "cima": 171,
-      "baixo": 1080.2
+      "direita": 256.2,
+      "cima": 168,
+      "baixo": 1069.2
      },
      "visivel": true,
      "sobre": [
@@ -232,8 +232,8 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 4.78,
-      "de": 49
+      "c": 3.33,
+      "de": 42
      }
     },
     {
@@ -250,9 +250,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 104,
-      "y": 296,
+      "y": 320,
       "x2": 605.3,
-      "y2": 509.1,
+      "y2": 533.1,
       "w": 501.3,
       "h": 213.1
      },
@@ -263,9 +263,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 105,
-        "y": 296,
+        "y": 320,
         "x2": 605.3,
-        "y2": 367,
+        "y2": 391,
         "w": 500.3,
         "h": 71
        }
@@ -276,9 +276,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 109,
-        "y": 371,
+        "y": 395,
         "x2": 532.5,
-        "y2": 446,
+        "y2": 470,
         "w": 423.5,
         "h": 75
        }
@@ -289,9 +289,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 104,
-        "y": 450.1,
+        "y": 474.1,
         "x2": 437.2,
-        "y2": 509.1,
+        "y2": 533.1,
         "w": 333.2,
         "h": 59
        }
@@ -300,8 +300,8 @@
      "margens": {
       "esquerda": 104,
       "direita": 474.7,
-      "cima": 296,
-      "baixo": 840.9
+      "cima": 320,
+      "baixo": 816.9
      },
      "visivel": true,
      "sobre": [
@@ -309,8 +309,8 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 5.88,
-      "de": 58
+      "c": 3.92,
+      "de": 48
      }
     },
     {
@@ -327,9 +327,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 108,
-      "y": 547.1,
+      "y": 571.1,
       "x2": 850,
-      "y2": 633.1,
+      "y2": 657.1,
       "w": 742,
       "h": 86
      },
@@ -340,9 +340,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 108,
-        "y": 547.1,
+        "y": 571.1,
         "x2": 850,
-        "y2": 633.1,
+        "y2": 657.1,
         "w": 742,
         "h": 86
        }
@@ -351,8 +351,8 @@
      "margens": {
       "esquerda": 108,
       "direita": 230,
-      "cima": 547.1,
-      "baixo": 716.9
+      "cima": 571.1,
+      "baixo": 692.9
      },
      "visivel": true,
      "sobre": [
@@ -360,8 +360,8 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 5.04,
-      "de": 50
+      "c": 3.6,
+      "de": 40
      }
     },
     {
