@@ -59,3 +59,4 @@ capa: posts/2026-12-15-quando-o-cuidado-vira-medo/arte/01.png
 
 ## Histórico (2026-12-16)
 - Arte refeita no estilo editorial elegante (proposta estilo/visual-proposta-elegante.md): fundo verde profundo, círculos finos, serifa regular com itálico em uma palavra, sem caixas e sem onda. Copy intacta. Conferência 0 erro (avisos só dos logos). Aguardando ajustes da Thaís.
+- 2026-12-16 (ajuste da Thaís): @espacomovamais e paginação no topo de todos os slides; logo só na capa e no fecho (menor); slide 3 em tom sálvia com layout invertido para não repetir o 4; prompts das 2 imagens (capa e fecho) em design/imagens/prompts/post-01-quando-o-cuidado-vira-medo.md, a Thaís gera fora.

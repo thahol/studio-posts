@@ -152,3 +152,15 @@
 /* moldura fina (destaque de uma frase, como na Florence) */
 .mm-moldura { display: inline-block; border: 2px solid currentColor; padding: 4px 22px 8px; margin-top: 10px; }
 .mm-circulos { position: absolute; left: 0; top: 0; }
+
+.slide.ed.tom-salvia {
+  --ed-fundo: #a2ae86; --ed-fundo-luz: #acb890; --ed-fundo-borda: #94a178; --ed-luz-x: 70%; --ed-luz-y: 20%;
+  --ed-tinta: #2e3a28;
+}
+.tom-salvia .mm-h { color: #26311f; }
+.tom-salvia .mm-h i { color: #26311f; }
+.tom-salvia .mm-ap { color: #1f2a1b; }
+.tom-salvia .mm-ap b { color: #1f2a1b; font-weight: 700; }
+/* cabecalho editorial: @ e paginacao, pequeno, nas pontas */
+.mm-mic { display: flex; justify-content: space-between; font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 27px; letter-spacing: 0.05em; color: #b9c5a6; }
+.tom-claro .mm-mic, .tom-salvia .mm-mic { color: #33402c; }

@@ -11,12 +11,13 @@ const onda = (cor, op, d, larg = 64) => ({
   tipo: 'bloco', camada: 'atras', nome: 'onda', x: 0, y: 0, w: 1080, h: 1350,
   html: `<svg class="mm-onda" width="1080" height="1350" viewBox="0 0 1080 1350"><path d="${d}" fill="none" stroke="${cor}" stroke-opacity="${op}" stroke-width="${larg}" stroke-linecap="round"/></svg>`,
 });
-const logo = (arq) => ({ tipo: 'imagem', arq, x: 420, y: 1180, w: 240 });
+const logo = (arq) => ({ tipo: 'imagem', arq, x: 430, y: 1190, w: 220 });
 // Circulos de traco fino, grandes e cortados pela borda (Matriori, Luana Dutra). cs = [[cx, cy, r], ...]
 const circulos = (cor, op, cs) => ({
   tipo: 'bloco', camada: 'atras', nome: 'circulos', x: 0, y: 0, w: 1080, h: 1350,
   html: `<svg class="mm-circulos" width="1080" height="1350" viewBox="0 0 1080 1350">${cs.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${cor}" stroke-opacity="${op}" stroke-width="2"/>`).join('')}</svg>`,
 });
+const cab = (n) => ({ tipo: 'bloco', classe: 'mm-mic', x: 107, y: 107, w: 866, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
 const bloco = (classe, html, x, y, w, extra = {}) => ({ tipo: 'bloco', classe, html, x, y, w, ...extra });
 
 window.CARROSSEL = {
@@ -33,6 +34,7 @@ window.CARROSSEL = {
     {
       tipo: 'capa-editorial', tom: 'profundo',
       elementos: [
+        cab(1),
         circulos('#b9c5a6', 0.4, [[880, 420, 560], [250, 1180, 480]]),
         bloco('mm-ap', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 107, 200, 760, { css: 'font-size:31px' }),
         bloco('mm-h', 'A crise passou, mas<br>até hoje você evita<br><i>carregar peso.</i>', 107, 560, 866, { css: 'font-size:92px' }),
@@ -43,27 +45,28 @@ window.CARROSSEL = {
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
+        cab(2),
         circulos('#33402c', 0.2, [[1000, 1000, 520]]),
-        bloco('mm-h', 'Talvez você também tenha recebido <i>outras orientações</i> ao longo da vida:', 107, 130, 866, { css: 'font-size:58px' }),
-        bloco('mm-fio', '<p>Mantenha a coluna reta ao se abaixar.</p><p>Evite exercícios de impacto.</p><p>Procure o Pilates por ser uma atividade sem impacto.</p>', 107, 440, 866, { css: 'font-size:33px' }),
-        bloco('mm-h', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 107, 830, 866, { css: 'font-size:44px' }),
-        logo(LOGO_ESCURO),
+        bloco('mm-h', 'Talvez você também tenha recebido <i>outras orientações</i> ao longo da vida:', 107, 175, 866, { css: 'font-size:58px' }),
+        bloco('mm-fio', '<p>Mantenha a coluna reta ao se abaixar.</p><p>Evite exercícios de impacto.</p><p>Procure o Pilates por ser uma atividade sem impacto.</p>', 107, 480, 866, { css: 'font-size:33px' }),
+        bloco('mm-h', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 107, 870, 866, { css: 'font-size:44px' }),
       ],
     },
-    // 3. (profundo) apoio pequeno e a ideia central grande, "tratamento." em italico.
+    // 3. (salvia) tom diferente dos outros: headline no topo, apoio embaixo. Sem logo (so capa e fecho).
     {
-      tipo: 'capa-editorial', tom: 'profundo',
+      tipo: 'capa-editorial', tom: 'salvia',
       elementos: [
-        circulos('#b9c5a6', 0.35, [[120, 300, 520], [1000, 1250, 440]]),
-        bloco('mm-ap', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 107, 190, 780, { css: 'font-size:31px' }),
-        bloco('mm-h', 'Inclusive, os movimentos<br>que você precisou evitar<br>durante uma crise podem<br>fazer parte do <i>tratamento.</i>', 107, 520, 866, { css: 'font-size:64px' }),
-        logo(LOGO_CLARO),
+        cab(3),
+        circulos('#2e3a28', 0.3, [[120, 1100, 520], [1000, 300, 440]]),
+        bloco('mm-h', 'Inclusive, os movimentos<br>que você precisou evitar<br>durante uma crise podem<br>fazer parte do <i>tratamento.</i>', 107, 200, 866, { css: 'font-size:64px' }),
+        bloco('mm-ap', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 107, 930, 780, { css: 'font-size:32px' }),
       ],
     },
     // 4. FECHO no mesmo fundo da capa: apoio pequeno e a resposta em serifa grande.
     {
       tipo: 'capa-editorial', tom: 'profundo',
       elementos: [
+        cab(4),
         circulos('#b9c5a6', 0.4, [[880, 420, 560], [250, 1180, 480]]),
         bloco('mm-ap', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 107, 230, 760, { css: 'font-size:31px' }),
         bloco('mm-h', 'podemos trabalhar<br><i>justamente essas</i><br><i>dificuldades</i> durante<br>a fisioterapia.', 118, 520, 866, { css: 'font-size:74px' }),

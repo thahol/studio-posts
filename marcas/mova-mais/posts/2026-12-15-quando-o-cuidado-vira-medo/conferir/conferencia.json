@@ -12,25 +12,13 @@
    "nivel": "aviso",
    "slide": 1,
    "id": "imagem-some-no-fundo",
-   "texto": "a borda de logo-claro-sobre-fundo-escuro some no fundo em 81% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
-  },
-  {
-   "nivel": "aviso",
-   "slide": 2,
-   "id": "imagem-some-no-fundo",
-   "texto": "a borda de logo-escuro-sobre-fundo-claro some no fundo em 85% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
-  },
-  {
-   "nivel": "aviso",
-   "slide": 3,
-   "id": "imagem-some-no-fundo",
-   "texto": "a borda de logo-claro-sobre-fundo-escuro some no fundo em 81% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
+   "texto": "a borda de logo-claro-sobre-fundo-escuro some no fundo em 87% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
   },
   {
    "nivel": "aviso",
    "slide": 4,
    "id": "imagem-some-no-fundo",
-   "texto": "a borda de logo-claro-sobre-fundo-escuro some no fundo em 81% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
+   "texto": "a borda de logo-claro-sobre-fundo-escuro some no fundo em 87% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
   }
  ],
  "travessias": [],
@@ -84,6 +72,104 @@
    "textos": [
     {
      "id": "t1",
+     "papel": "texto",
+     "classe": "span",
+     "texto": "@espacomovamais",
+     "tam": 27,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 108,
+      "y": 114,
+      "x2": 372.2,
+      "y2": 140,
+      "w": 264.2,
+      "h": 26
+     },
+     "linhas": [
+      {
+       "texto": "@espacomovamais",
+       "tam": 27,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 108,
+        "y": 114,
+        "x2": 372.2,
+        "y2": 140,
+        "w": 264.2,
+        "h": 26
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 108,
+      "direita": 707.8,
+      "cima": 114,
+      "baixo": 1210
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 6.05,
+      "de": 53
+     }
+    },
+    {
+     "id": "t2",
+     "papel": "texto",
+     "classe": "span",
+     "texto": "1 / 4",
+     "tam": 27,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 914.3,
+      "y": 113,
+      "x2": 971.5,
+      "y2": 136,
+      "w": 57.1,
+      "h": 23
+     },
+     "linhas": [
+      {
+       "texto": "1 / 4",
+       "tam": 27,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 914.3,
+        "y": 113,
+        "x2": 971.5,
+        "y2": 136,
+        "w": 57.1,
+        "h": 23
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 914.3,
+      "direita": 108.5,
+      "cima": 113,
+      "baixo": 1214
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 6.43,
+      "de": 54
+     }
+    },
+    {
+     "id": "t3",
      "papel": "texto",
      "classe": "ed-el",
      "texto": "Há alguns anos, você teve uma crise de dor lombar, / foi ao médico e recebeu a orientação ",
@@ -158,7 +244,7 @@
      }
     },
     {
-     "id": "t2",
+     "id": "t4",
      "papel": "texto",
      "classe": "ed-el",
      "texto": "A crise passou, mas / até hoje você evita / carregar peso.",
@@ -259,20 +345,20 @@
      "cartao": {
       "cantos": [
        [
-        420,
-        1180.2
+        430,
+        1190.1
        ],
        [
-        660,
-        1180.2
+        650,
+        1190.1
        ],
        [
-        660,
-        1279.2
+        650,
+        1281.1
        ],
        [
-        420,
-        1279.2
+        430,
+        1281.1
        ]
       ],
       "raio": 0,
@@ -280,15 +366,15 @@
       "contorno": false
      },
      "caixa": {
-      "x": 420,
-      "y": 1180,
-      "x2": 660,
-      "y2": 1279.5,
-      "w": 240,
-      "h": 99.5
+      "x": 430,
+      "y": 1190,
+      "x2": 650,
+      "y2": 1281.2,
+      "w": 220,
+      "h": 91.2
      },
-     "largura": 240,
-     "altura": 99,
+     "largura": 220,
+     "altura": 91,
      "angulo": 0,
      "natural": null,
      "vetor": true,
@@ -373,6 +459,104 @@
     {
      "id": "t1",
      "papel": "texto",
+     "classe": "span",
+     "texto": "@espacomovamais",
+     "tam": 27,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 108,
+      "y": 114,
+      "x2": 372.2,
+      "y2": 140,
+      "w": 264.2,
+      "h": 26
+     },
+     "linhas": [
+      {
+       "texto": "@espacomovamais",
+       "tam": 27,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 108,
+        "y": 114,
+        "x2": 372.2,
+        "y2": 140,
+        "w": 264.2,
+        "h": 26
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 108,
+      "direita": 707.8,
+      "cima": 114,
+      "baixo": 1210
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 9.99,
+      "de": 72
+     }
+    },
+    {
+     "id": "t2",
+     "papel": "texto",
+     "classe": "span",
+     "texto": "2 / 4",
+     "tam": 27,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 912.3,
+      "y": 113,
+      "x2": 971.5,
+      "y2": 136,
+      "w": 59.1,
+      "h": 23
+     },
+     "linhas": [
+      {
+       "texto": "2 / 4",
+       "tam": 27,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 912.3,
+        "y": 113,
+        "x2": 971.5,
+        "y2": 136,
+        "w": 59.1,
+        "h": 23
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 912.3,
+      "direita": 108.5,
+      "cima": 113,
+      "baixo": 1214
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 9.73,
+      "de": 71
+     }
+    },
+    {
+     "id": "t3",
+     "papel": "texto",
      "classe": "ed-el",
      "texto": "Talvez você também tenha / recebido outras orientações ao / longo da vida:",
      "tam": 58,
@@ -384,9 +568,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 107,
-      "y": 138,
+      "y": 183,
       "x2": 904.3,
-      "y2": 319.9,
+      "y2": 364.9,
       "w": 797.3,
       "h": 181.9
      },
@@ -397,9 +581,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 108,
-        "y": 138,
+        "y": 183,
         "x2": 810.2,
-        "y2": 184,
+        "y2": 229,
         "w": 702.2,
         "h": 46
        }
@@ -410,9 +594,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 108,
-        "y": 199.5,
+        "y": 244.5,
         "x2": 904.3,
-        "y2": 258.5,
+        "y2": 303.5,
         "w": 796.3,
         "h": 59
        }
@@ -423,9 +607,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 107,
-        "y": 260.9,
+        "y": 305.9,
         "x2": 472.5,
-        "y2": 319.9,
+        "y2": 364.9,
         "w": 365.5,
         "h": 59
        }
@@ -434,19 +618,19 @@
      "margens": {
       "esquerda": 107,
       "direita": 175.7,
-      "cima": 138,
-      "baixo": 1030.1
+      "cima": 183,
+      "baixo": 985.1
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 4.33,
+      "c": 4.37,
       "de": 56
      }
     },
     {
-     "id": "t2",
+     "id": "t4",
      "papel": "texto",
      "classe": "p",
      "texto": "Mantenha a coluna reta ao se abaixar.",
@@ -459,9 +643,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 109,
-      "y": 472,
+      "y": 512,
       "x2": 690.5,
-      "y2": 498,
+      "y2": 538,
       "w": 581.5,
       "h": 26
      },
@@ -472,9 +656,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 109,
-        "y": 472,
+        "y": 512,
         "x2": 690.5,
-        "y2": 498,
+        "y2": 538,
         "w": 581.5,
         "h": 26
        }
@@ -483,8 +667,8 @@
      "margens": {
       "esquerda": 109,
       "direita": 389.5,
-      "cima": 472,
-      "baixo": 852
+      "cima": 512,
+      "baixo": 812
      },
      "visivel": true,
      "sobre": [],
@@ -495,7 +679,7 @@
      }
     },
     {
-     "id": "t3",
+     "id": "t5",
      "papel": "texto",
      "classe": "p",
      "texto": "Evite exercícios de impacto.",
@@ -508,9 +692,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 109,
-      "y": 560.9,
+      "y": 600.9,
       "x2": 521.1,
-      "y2": 593.9,
+      "y2": 633.9,
       "w": 412.1,
       "h": 33
      },
@@ -521,9 +705,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 109,
-        "y": 560.9,
+        "y": 600.9,
         "x2": 521.1,
-        "y2": 593.9,
+        "y2": 633.9,
         "w": 412.1,
         "h": 33
        }
@@ -532,8 +716,8 @@
      "margens": {
       "esquerda": 109,
       "direita": 558.9,
-      "cima": 560.9,
-      "baixo": 756.1
+      "cima": 600.9,
+      "baixo": 716.1
      },
      "visivel": true,
      "sobre": [],
@@ -544,7 +728,7 @@
      }
     },
     {
-     "id": "t4",
+     "id": "t6",
      "papel": "texto",
      "classe": "p",
      "texto": "Procure o Pilates por ser uma atividade sem impacto.",
@@ -557,9 +741,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 109,
-      "y": 649.8,
+      "y": 689.8,
       "x2": 912.6,
-      "y2": 682.8,
+      "y2": 722.8,
       "w": 803.6,
       "h": 33
      },
@@ -570,9 +754,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 109,
-        "y": 649.8,
+        "y": 689.8,
         "x2": 912.6,
-        "y2": 682.8,
+        "y2": 722.8,
         "w": 803.6,
         "h": 33
        }
@@ -581,8 +765,8 @@
      "margens": {
       "esquerda": 109,
       "direita": 167.4,
-      "cima": 649.8,
-      "baixo": 667.2
+      "cima": 689.8,
+      "baixo": 627.2
      },
      "visivel": true,
      "sobre": [],
@@ -593,7 +777,7 @@
      }
     },
     {
-     "id": "t5",
+     "id": "t7",
      "papel": "texto",
      "classe": "ed-el",
      "texto": "Adaptações necessárias enquanto você / sente dor não precisam e nem devem ser / mantidas p",
@@ -606,9 +790,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 107,
-      "y": 836,
+      "y": 876,
       "x2": 924.6,
-      "y2": 974.3,
+      "y2": 1014.3,
       "w": 817.6,
       "h": 138.3
      },
@@ -619,9 +803,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 107,
-        "y": 836,
+        "y": 876,
         "x2": 878.9,
-        "y2": 881,
+        "y2": 921,
         "w": 771.9,
         "h": 45
        }
@@ -632,9 +816,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 108,
-        "y": 882.6,
+        "y": 922.6,
         "x2": 924.6,
-        "y2": 927.6,
+        "y2": 967.6,
         "w": 816.6,
         "h": 45
        }
@@ -645,9 +829,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 108,
-        "y": 929.3,
+        "y": 969.3,
         "x2": 653.9,
-        "y2": 974.3,
+        "y2": 1014.3,
         "w": 545.9,
         "h": 45
        }
@@ -656,83 +840,20 @@
      "margens": {
       "esquerda": 107,
       "direita": 155.4,
-      "cima": 836,
-      "baixo": 375.8
+      "cima": 876,
+      "baixo": 335.8
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 9.64,
+      "c": 9.56,
       "de": 71
      }
     }
    ],
    "titulo": null,
-   "elementos": [
-    {
-     "id": "frente-1",
-     "arq": "logo-escuro-sobre-fundo-claro",
-     "camada": "frente",
-     "z": null,
-     "zMapa": 0,
-     "blur": 0,
-     "op": 1,
-     "sat": null,
-     "luz": null,
-     "sombra": null,
-     "rastro": null,
-     "fundo": false,
-     "suave": false,
-     "vidro": false,
-     "contorno": false,
-     "escurece": false,
-     "mistura": null,
-     "caixaDeTexto": false,
-     "soEscala": false,
-     "naJanela": false,
-     "cartao": {
-      "cantos": [
-       [
-        420,
-        1180.2
-       ],
-       [
-        660,
-        1180.2
-       ],
-       [
-        660,
-        1279.2
-       ],
-       [
-        420,
-        1279.2
-       ]
-      ],
-      "raio": 0,
-      "sombra": false,
-      "contorno": false
-     },
-     "caixa": {
-      "x": 420,
-      "y": 1180,
-      "x2": 660,
-      "y2": 1279.5,
-      "w": 240,
-      "h": 99.5
-     },
-     "largura": 240,
-     "altura": 99,
-     "angulo": 0,
-     "natural": null,
-     "vetor": true,
-     "escala": null,
-     "especie": "forma-1btq3qg",
-     "visivel": true,
-     "atravessa": null
-    }
-   ],
+   "elementos": [],
    "luzes": [],
    "vinheta": null,
    "cantos": null,
@@ -764,7 +885,7 @@
    "tipo": "capa-editorial",
    "editorial": true,
    "tema": "",
-   "tom": "profundo",
+   "tom": "salvia",
    "infinito": false,
    "quadro": {
     "x": 0,
@@ -808,9 +929,9 @@
     {
      "id": "t1",
      "papel": "texto",
-     "classe": "ed-el",
-     "texto": "Conforme os sintomas melhoram e a sua capacidade / física aumenta, essas orientações també",
-     "tam": 31,
+     "classe": "span",
+     "texto": "@espacomovamais",
+     "tam": 27,
      "fonte": "MM Sans",
      "opacidade": 1,
      "desfoque": 0,
@@ -818,70 +939,93 @@
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 107,
-      "y": 200,
-      "x2": 863.4,
-      "y2": 310.8,
-      "w": 756.4,
-      "h": 110.8
+      "x": 108,
+      "y": 114,
+      "x2": 372.2,
+      "y2": 140,
+      "w": 264.2,
+      "h": 26
      },
      "linhas": [
       {
-       "texto": "Conforme os sintomas melhoram e a sua capacidade",
-       "tam": 31,
+       "texto": "@espacomovamais",
+       "tam": 27,
        "fonte": "MM Sans",
        "caixa": {
         "x": 108,
-        "y": 200,
-        "x2": 863.4,
-        "y2": 230,
-        "w": 755.4,
-        "h": 30
-       }
-      },
-      {
-       "texto": "física aumenta, essas orientações também precisam",
-       "tam": 31,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 107,
-        "y": 242.4,
-        "x2": 852.1,
-        "y2": 273.4,
-        "w": 745.1,
-        "h": 31
-       }
-      },
-      {
-       "texto": "ser reavaliadas.",
-       "tam": 31,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 108,
-        "y": 286.8,
-        "x2": 338.6,
-        "y2": 310.8,
-        "w": 230.6,
-        "h": 24
+        "y": 114,
+        "x2": 372.2,
+        "y2": 140,
+        "w": 264.2,
+        "h": 26
        }
       }
      ],
      "margens": {
-      "esquerda": 107,
-      "direita": 216.6,
-      "cima": 200,
-      "baixo": 1039.2
+      "esquerda": 108,
+      "direita": 707.8,
+      "cima": 114,
+      "baixo": 1210
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 5.71,
-      "de": 51
+      "c": 4.73,
+      "de": 45
      }
     },
     {
      "id": "t2",
+     "papel": "texto",
+     "classe": "span",
+     "texto": "3 / 4",
+     "tam": 27,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 912.3,
+      "y": 113,
+      "x2": 971.5,
+      "y2": 136,
+      "w": 59.1,
+      "h": 23
+     },
+     "linhas": [
+      {
+       "texto": "3 / 4",
+       "tam": 27,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 912.3,
+        "y": 113,
+        "x2": 971.5,
+        "y2": 136,
+        "w": 59.1,
+        "h": 23
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 912.3,
+      "direita": 108.5,
+      "cima": 113,
+      "baixo": 1214
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 5.07,
+      "de": 47
+     }
+    },
+    {
+     "id": "t3",
      "papel": "texto",
      "classe": "ed-el",
      "texto": "Inclusive, os movimentos / que você precisou evitar / durante uma crise podem / fazer part",
@@ -894,9 +1038,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 108,
-      "y": 529,
+      "y": 209,
       "x2": 859.5,
-      "y2": 797.5,
+      "y2": 477.5,
       "w": 751.5,
       "h": 268.5
      },
@@ -907,9 +1051,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 109,
-        "y": 529,
+        "y": 209,
         "x2": 840,
-        "y2": 588,
+        "y2": 268,
         "w": 731,
         "h": 59
        }
@@ -920,9 +1064,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 110,
-        "y": 595.8,
+        "y": 275.8,
         "x2": 816.4,
-        "y2": 661.8,
+        "y2": 341.8,
         "w": 706.4,
         "h": 66
        }
@@ -933,9 +1077,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 110,
-        "y": 664.7,
+        "y": 344.7,
         "x2": 855.7,
-        "y2": 729.7,
+        "y2": 409.7,
         "w": 745.7,
         "h": 65
        }
@@ -946,9 +1090,9 @@
        "fonte": "MM Serif",
        "caixa": {
         "x": 108,
-        "y": 731.5,
+        "y": 411.5,
         "x2": 859.5,
-        "y2": 797.5,
+        "y2": 477.5,
         "w": 751.5,
         "h": 66
        }
@@ -957,83 +1101,95 @@
      "margens": {
       "esquerda": 108,
       "direita": 220.5,
-      "cima": 529,
-      "baixo": 552.5
+      "cima": 209,
+      "baixo": 872.5
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 5.12,
-      "de": 48
+      "c": 5.86,
+      "de": 52
+     }
+    },
+    {
+     "id": "t4",
+     "papel": "texto",
+     "classe": "ed-el",
+     "texto": "Conforme os sintomas melhoram e a sua / capacidade física aumenta, essas orientações / tam",
+     "tam": 32,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 107,
+      "y": 940,
+      "x2": 783.1,
+      "y2": 1060.6,
+      "w": 676.1,
+      "h": 120.6
+     },
+     "linhas": [
+      {
+       "texto": "Conforme os sintomas melhoram e a sua",
+       "tam": 32,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 108,
+        "y": 940,
+        "x2": 706.4,
+        "y2": 965,
+        "w": 598.4,
+        "h": 25
+       }
+      },
+      {
+       "texto": "capacidade física aumenta, essas orientações",
+       "tam": 32,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 108,
+        "y": 983.8,
+        "x2": 783.1,
+        "y2": 1015.8,
+        "w": 675.1,
+        "h": 32
+       }
+      },
+      {
+       "texto": "também precisam ser reavaliadas.",
+       "tam": 32,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 107,
+        "y": 1028.6,
+        "x2": 620.4,
+        "y2": 1060.6,
+        "w": 513.4,
+        "h": 32
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 107,
+      "direita": 296.9,
+      "cima": 940,
+      "baixo": 289.4
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 5.93,
+      "de": 53
      }
     }
    ],
    "titulo": null,
-   "elementos": [
-    {
-     "id": "frente-1",
-     "arq": "logo-claro-sobre-fundo-escuro",
-     "camada": "frente",
-     "z": null,
-     "zMapa": 0,
-     "blur": 0,
-     "op": 1,
-     "sat": null,
-     "luz": null,
-     "sombra": null,
-     "rastro": null,
-     "fundo": false,
-     "suave": false,
-     "vidro": false,
-     "contorno": false,
-     "escurece": false,
-     "mistura": null,
-     "caixaDeTexto": false,
-     "soEscala": false,
-     "naJanela": false,
-     "cartao": {
-      "cantos": [
-       [
-        420,
-        1180.2
-       ],
-       [
-        660,
-        1180.2
-       ],
-       [
-        660,
-        1279.2
-       ],
-       [
-        420,
-        1279.2
-       ]
-      ],
-      "raio": 0,
-      "sombra": false,
-      "contorno": false
-     },
-     "caixa": {
-      "x": 420,
-      "y": 1180,
-      "x2": 660,
-      "y2": 1279.5,
-      "w": 240,
-      "h": 99.5
-     },
-     "largura": 240,
-     "altura": 99,
-     "angulo": 0,
-     "natural": null,
-     "vetor": true,
-     "escala": null,
-     "especie": "forma-1hr2fja",
-     "visivel": true,
-     "atravessa": null
-    }
-   ],
+   "elementos": [],
    "luzes": [],
    "vinheta": null,
    "cantos": null,
@@ -1109,6 +1265,104 @@
     {
      "id": "t1",
      "papel": "texto",
+     "classe": "span",
+     "texto": "@espacomovamais",
+     "tam": 27,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 108,
+      "y": 114,
+      "x2": 372.2,
+      "y2": 140,
+      "w": 264.2,
+      "h": 26
+     },
+     "linhas": [
+      {
+       "texto": "@espacomovamais",
+       "tam": 27,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 108,
+        "y": 114,
+        "x2": 372.2,
+        "y2": 140,
+        "w": 264.2,
+        "h": 26
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 108,
+      "direita": 707.8,
+      "cima": 114,
+      "baixo": 1210
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 6.05,
+      "de": 53
+     }
+    },
+    {
+     "id": "t2",
+     "papel": "texto",
+     "classe": "span",
+     "texto": "4 / 4",
+     "tam": 27,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 912.3,
+      "y": 113,
+      "x2": 971.5,
+      "y2": 136,
+      "w": 59.1,
+      "h": 23
+     },
+     "linhas": [
+      {
+       "texto": "4 / 4",
+       "tam": 27,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 912.3,
+        "y": 113,
+        "x2": 971.5,
+        "y2": 136,
+        "w": 59.1,
+        "h": 23
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 912.3,
+      "direita": 108.5,
+      "cima": 113,
+      "baixo": 1214
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 6.43,
+      "de": 54
+     }
+    },
+    {
+     "id": "t3",
+     "papel": "texto",
      "classe": "ed-el",
      "texto": "Se hoje você tem dificuldade para carregar peso, se / abaixar ou realizar alguma atividade",
      "tam": 31,
@@ -1169,7 +1423,7 @@
      }
     },
     {
-     "id": "t2",
+     "id": "t4",
      "papel": "texto",
      "classe": "ed-el",
      "texto": "podemos trabalhar / justamente essas / dificuldades durante / a fisioterapia.",
@@ -1283,20 +1537,20 @@
      "cartao": {
       "cantos": [
        [
-        420,
-        1180.2
+        430,
+        1190.1
        ],
        [
-        660,
-        1180.2
+        650,
+        1190.1
        ],
        [
-        660,
-        1279.2
+        650,
+        1281.1
        ],
        [
-        420,
-        1279.2
+        430,
+        1281.1
        ]
       ],
       "raio": 0,
@@ -1304,15 +1558,15 @@
       "contorno": false
      },
      "caixa": {
-      "x": 420,
-      "y": 1180,
-      "x2": 660,
-      "y2": 1279.5,
-      "w": 240,
-      "h": 99.5
+      "x": 430,
+      "y": 1190,
+      "x2": 650,
+      "y2": 1281.2,
+      "w": 220,
+      "h": 91.2
      },
-     "largura": 240,
-     "altura": 99,
+     "largura": 220,
+     "altura": 91,
      "angulo": 0,
      "natural": null,
      "vetor": true,
