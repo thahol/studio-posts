@@ -48,9 +48,9 @@ window.CARROSSEL = {
         bloco('mm-micro', 'Dor lombar', 80, 80, 400, { css: 'color:#141a10;font-weight:700' }),
         bloco('mm-micro d', '01 / 04', 780, 80, 220, {}),
         // quadro de vidro verde que abraca pre-titulo + titulo (o corpo passa por cima da borda de baixo)
-        { tipo: 'bloco', camada: 'atras', nome: 'painel-vidro', x: 56, y: 124, w: 900, h: 560, classe: 'mm-painel-vidro', html: '' },
+        { tipo: 'bloco', camada: 'atras', nome: 'painel-vidro', x: 56, y: 124, w: 900, h: 480, classe: 'mm-painel-vidro', html: '' },
         bloco('mm-apoio-c', 'Há alguns anos, você teve uma <b>crise de dor lombar</b>,<br>foi ao médico e recebeu a orientação de <b>evitar<br>carregar peso</b> enquanto estivesse com dor.', 104, 160, 800, { css: 'font-size:30px;line-height:1.38;color:#eef2e4' }),
-        bloco('mm-disp-c', 'A crise passou,<br>mas até hoje<br>você evita<br><i style="font-size:104px;line-height:.82;white-space:nowrap;display:inline-block;margin-top:6px">carregar peso.</i>', 104, 306, 800, { css: 'font-size:76px' }),
+        bloco('mm-disp-c', 'A crise passou,<br>mas até hoje você evita<br><i>carregar peso.</i>', 104, 318, 840, { css: 'font-size:72px;line-height:1.08;white-space:nowrap' }),
         { tipo: 'imagem', arq: '../imagens/ia/capa3-sujeito.png', x: 0, y: 0, w: 1080, h: 1350 },
         bloco('mm-vidro', '@espacomovamais', 640, 1218, 360, {}),
       ],
@@ -76,7 +76,7 @@ window.CARROSSEL = {
     {
       tipo: 'capa-editorial', tom: 'profundo',
       elementos: [
-        circulos('#cfd8bd', 0.36, [[-80, 1300, 440], [-80, 1300, 520]]),
+        { tipo: 'bloco', camada: 'atras', nome: 'grafismo-reavaliar', x: 0, y: 0, w: 1080, h: 1350, html: '<svg width="1080" height="1350" viewBox="0 0 1080 1350" style="overflow:hidden"><text x="50" y="880" font-family="MM Serif" font-style="italic" font-weight="700" font-size="190" letter-spacing="-6" fill="#cfd8bd" fill-opacity=".10">reavaliar</text></svg>' },
         bloco('mm-micro-c d', '03 / 04', 780, 80, 220, {}),
         bloco('mm-disp-c', 'Inclusive, os movimentos que você precisou evitar durante uma crise <i>podem fazer parte do tratamento.</i>', 80, 190, 920, { css: 'font-size:84px;line-height:1.05' }),
         bloco('mm-apoio-c', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 540, 960, 460, {}),
