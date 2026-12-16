@@ -192,3 +192,12 @@
 .mm-num b { font-family: 'MM Serif', serif; font-style: italic; font-weight: 400; font-size: 1.15em; color: #5f7a4a; min-width: 2.2em; }
 .mm-centro { text-align: center; }
 .tom-claro .mm-pg.mm-pg-claro { color: #ffffff; }
+
+/* ===== v4 (parecer de refinamento, estilo/refinamento-direcao-de-arte-v2.md): assinatura em caixa-alta, um recurso de enfase por bloco ===== */
+.mm-caps { font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: 0.2em; text-transform: uppercase; color: #26311f; white-space: nowrap; }
+.tom-profundo .mm-caps { color: #b9c5a6; }
+.tom-creme .mm-caps { color: #33402c; }
+.mm-dir { text-align: right; }
+.tom-profundo .mm-h.mm-claro, .tom-profundo .mm-h.mm-claro i { color: #f1f1f1; }
+.tom-profundo .mm-ap { color: #b9c5a6; }
+.mm-grande { font-family: 'MM Serif', serif; font-style: italic; font-weight: 400; color: #5f7a4a; line-height: 1; }

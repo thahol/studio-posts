@@ -54,3 +54,11 @@ Mais amplitude tonal: 01 foto bege, 02 off-white, 03 verde profundo (#33402C, te
 Ver todas as telas juntas em escala reduzida e depois cada uma no tamanho do celular. Checar: unidade da sequência, diversidade compositiva, progressão narrativa, contraste entre densidade e respiro, legibilidade, qualidade das quebras de linha, integração foto-texto, coerência conceitual das imagens, proporção do branding, necessidade real dos grafismos, distribuição das massas, ausência de soluções genéricas ou repetidas, fidelidade ao conteúdo original. Se uma tela parecer template, reorganizar antes de dar por concluída. Meta: revista editorial contemporânea, não conjunto de posts convencionais.
 
 (Observação: a Thaís liberou pequenos ajustes de texto para melhorar o layout; o exemplo do parecer encurta a copy só como ilustração. Copy aprovada continua sendo a referência.)
+
+## Matriz de avaliação da autocrítica (pesos propostos; a v3 recebeu 68/100, "precisa de refinamento")
+Composição autoral 20% (v3: 6) | Hierarquia e acabamento tipográfico 20% (7) | Integração texto e fotografia 15% (6) | Ritmo visual da sequência 15% (7) | Coerência conceitual das fotografias 10% (7) | Harmonia cromática 5% (9) | Legibilidade no celular 5% (8) | Economia gráfica 5% (8) | Discrição do branding 5% (5).
+Usar como etapa obrigatória depois de gerar: pontuar a entrega antes de considerá-la finalizada; abaixo de 80, refazer.
+
+## Princípio final
+Não acrescentar adjetivos ("premium", "sofisticado", "elegante"): a skill já os entende. O que falta são critérios concretos de decisão: quando ampliar, quando reduzir, quando sobrepor, quando eliminar, quando deslocar e quando deixar o espaço vazio. O próximo nível vem da precisão com que cada recurso é empregado, não da adição de recursos.
+Exemplo do parecer: "design sistematizado" (cabeçalho fixo, ênfases múltiplas, círculo decorativo) contra "design editorial autoral" (um bloco tipográfico coeso, assinatura em caixa-alta no topo, forma grande integrada ao texto).

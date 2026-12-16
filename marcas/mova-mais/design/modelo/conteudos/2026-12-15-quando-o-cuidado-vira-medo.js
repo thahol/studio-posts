@@ -23,13 +23,9 @@ const circulos = (cor, op, cs) => ({
 });
 const cab = (n, extra = '') => ({ tipo: 'bloco', classe: 'mm-mic' + extra, x: 80, y: 80, w: 920, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
 const cabEsq = (n) => ({ tipo: 'bloco', classe: 'mm-mic mm-mic-esq mm-sobre-foto', x: 80, y: 80, w: 920, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
-// MARCA DISCRETA v3: bolinha verde com o simbolo + @ (topo esquerdo); pagina no canto de baixo a direita.
-const marca = () => [
-  { tipo: 'bloco', classe: 'mm-dot', nome: 'bolinha', x: 80, y: 80, w: 96, h: 96, html: '' },
-  { tipo: 'imagem', arq: 'simbolo-claro.png', x: 96, y: 115, w: 64 },
-  { tipo: 'bloco', classe: 'mm-mic', x: 198, y: 111, w: 600, html: '<span>@espacomovamais</span>' },
-];
-const pag = (n, seta = '') => ({ tipo: 'bloco', classe: 'mm-pg' + (seta ? ' mm-pg-claro' : ''), x: 700, y: 1236, w: 300, html: seta ? `${n} / 4 <svg width="40" height="16" viewBox="0 0 40 16" style="margin-left:14px;vertical-align:middle"><path d="M1 8h36M30 1.5L37 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>` : `${n} / 4` });
+// ASSINATURA v4 (parecer de refinamento): caixa-alta espacada, simbolo sem bolinha, posicao muda por tela.
+const caps = (txt, x, y, w = 600, dir = false) => ({ tipo: 'bloco', classe: 'mm-caps' + (dir ? ' mm-dir' : ''), x, y, w, html: txt });
+const simbolo = (arq, x, y, w = 60) => ({ tipo: 'imagem', arq, x, y, w });
 const bloco = (classe, html, x, y, w, extra = {}) => ({ tipo: 'bloco', classe, html, x, y, w, ...extra });
 
 window.CARROSSEL = {
@@ -42,55 +38,54 @@ window.CARROSSEL = {
     'Parte do meu trabalho como fisioterapeuta é entender quais atividades o paciente deixou de realizar, por que deixou de realizá-las e o que podemos fazer para recuperá-las.',
   ].join('\n\n'),
   slides: [
-    // 1. CAPA EXPRESSIVA: "passou," monumental, faixa de contraste em "carregar peso.", foto de detalhe embaixo.
+    // 1. CAPA: a headline e uma unidade so (um recurso de enfase: o italico). Foto de detalhe embaixo.
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
         foto('post01-capa-bola-pilates-tratada.png'),
-        ...marca(),
-        bloco('mm-ap mm-sobre-foto', 'Há alguns anos, você teve uma crise de dor lombar e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 80, 205, 900, { css: 'font-size:28px' }),
-        bloco('mm-h', 'A crise', 80, 305, 600, { css: 'font-size:66px' }),
-        bloco('mm-h', 'passou,', 80, 352, 980, { css: 'font-size:160px;line-height:1' }),
-        bloco('mm-ap mm-sobre-foto', 'mas até hoje você evita', 80, 527, 700, { css: 'font-size:34px' }),
-        bloco('mm-h', '<span class="mm-faixa">carregar peso.</span>', 80, 598, 980, { css: 'font-size:84px' }),
-        pag(1, true),
+        simbolo('simbolo-escuro.png', 80, 86, 62),
+        caps('Espaço Mova Mais', 160, 84, 560),
+        caps('01 / 04', 780, 84, 220, true),
+        bloco('mm-h mm-sobre-foto', 'A crise passou,<br>mas até hoje<br>você evita<br><i>carregar peso.</i>', 80, 200, 940, { css: 'font-size:112px' }),
       ],
     },
-    // 2. LEITURA: off-white quente, lista numerada, a conclusao e o destaque da pagina.
+    // 2. LEITURA: contexto + lista com numeros grandes; a frase final e o destaque. Sem divisorias de tabela.
     {
       tipo: 'capa-editorial', tom: 'creme',
       elementos: [
-        ...marca(),
-        circulos('#33402c', 0.16, [[1010, 1180, 480]]),
-        bloco('mm-h', 'Talvez você também tenha recebido <i>outras orientações</i> ao longo da vida:', 80, 235, 920, { css: 'font-size:46px' }),
-        bloco('mm-num', '<p><b>01</b><span>Mantenha a coluna reta ao se abaixar.</span></p><p><b>02</b><span>Evite exercícios de impacto.</span></p><p><b>03</b><span>Procure o Pilates por ser uma atividade sem impacto.</span></p>', 80, 440, 920, { css: 'font-size:34px' }),
-        bloco('mm-h', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 80, 850, 920, { css: 'font-size:62px' }),
-        pag(2),
+        caps('@espacomovamais', 80, 84, 600),
+        bloco('mm-ap', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 80, 190, 860, { css: 'font-size:28px' }),
+        bloco('mm-h', 'Talvez você também tenha recebido <i>outras orientações</i> ao longo da vida:', 80, 345, 920, { css: 'font-size:46px' }),
+        bloco('mm-grande', '01', 80, 525, 140, { css: 'font-size:66px' }),
+        bloco('mm-ap', 'Mantenha a coluna reta ao se abaixar.', 230, 545, 770, { css: 'font-size:34px' }),
+        bloco('mm-grande', '02', 80, 625, 140, { css: 'font-size:66px' }),
+        bloco('mm-ap', 'Evite exercícios de impacto.', 230, 645, 770, { css: 'font-size:34px' }),
+        bloco('mm-grande', '03', 80, 725, 140, { css: 'font-size:66px' }),
+        bloco('mm-ap', 'Procure o Pilates por ser uma atividade sem impacto.', 230, 745, 770, { css: 'font-size:34px' }),
+        bloco('mm-h', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 80, 905, 920, { css: 'font-size:58px' }),
+        caps('02 / 04', 80, 1236, 300),
       ],
     },
-    // 3. CLIMAX: manifesto centralizado, "tratamento." monumental.
+    // 3. IMPACTO: verde profundo; a frase inteira ampliada como um bloco; um unico arco estrutural cortado pela borda.
     {
-      tipo: 'capa-editorial', tom: 'salvia',
+      tipo: 'capa-editorial', tom: 'profundo',
       elementos: [
-        ...marca(),
-        circulos('#2e3a28', 0.3, [[540, 770, 400], [540, 770, 540]]),
-        bloco('mm-h mm-centro', 'Inclusive, os movimentos que você precisou evitar durante uma crise podem fazer parte do', 130, 410, 820, { css: 'font-size:44px' }),
-        bloco('mm-h mm-centro', '<i>tratamento.</i>', 40, 610, 1000, { css: 'font-size:168px;line-height:1' }),
-        bloco('mm-ap mm-centro', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 160, 930, 760, { css: 'font-size:32px' }),
-        pag(3),
+        circulos('#b9c5a6', 0.38, [[1120, 330, 560]]),
+        caps('03 / 04', 80, 84, 300),
+        caps('@espacomovamais', 400, 84, 600, true),
+        bloco('mm-h mm-claro', 'Inclusive, os movimentos que você precisou evitar durante uma crise podem fazer parte do <i>tratamento.</i>', 80, 250, 900, { css: 'font-size:86px' }),
+        bloco('mm-ap', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 80, 950, 700, { css: 'font-size:32px' }),
       ],
     },
-    // 4. FECHO: foto do magic circle no alto, frase com variacao de escala.
+    // 4. FECHO: foto do magic circle no alto; a frase e um bloco so; assinatura completa embaixo.
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
         { ...foto('post01-fecho-magic-circle.png'), w: 1188, h: 1485 },
-        ...marca(),
-        bloco('mm-ap mm-sobre-foto', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 80, 745, 760, { css: 'font-size:30px' }),
-        bloco('mm-h mm-sobre-foto', 'podemos trabalhar', 80, 835, 920, { css: 'font-size:58px' }),
-        bloco('mm-h mm-sobre-foto', '<i>justamente essas dificuldades</i>', 90, 900, 960, { css: 'font-size:88px;line-height:1.02' }),
-        bloco('mm-h mm-sobre-foto', 'durante a fisioterapia.', 80, 1100, 920, { css: 'font-size:58px' }),
-        pag(4),
+        bloco('mm-h mm-sobre-foto', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física, podemos trabalhar <i>justamente essas dificuldades</i> durante a fisioterapia.', 80, 805, 900, { css: 'font-size:52px;line-height:1.1' }),
+        simbolo('simbolo-escuro.png', 80, 1240, 62),
+        caps('Espaço Mova Mais', 160, 1238, 560),
+        caps('04 / 04', 780, 1238, 220, true),
       ],
     },
   ],

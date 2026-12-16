@@ -8,9 +8,9 @@ Nada a corrigir.
 
 | Card | Tipo | Margem cobrada | Texto mais perto da borda | Título (largura das linhas) | Menor letra para ler | Elementos (nítidos / todos) | Texto mais coberto | Pior contraste |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | capa-editorial (claro) | 80 x 80 px (do estilo) | 80 px, esquerda: "A crise" |  | 27 px | 2 / 2 | nenhum | 4.4: "@espacomovamais" |
-| 2 | capa-editorial (creme) | 80 x 80 px (do estilo) | 80 px, esquerda: "Talvez você também ten…" |  | 27 px | 1 / 1 | nenhum | 4.1: "Talvez você também ten…" |
-| 3 | capa-editorial (salvia) | 80 x 80 px (do estilo) | 82 px, direita: "3 / 4" |  | 27 px | 1 / 1 | nenhum | 4.8: "@espacomovamais" |
-| 4 | capa-editorial (claro) | 80 x 80 px (do estilo) | 77 px, esquerda: "justamente essas / dif…" |  | 27 px | 2 / 2 | nenhum | 3.3: "@espacomovamais" |
+| 1 | capa-editorial (claro) | 80 x 80 px (do estilo) | 80 px, esquerda: "A crise passou, / mas …" |  | 26 px | 2 / 2 | nenhum | 4.1: "A crise passou, / mas …" |
+| 2 | capa-editorial (creme) | 80 x 80 px (do estilo) | 80 px, esquerda: "Talvez você também ten…" |  | 26 px | 0 / 0 | nenhum | 4.1: "Talvez você também ten…" |
+| 3 | capa-editorial (profundo) | 80 x 80 px (do estilo) | 80 px, esquerda: "Conforme os sintomas m…" |  | 26 px | 0 / 0 | nenhum | 4.7: "Conforme os sintomas m…" |
+| 4 | capa-editorial (claro) | 80 x 80 px (do estilo) | 80 px, esquerda: "Se hoje você tem dific…" |  | 26 px | 2 / 2 | nenhum | 4.1: "Se hoje você tem dific…" |
 
 Os mapas (margens, construção, profundidade, desfoque e luz) saem com `node ferramentas/exportar.mjs 2026-12-15-quando-o-cuidado-vira-medo --mapas`.
