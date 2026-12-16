@@ -42,11 +42,13 @@ window.CARROSSEL = {
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
-        foto('post01-capa-lombar-base.png'),
-        simbolo('simbolo-claro.png', 489, 92, 102),
-        bloco('mm-caps mm-centro', 'Espaço Mova Mais', 240, 150, 600, { css: 'color:#d9e0cb;text-align:center' }),
-        bloco('mm-h mm-centro', 'A crise passou,<br>mas até hoje<br>você evita<br><i style="color:#f1f1f1">carregar peso.</i>', 110, 235, 860, { css: 'font-size:92px;color:#f1f1f1' }),
-        caps('01 / 04', 780, 1236, 220, true),
+        foto('post01-capa-curvada-base.png'),
+        bloco('mm-h mm-centro', 'A crise passou,<br>mas até hoje<br>você evita<br><i style="color:#f1f1f1">carregar peso.</i>', 420, 100, 600, { css: 'font-size:80px;color:#f1f1f1' }),
+        // o corpo fica POR CIMA da frase: sobreposicao
+        { tipo: 'imagem', arq: '../imagens/ia/post01-capa-curvada-sujeito.png', x: 0, y: 0, w: 1080, h: 1350 },
+        simbolo('simbolo-claro.png', 80, 1068, 74),
+        bloco('mm-caps', 'Espaço<br>Mova Mais', 80, 1130, 200, { css: 'color:#f1f1f1;line-height:1.35;letter-spacing:.14em' }),
+        bloco('mm-caps', '01 / 04', 80, 1238, 180, { css: 'color:#f1f1f1;letter-spacing:.14em' }),
       ],
     },
     // 2. LEITURA: contexto + lista com numeros grandes; a frase final e o destaque. Sem divisorias de tabela.
