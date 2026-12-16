@@ -70,10 +70,10 @@
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 162,
-      "y": 91,
-      "x2": 498.4,
-      "y2": 116,
+      "x": 370,
+      "y": 157,
+      "x2": 706.4,
+      "y2": 182,
       "w": 336.4,
       "h": 25
      },
@@ -83,31 +83,119 @@
        "tam": 26,
        "fonte": "MM Sans",
        "caixa": {
-        "x": 162,
-        "y": 91,
-        "x2": 498.4,
-        "y2": 116,
+        "x": 370,
+        "y": 157,
+        "x2": 706.4,
+        "y2": 182,
         "w": 336.4,
         "h": 25
        }
       }
      ],
      "margens": {
-      "esquerda": 162,
-      "direita": 581.6,
-      "cima": 91,
-      "baixo": 1234
+      "esquerda": 370,
+      "direita": 373.6,
+      "cima": 157,
+      "baixo": 1168
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 5.35,
-      "de": 49
+      "c": 4.51,
+      "de": 47
      }
     },
     {
      "id": "t2",
+     "papel": "texto",
+     "classe": "ed-el",
+     "texto": "A crise passou, / mas até hoje / você evita / carregar peso.",
+     "tam": 92,
+     "fonte": "MM Serif",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 233.6,
+      "y": 249,
+      "x2": 843.7,
+      "y2": 634.5,
+      "w": 610,
+      "h": 385.5
+     },
+     "linhas": [
+      {
+       "texto": "A crise passou,",
+       "tam": 92,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 233.6,
+        "y": 249,
+        "x2": 843.7,
+        "y2": 342,
+        "w": 610,
+        "h": 93
+       }
+      },
+      {
+       "texto": "mas até hoje",
+       "tam": 92,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 280.9,
+        "y": 345.5,
+        "x2": 799.2,
+        "y2": 439.5,
+        "w": 518.3,
+        "h": 94
+       }
+      },
+      {
+       "texto": "você evita",
+       "tam": 92,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 331.1,
+        "y": 443,
+        "x2": 747.4,
+        "y2": 515,
+        "w": 416.4,
+        "h": 72
+       }
+      },
+      {
+       "texto": "carregar peso.",
+       "tam": 92,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 251.1,
+        "y": 557.5,
+        "x2": 826.2,
+        "y2": 634.5,
+        "w": 575.1,
+        "h": 77
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 233.6,
+      "direita": 236.3,
+      "cima": 249,
+      "baixo": 715.5
+     },
+     "visivel": true,
+     "sobre": [],
+     "cobertura": 0,
+     "contraste": {
+      "c": 7.07,
+      "de": 62
+     }
+    },
+    {
+     "id": "t3",
      "papel": "texto",
      "classe": "ed-el",
      "texto": "01 / 04",
@@ -120,9 +208,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 880.5,
-      "y": 90,
+      "y": 1242,
       "x2": 995.2,
-      "y2": 112,
+      "y2": 1264,
       "w": 114.7,
       "h": 22
      },
@@ -133,9 +221,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 880.5,
-        "y": 90,
+        "y": 1242,
         "x2": 995.2,
-        "y2": 112,
+        "y2": 1264,
         "w": 114.7,
         "h": 22
        }
@@ -144,103 +232,15 @@
      "margens": {
       "esquerda": 880.5,
       "direita": 84.8,
-      "cima": 90,
-      "baixo": 1238
+      "cima": 1242,
+      "baixo": 86
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 4.63,
-      "de": 45
-     }
-    },
-    {
-     "id": "t3",
-     "papel": "texto",
-     "classe": "ed-el",
-     "texto": "A crise passou, / mas até hoje / você evita / carregar peso.",
-     "tam": 112,
-     "fonte": "MM Serif",
-     "opacidade": 1,
-     "desfoque": 0,
-     "girado": false,
-     "decorativo": false,
-     "naCaixa": null,
-     "caixa": {
-      "x": 80,
-      "y": 216,
-      "x2": 822.7,
-      "y2": 685.2,
-      "w": 742.7,
-      "h": 469.2
-     },
-     "linhas": [
-      {
-       "texto": "A crise passou,",
-       "tam": 112,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 80,
-        "y": 216,
-        "x2": 822.7,
-        "y2": 329,
-        "w": 742.7,
-        "h": 113
-       }
-      },
-      {
-       "texto": "mas até hoje",
-       "tam": 112,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 83,
-        "y": 334.7,
-        "x2": 713.6,
-        "y2": 447.7,
-        "w": 630.6,
-        "h": 113
-       }
-      },
-      {
-       "texto": "você evita",
-       "tam": 112,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 80,
-        "y": 453.4,
-        "x2": 587.5,
-        "y2": 541.4,
-        "w": 507.5,
-        "h": 88
-       }
-      },
-      {
-       "texto": "carregar peso.",
-       "tam": 112,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 84,
-        "y": 592.2,
-        "x2": 783.6,
-        "y2": 685.2,
-        "w": 699.6,
-        "h": 93
-       }
-      }
-     ],
-     "margens": {
-      "esquerda": 80,
-      "direita": 257.3,
-      "cima": 216,
-      "baixo": 664.8
-     },
-     "visivel": true,
-     "sobre": [],
-     "cobertura": 0,
-     "contraste": {
-      "c": 4.12,
-      "de": 41
+      "c": 5.69,
+      "de": 51
      }
     }
    ],
@@ -248,7 +248,7 @@
    "elementos": [
     {
      "id": "atras-1",
-     "arq": "post01-capa-bola-pilates-tratada",
+     "arq": "post01-capa-lombar-base",
      "camada": "atras",
      "z": null,
      "zMapa": 0,
@@ -301,16 +301,16 @@
      "largura": 1080,
      "altura": 1350,
      "angulo": 0,
-     "natural": 1122,
+     "natural": 1080,
      "vetor": false,
-     "escala": 0.963,
+     "escala": 1,
      "especie": "post",
      "visivel": true,
      "atravessa": null
     },
     {
      "id": "frente-1",
-     "arq": "simbolo-escuro",
+     "arq": "simbolo-claro",
      "camada": "frente",
      "z": null,
      "zMapa": 0,
@@ -332,20 +332,20 @@
      "cartao": {
       "cantos": [
        [
-        80,
-        86.1
+        489,
+        91.8
        ],
        [
-        142,
-        86.1
+        591,
+        91.8
        ],
        [
-        142,
-        111.1
+        591,
+        133.8
        ],
        [
-        80,
-        111.1
+        489,
+        133.8
        ]
       ],
       "raio": 0,
@@ -353,19 +353,19 @@
       "contorno": false
      },
      "caixa": {
-      "x": 80,
-      "y": 86,
-      "x2": 142,
-      "y2": 111.2,
-      "w": 62,
-      "h": 25.2
+      "x": 489,
+      "y": 92,
+      "x2": 591,
+      "y2": 133.5,
+      "w": 102,
+      "h": 41.5
      },
-     "largura": 62,
-     "altura": 25,
+     "largura": 102,
+     "altura": 42,
      "angulo": 0,
      "natural": 462,
      "vetor": false,
-     "escala": 0.134,
+     "escala": 0.223,
      "especie": "simbolo",
      "visivel": true,
      "atravessa": null
