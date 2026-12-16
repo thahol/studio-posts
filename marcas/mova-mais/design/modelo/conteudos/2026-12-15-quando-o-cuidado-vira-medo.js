@@ -48,8 +48,8 @@ window.CARROSSEL = {
         bloco('mm-micro d', '01 / 04', 780, 80, 220, {}),
         // quadro de vidro verde que abraca pre-titulo + titulo (o corpo passa por cima da borda de baixo)
         { tipo: 'bloco', camada: 'atras', nome: 'painel-vidro', x: 80, y: 130, w: 920, h: 596, classe: 'mm-painel-vidro', html: '' },
-        bloco('mm-apoio-c', 'Há alguns anos, você teve uma <b>crise de dor lombar</b>,<br>foi ao médico e recebeu a orientação de <b>evitar<br>carregar peso</b> enquanto estivesse com dor.', 128, 184, 800, { css: 'font-size:30px;line-height:1.38;color:#eef2e4' }),
-        bloco('mm-disp-c', 'A crise passou,<br>mas até hoje você evita<br><i>carregar peso.</i>', 128, 352, 840, { css: 'font-size:80px;line-height:1.08;white-space:nowrap' }),
+        bloco('mm-apoio-c', 'Há anos, uma <b>crise de dor lombar</b> te orientou a<br><b>evitar carregar peso</b> enquanto houvesse dor.', 128, 176, 800, { css: 'font-size:32px;line-height:1.34;color:#eef2e4' }),
+        bloco('mm-disp-c', 'A crise passou,<br>mas até hoje<br>você evita<br><i style="text-transform:none;font-size:104px;line-height:1;letter-spacing:-.02em;display:inline-block;margin-top:4px">carregar peso.</i>', 128, 288, 860, { css: 'font-size:84px;font-weight:700;text-transform:uppercase;letter-spacing:-.03em;line-height:.98;white-space:nowrap' }),
         { tipo: 'imagem', arq: '../imagens/ia/capa3-sujeito.png', x: 0, y: 0, w: 1080, h: 1350 },
         bloco('mm-assina v', '<span class="ic"><img src="../imagens/simbolo-claro.png"></span><span>@espacomovamais</span>', 620, 1218, 380, {}),
       ],

@@ -8,7 +8,7 @@ Nada a corrigir.
 
 | Card | Tipo | Margem cobrada | Texto mais perto da borda | Título (largura das linhas) | Menor letra para ler | Elementos (nítidos / todos) | Texto mais coberto | Pior contraste |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | capa-editorial (claro) | 80 x 80 px (do estilo) | 83 px, baixo: "@espacomovamais" |  | 26 px | 2 / 2 | nenhum | 3.4: "Há alguns anos, você t…" |
+| 1 | capa-editorial (claro) | 80 x 80 px (do estilo) | 83 px, baixo: "@espacomovamais" |  | 26 px | 2 / 2 | nenhum | 3.2: "Há anos, uma crise de …" |
 | 2 | capa-editorial (creme) | 80 x 80 px (do estilo) | 80 px, esquerda: "Talvez você também ten…" |  | 26 px | 0 / 0 | nenhum | 2.8: "03" |
 | 3 | capa-editorial (profundo) | 80 x 80 px (do estilo) | 77 px, esquerda: "Inclusive, os moviment…" |  | 26 px | 0 / 0 | nenhum | 6.1: "Conforme os sintomas m…" |
 | 4 | capa-editorial (claro) | 80 x 80 px (do estilo) | 80 px, esquerda: "Se hoje você tem dific…" |  | 26 px | 1 / 1 | nenhum | 5.4: "04 / 04" |
