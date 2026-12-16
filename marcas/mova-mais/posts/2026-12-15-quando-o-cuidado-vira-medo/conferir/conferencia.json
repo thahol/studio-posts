@@ -163,81 +163,94 @@
      "id": "t3",
      "papel": "texto",
      "classe": "ed-el",
-     "texto": "A crise passou, / mas até hoje / você evita / carregar peso.",
-     "tam": 118,
-     "fonte": "MM Display",
+     "texto": "A crise passou, / mas até hoje / você evita / carregar / peso.",
+     "tam": 76,
+     "fonte": "MM Sans",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 77,
-      "y": 176,
-      "x2": 613.7,
-      "y2": 621.7,
-      "w": 536.7,
-      "h": 445.7
+      "x": 76,
+      "y": 186,
+      "x2": 581.3,
+      "y2": 653.9,
+      "w": 505.3,
+      "h": 467.9
      },
      "linhas": [
       {
        "texto": "A crise passou,",
-       "tam": 118,
-       "fonte": "MM Display",
+       "tam": 76,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 77,
-        "y": 176,
-        "x2": 613.7,
-        "y2": 288,
-        "w": 536.7,
-        "h": 112
+        "x": 81,
+        "y": 186,
+        "x2": 581.3,
+        "y2": 257,
+        "w": 500.3,
+        "h": 71
        }
       },
       {
        "texto": "mas até hoje",
-       "tam": 118,
-       "fonte": "MM Display",
+       "tam": 76,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 81,
-        "y": 285.9,
-        "x2": 545.9,
-        "y2": 399.9,
-        "w": 464.9,
-        "h": 114
+        "x": 85,
+        "y": 261,
+        "x2": 508.5,
+        "y2": 336,
+        "w": 423.5,
+        "h": 75
        }
       },
       {
        "texto": "você evita",
-       "tam": 118,
-       "fonte": "MM Display",
+       "tam": 76,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 78,
-        "y": 396.8,
-        "x2": 443.8,
-        "y2": 486.8,
-        "w": 365.8,
-        "h": 90
+        "x": 80,
+        "y": 340.1,
+        "x2": 413.2,
+        "y2": 399.1,
+        "w": 333.2,
+        "h": 59
        }
       },
       {
-       "texto": "carregar peso.",
-       "tam": 118,
-       "fonte": "MM Display",
+       "texto": "carregar",
+       "tam": 108,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 81,
-        "y": 524.7,
-        "x2": 611.6,
-        "y2": 621.7,
-        "w": 530.6,
-        "h": 97
+        "x": 84,
+        "y": 446.1,
+        "x2": 567.6,
+        "y2": 535.1,
+        "w": 483.6,
+        "h": 89
+       }
+      },
+      {
+       "texto": "peso.",
+       "tam": 108,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 76,
+        "y": 568.9,
+        "x2": 342.9,
+        "y2": 653.9,
+        "w": 266.9,
+        "h": 85
        }
       }
      ],
      "margens": {
-      "esquerda": 77,
-      "direita": 466.3,
-      "cima": 176,
-      "baixo": 728.3
+      "esquerda": 76,
+      "direita": 498.7,
+      "cima": 186,
+      "baixo": 696.1
      },
      "visivel": true,
      "sobre": [
@@ -245,7 +258,7 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 2.4,
+      "c": 2.37,
       "de": 29
      }
     },
@@ -742,9 +755,9 @@
      "id": "t3",
      "papel": "texto",
      "classe": "ed-el",
-     "texto": "Talvez você também tenha / recebido outras orientações ao / longo da vida:",
-     "tam": 74,
-     "fonte": "MM Display",
+     "texto": "Talvez você também tenha / recebido outras orientações / ao longo da vida:",
+     "tam": 54,
+     "fonte": "MM Sans",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
@@ -752,64 +765,64 @@
      "naCaixa": null,
      "caixa": {
       "x": 80,
-      "y": 194,
-      "x2": 808,
-      "y2": 404.1,
-      "w": 728,
-      "h": 210.1
+      "y": 199,
+      "x2": 804.6,
+      "y2": 374.9,
+      "w": 724.6,
+      "h": 175.9
      },
      "linhas": [
       {
        "texto": "Talvez você também tenha",
-       "tam": 74,
-       "fonte": "MM Display",
+       "tam": 54,
+       "fonte": "MM Sans",
        "caixa": {
         "x": 80,
-        "y": 194,
-        "x2": 701.7,
-        "y2": 250,
-        "w": 621.7,
-        "h": 56
+        "y": 199,
+        "x2": 717.2,
+        "y2": 241,
+        "w": 637.2,
+        "h": 42
        }
       },
       {
-       "texto": "recebido outras orientações ao",
-       "tam": 74,
-       "fonte": "MM Display",
+       "texto": "recebido outras orientações",
+       "tam": 54,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 81,
-        "y": 263.5,
-        "x2": 808,
-        "y2": 334.5,
-        "w": 727,
-        "h": 71
+        "x": 83,
+        "y": 259.5,
+        "x2": 804.6,
+        "y2": 314.5,
+        "w": 721.6,
+        "h": 55
        }
       },
       {
-       "texto": "longo da vida:",
-       "tam": 74,
-       "fonte": "MM Display",
+       "texto": "ao longo da vida:",
+       "tam": 54,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 80,
-        "y": 333.1,
-        "x2": 409.5,
-        "y2": 404.1,
-        "w": 329.5,
-        "h": 71
+        "x": 82,
+        "y": 321.9,
+        "x2": 485.4,
+        "y2": 374.9,
+        "w": 403.4,
+        "h": 53
        }
       }
      ],
      "margens": {
       "esquerda": 80,
-      "direita": 272,
-      "cima": 194,
-      "baixo": 945.9
+      "direita": 275.4,
+      "cima": 199,
+      "baixo": 975.1
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 11.65,
+      "c": 11.68,
       "de": 76
      }
     },
@@ -818,41 +831,41 @@
      "papel": "texto",
      "classe": "ed-el",
      "texto": "01",
-     "tam": 58,
-     "fonte": "MM Display",
+     "tam": 50,
+     "fonte": "MM Serif",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 82,
-      "y": 475,
-      "x2": 121.6,
-      "y2": 519,
-      "w": 39.6,
-      "h": 44
+      "x": 81,
+      "y": 477,
+      "x2": 132,
+      "y2": 515,
+      "w": 51,
+      "h": 38
      },
      "linhas": [
       {
        "texto": "01",
-       "tam": 58,
-       "fonte": "MM Display",
+       "tam": 50,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 82,
-        "y": 475,
-        "x2": 121.6,
-        "y2": 519,
-        "w": 39.6,
-        "h": 44
+        "x": 81,
+        "y": 477,
+        "x2": 132,
+        "y2": 515,
+        "w": 51,
+        "h": 38
        }
       }
      ],
      "margens": {
-      "esquerda": 82,
-      "direita": 958.4,
-      "cima": 475,
-      "baixo": 831
+      "esquerda": 81,
+      "direita": 948,
+      "cima": 477,
+      "baixo": 835
      },
      "visivel": true,
      "sobre": [],
@@ -929,41 +942,41 @@
      "papel": "texto",
      "classe": "ed-el",
      "texto": "02",
-     "tam": 58,
-     "fonte": "MM Display",
+     "tam": 50,
+     "fonte": "MM Serif",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 82,
-      "y": 595,
-      "x2": 130.9,
-      "y2": 639,
-      "w": 48.9,
-      "h": 44
+      "x": 81,
+      "y": 597,
+      "x2": 137,
+      "y2": 635,
+      "w": 56,
+      "h": 38
      },
      "linhas": [
       {
        "texto": "02",
-       "tam": 58,
-       "fonte": "MM Display",
+       "tam": 50,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 82,
-        "y": 595,
-        "x2": 130.9,
-        "y2": 639,
-        "w": 48.9,
-        "h": 44
+        "x": 81,
+        "y": 597,
+        "x2": 137,
+        "y2": 635,
+        "w": 56,
+        "h": 38
        }
       }
      ],
      "margens": {
-      "esquerda": 82,
-      "direita": 949.1,
-      "cima": 595,
-      "baixo": 711
+      "esquerda": 81,
+      "direita": 943,
+      "cima": 597,
+      "baixo": 715
      },
      "visivel": true,
      "sobre": [],
@@ -1027,41 +1040,41 @@
      "papel": "texto",
      "classe": "ed-el",
      "texto": "03",
-     "tam": 58,
-     "fonte": "MM Display",
+     "tam": 50,
+     "fonte": "MM Serif",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 82,
-      "y": 685,
-      "x2": 128.6,
-      "y2": 729,
-      "w": 46.6,
-      "h": 44
+      "x": 81,
+      "y": 687,
+      "x2": 136,
+      "y2": 725,
+      "w": 55,
+      "h": 38
      },
      "linhas": [
       {
        "texto": "03",
-       "tam": 58,
-       "fonte": "MM Display",
+       "tam": 50,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 82,
-        "y": 685,
-        "x2": 128.6,
-        "y2": 729,
-        "w": 46.6,
-        "h": 44
+        "x": 81,
+        "y": 687,
+        "x2": 136,
+        "y2": 725,
+        "w": 55,
+        "h": 38
        }
       }
      ],
      "margens": {
-      "esquerda": 82,
-      "direita": 951.4,
-      "cima": 685,
-      "baixo": 621
+      "esquerda": 81,
+      "direita": 944,
+      "cima": 687,
+      "baixo": 625
      },
      "visivel": true,
      "sobre": [],
@@ -1137,88 +1150,88 @@
      "id": "t10",
      "papel": "texto",
      "classe": "ed-el",
-     "texto": "Adaptações necessárias enquanto / você sente dor não precisam e / nem devem ser mantidas p",
-     "tam": 84,
-     "fonte": "MM Display",
+     "texto": "Adaptações necessárias / enquanto você sente dor não / precisam e nem devem ser / mantidas",
+     "tam": 62,
+     "fonte": "MM Sans",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 78,
-      "y": 854,
-      "x2": 963.4,
-      "y2": 1154.9,
-      "w": 885.4,
-      "h": 300.9
+      "x": 81,
+      "y": 840,
+      "x2": 915.5,
+      "y2": 1107.6,
+      "w": 834.5,
+      "h": 267.6
      },
      "linhas": [
       {
-       "texto": "Adaptações necessárias enquanto",
-       "tam": 84,
-       "fonte": "MM Display",
-       "caixa": {
-        "x": 78,
-        "y": 854,
-        "x2": 963.4,
-        "y2": 936,
-        "w": 885.4,
-        "h": 82
-       }
-      },
-      {
-       "texto": "você sente dor não precisam e",
-       "tam": 84,
-       "fonte": "MM Display",
-       "caixa": {
-        "x": 78,
-        "y": 933,
-        "x2": 865.2,
-        "y2": 1014,
-        "w": 787.2,
-        "h": 81
-       }
-      },
-      {
-       "texto": "nem devem ser mantidas pelo",
-       "tam": 84,
-       "fonte": "MM Display",
+       "texto": "Adaptações necessárias",
+       "tam": 62,
+       "fonte": "MM Sans",
        "caixa": {
         "x": 81,
-        "y": 1011.9,
-        "x2": 878.7,
-        "y2": 1092.9,
-        "w": 797.7,
-        "h": 81
+        "y": 840,
+        "x2": 748,
+        "y2": 901,
+        "w": 667,
+        "h": 61
        }
       },
       {
-       "texto": "resto da vida.",
-       "tam": 84,
-       "fonte": "MM Display",
+       "texto": "enquanto você sente dor não",
+       "tam": 62,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 81,
-        "y": 1090.9,
-        "x2": 445,
-        "y2": 1154.9,
-        "w": 364,
-        "h": 64
+        "x": 82,
+        "y": 908.2,
+        "x2": 871.9,
+        "y2": 969.2,
+        "w": 789.9,
+        "h": 61
+       }
+      },
+      {
+       "texto": "precisam e nem devem ser",
+       "tam": 62,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 84,
+        "y": 977.4,
+        "x2": 811.2,
+        "y2": 1037.4,
+        "w": 727.2,
+        "h": 60
+       }
+      },
+      {
+       "texto": "mantidas pelo resto da vida.",
+       "tam": 62,
+       "fonte": "MM Serif",
+       "caixa": {
+        "x": 84,
+        "y": 1044.6,
+        "x2": 915.5,
+        "y2": 1107.6,
+        "w": 831.5,
+        "h": 63
        }
       }
      ],
      "margens": {
-      "esquerda": 78,
-      "direita": 116.6,
-      "cima": 854,
-      "baixo": 195.1
+      "esquerda": 81,
+      "direita": 164.5,
+      "cima": 840,
+      "baixo": 242.4
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 8.93,
-      "de": 67
+      "c": 9.07,
+      "de": 68
      }
     },
     {
@@ -1398,101 +1411,101 @@
      "id": "t2",
      "papel": "texto",
      "classe": "ed-el",
-     "texto": "Inclusive, os / movimentos que você / precisou evitar durante / uma crise podem fazer / pa",
-     "tam": 122,
-     "fonte": "MM Display",
+     "texto": "Inclusive, os movimentos / que você precisou evitar / durante uma crise / podem fazer part",
+     "tam": 84,
+     "fonte": "MM Sans",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 81,
-      "y": 197,
-      "x2": 992.7,
-      "y2": 772.7,
-      "w": 911.7,
-      "h": 575.7
+      "x": 77,
+      "y": 203,
+      "x2": 991.9,
+      "y2": 620.8,
+      "w": 914.9,
+      "h": 417.8
      },
      "linhas": [
       {
-       "texto": "Inclusive, os",
-       "tam": 122,
-       "fonte": "MM Display",
+       "texto": "Inclusive, os movimentos",
+       "tam": 84,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 94,
-        "y": 197,
-        "x2": 557.7,
-        "y2": 309,
-        "w": 463.7,
-        "h": 112
+        "x": 87,
+        "y": 203,
+        "x2": 991.9,
+        "y2": 275,
+        "w": 904.9,
+        "h": 72
        }
       },
       {
-       "texto": "movimentos que você",
-       "tam": 122,
-       "fonte": "MM Display",
+       "texto": "que você precisou evitar",
+       "tam": 84,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 93,
-        "y": 311.7,
-        "x2": 935,
-        "y2": 428.7,
-        "w": 842,
-        "h": 117
+        "x": 84,
+        "y": 289.2,
+        "x2": 972.6,
+        "y2": 372.2,
+        "w": 888.6,
+        "h": 83
        }
       },
       {
-       "texto": "precisou evitar durante",
-       "tam": 122,
-       "fonte": "MM Display",
+       "texto": "durante uma crise",
+       "tam": 84,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 93,
-        "y": 426.3,
-        "x2": 985.9,
-        "y2": 543.3,
-        "w": 892.9,
-        "h": 117
+        "x": 84,
+        "y": 379.4,
+        "x2": 745.9,
+        "y2": 442.4,
+        "w": 661.9,
+        "h": 63
        }
       },
       {
-       "texto": "uma crise podem fazer",
-       "tam": 122,
-       "fonte": "MM Display",
+       "texto": "podem fazer parte do",
+       "tam": 84,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 93,
-        "y": 540,
-        "x2": 992.7,
-        "y2": 658,
-        "w": 899.7,
-        "h": 118
+        "x": 77,
+        "y": 465.6,
+        "x2": 975.2,
+        "y2": 551.6,
+        "w": 898.2,
+        "h": 86
        }
       },
       {
-       "texto": "parte do tratamento.",
-       "tam": 122,
-       "fonte": "MM Display",
+       "texto": "tratamento.",
+       "tam": 84,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 81,
-        "y": 655.7,
-        "x2": 919.3,
-        "y2": 772.7,
-        "w": 838.3,
-        "h": 117
+        "x": 85,
+        "y": 563.8,
+        "x2": 580.5,
+        "y2": 620.8,
+        "w": 495.5,
+        "h": 57
        }
       }
      ],
      "margens": {
-      "esquerda": 81,
-      "direita": 87.3,
-      "cima": 197,
-      "baixo": 577.3
+      "esquerda": 77,
+      "direita": 88.1,
+      "cima": 203,
+      "baixo": 729.3
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 7.05,
-      "de": 59
+      "c": 6.83,
+      "de": 58
      }
     },
     {
@@ -1774,8 +1787,8 @@
      "papel": "texto",
      "classe": "ed-el",
      "texto": "Se hoje você tem dificuldade para / carregar peso, se abaixar ou realizar / alguma ativida",
-     "tam": 70,
-     "fonte": "MM Display",
+     "tam": 52,
+     "fonte": "MM Sans",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
@@ -1783,90 +1796,90 @@
      "naCaixa": null,
      "caixa": {
       "x": 80,
-      "y": 773,
-      "x2": 870.1,
-      "y2": 1104.2,
-      "w": 790.1,
-      "h": 331.2
+      "y": 778,
+      "x2": 913.4,
+      "y2": 1061.8,
+      "w": 833.4,
+      "h": 283.8
      },
      "linhas": [
       {
        "texto": "Se hoje você tem dificuldade para",
-       "tam": 70,
-       "fonte": "MM Display",
+       "tam": 52,
+       "fonte": "MM Sans",
        "caixa": {
         "x": 82,
-        "y": 773,
-        "x2": 818.1,
-        "y2": 842,
-        "w": 736.1,
-        "h": 69
+        "y": 778,
+        "x2": 847.7,
+        "y2": 830,
+        "w": 765.7,
+        "h": 52
        }
       },
       {
        "texto": "carregar peso, se abaixar ou realizar",
-       "tam": 70,
-       "fonte": "MM Display",
+       "tam": 52,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 81,
-        "y": 839.8,
-        "x2": 870.1,
-        "y2": 907.8,
-        "w": 789.1,
-        "h": 68
+        "x": 82,
+        "y": 836.2,
+        "x2": 913.4,
+        "y2": 887.2,
+        "w": 831.4,
+        "h": 51
        }
       },
       {
        "texto": "alguma atividade física, podemos",
-       "tam": 70,
-       "fonte": "MM Display",
+       "tam": 52,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 81,
-        "y": 904.6,
-        "x2": 820.9,
-        "y2": 973.6,
-        "w": 739.9,
-        "h": 69
+        "x": 82,
+        "y": 892.4,
+        "x2": 847.1,
+        "y2": 944.4,
+        "w": 765.1,
+        "h": 52
        }
       },
       {
        "texto": "trabalhar justamente essas",
-       "tam": 70,
-       "fonte": "MM Display",
+       "tam": 52,
+       "fonte": "MM Serif",
        "caixa": {
         "x": 80,
-        "y": 971.4,
-        "x2": 686.7,
-        "y2": 1039.4,
-        "w": 606.7,
-        "h": 68
+        "y": 949.6,
+        "x2": 747.4,
+        "y2": 1003.6,
+        "w": 667.4,
+        "h": 54
        }
       },
       {
        "texto": "dificuldades durante a fisioterapia.",
-       "tam": 70,
-       "fonte": "MM Display",
+       "tam": 52,
+       "fonte": "MM Sans",
        "caixa": {
-        "x": 80,
-        "y": 1036.2,
-        "x2": 863,
-        "y2": 1104.2,
-        "w": 783,
-        "h": 68
+        "x": 82,
+        "y": 1007.8,
+        "x2": 912.9,
+        "y2": 1061.8,
+        "w": 830.9,
+        "h": 54
        }
       }
      ],
      "margens": {
       "esquerda": 80,
-      "direita": 209.9,
-      "cima": 773,
-      "baixo": 245.8
+      "direita": 166.6,
+      "cima": 778,
+      "baixo": 288.3
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 5.6,
+      "c": 5.67,
       "de": 51
      }
     },

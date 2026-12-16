@@ -186,7 +186,7 @@
 /* faixa de contraste: palavra-chave em fundo escuro, texto claro */
 .mm-h .mm-faixa { background: #33402c; color: #f1f1f1; padding: 0 0.2em 0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; font-style: italic; }
 /* lista numerada com fios finos */
-.mm-num { font-family: 'MM Sans', sans-serif; color: #33402c; }
+.mm-num { font-family: 'MM Serif', serif; font-style: italic; font-weight: 700; font-size: 50px; line-height: 1; color: #7f9660; }
 .mm-num p { display: flex; align-items: baseline; gap: 30px; margin: 0; padding: 20px 0; border-top: 2px solid rgba(51, 64, 44, 0.28); line-height: 1.25; }
 .mm-num p:last-child { border-bottom: 2px solid rgba(51, 64, 44, 0.28); }
 .mm-num b { font-family: 'MM Serif', serif; font-style: italic; font-weight: 400; font-size: 1.15em; color: #5f7a4a; min-width: 2.2em; }
@@ -207,8 +207,9 @@
 @font-face { font-family: 'MM Display'; font-weight: 400; font-style: normal; src: url('fontes/instrument-serif-latin-400-normal.woff2') format('woff2'); font-display: block; }
 @font-face { font-family: 'MM Display'; font-weight: 400; font-style: italic; src: url('fontes/instrument-serif-latin-400-italic.woff2') format('woff2'); font-display: block; }
 /* v8 (2026-12-16): serifa display condensada (Instrument Serif), sans leve, microtipografia */
-.mm-disp { font-family: 'MM Display', 'MM Serif', serif; font-weight: 400; letter-spacing: -0.022em; line-height: .94; color: #26311f; }
-.mm-disp i { font-style: italic; letter-spacing: -0.03em; }
+/* v9: paleta tipografica OFICIAL: Mulish (base) + Droid Serif (Noto Serif) italico nos destaques */
+.mm-disp { font-family: 'MM Sans', sans-serif; font-weight: 400; letter-spacing: -0.022em; line-height: 1.04; color: #26311f; }
+.mm-disp i { font-family: 'MM Serif', serif; font-style: italic; font-weight: 700; letter-spacing: -0.015em; }
 .mm-nota { font-family: 'MM Sans', sans-serif; font-weight: 400; font-size: 26px; line-height: 1.42; color: #26311f; }
 .mm-micro { font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: .16em; text-transform: uppercase; color: #26311f; white-space: nowrap; }
 .mm-micro.d { text-align: right; }
@@ -216,11 +217,11 @@
 .mm-contorno { font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: .04em; color: #f1f1f1; text-align: center; padding: 14px 0; border-radius: 999px; border: 1.5px solid rgba(241,241,241,.8); }
 .mm-fantasma { font-family: 'MM Display', serif; font-style: italic; font-weight: 400; letter-spacing: -0.05em; line-height: .8; white-space: nowrap; }
 .mm-contorno-esc { font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: .04em; color: #26311f; text-align: center; padding: 14px 0; border-radius: 999px; border: 1.5px solid rgba(38,49,31,.7); }
-.mm-num { font-family: 'MM Display', serif; font-style: italic; font-weight: 400; font-size: 58px; line-height: 1; color: #7f9660; letter-spacing: -0.02em; }
+.mm-num { font-family: 'MM Serif', serif; font-style: italic; font-weight: 700; font-size: 50px; line-height: 1; color: #7f9660; }
 .mm-lista { font-family: 'MM Sans', sans-serif; font-weight: 400; font-size: 34px; line-height: 1.25; color: #26311f; }
 .mm-micro-c { font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: .16em; text-transform: uppercase; color: #cfd8bd; white-space: nowrap; }
 .mm-micro-c.d { text-align: right; }
-.mm-disp-c { font-family: 'MM Display', serif; font-weight: 400; letter-spacing: -0.022em; line-height: .94; color: #f1f1f1; }
-.mm-disp-c i { font-style: italic; color: #cfdcb4; letter-spacing: -0.03em; }
+.mm-disp-c { font-family: 'MM Sans', sans-serif; font-weight: 400; letter-spacing: -0.022em; line-height: 1.04; color: #f1f1f1; }
+.mm-disp-c i { font-family: 'MM Serif', serif; font-style: italic; font-weight: 700; color: #cfdcb4; letter-spacing: -0.015em; }
 .mm-apoio-c { font-family: 'MM Sans', sans-serif; font-weight: 400; font-size: 30px; line-height: 1.38; color: #cfd8bd; }
 .mm-apoio-c b { font-weight: 700; color: #f1f1f1; }
