@@ -226,3 +226,14 @@
 .mm-apoio-c { font-family: 'MM Sans', sans-serif; font-weight: 400; font-size: 30px; line-height: 1.38; color: #cfd8bd; }
 .mm-apoio-c b { font-weight: 700; color: #f1f1f1; }
 .mm-painel-vidro { border-radius: 44px; background: linear-gradient(150deg, rgba(120,142,96,.46), rgba(40,54,36,.62)); border: 1.5px solid rgba(255,255,255,.42); box-shadow: 0 30px 70px rgba(20,28,16,.28), inset 0 2px 0 rgba(255,255,255,.38), inset 0 -1px 0 rgba(255,255,255,.12); -webkit-backdrop-filter: blur(34px) saturate(1.25); backdrop-filter: blur(34px) saturate(1.25); }
+
+/* assinatura refinada: pilula com medalhao do simbolo + @ espacado */
+.mm-assina { display:flex; align-items:center; gap:14px; box-sizing:border-box; width:380px; height:68px; padding:0 28px 0 12px; border-radius:999px; font-family:'MM Sans',sans-serif; font-weight:600; font-size:26px; letter-spacing:.05em; white-space:nowrap; }
+.mm-assina .ic { flex:0 0 44px; width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+.mm-assina .ic img { width:26px; height:auto; display:block; }
+.mm-assina.v { color:#1f291a; background:linear-gradient(135deg, rgba(250,247,240,.74), rgba(232,227,214,.52)); border:1px solid rgba(255,255,255,.78); box-shadow:0 10px 28px rgba(20,28,16,.20), inset 0 1.5px 0 rgba(255,255,255,.9); -webkit-backdrop-filter:blur(18px) saturate(1.2); backdrop-filter:blur(18px) saturate(1.2); }
+.mm-assina.v .ic { background:#33402c; }
+.mm-assina.c { color:#f1f1f1; border:1px solid rgba(241,241,241,.55); background:rgba(255,255,255,.05); box-shadow:inset 0 1px 0 rgba(255,255,255,.18); }
+.mm-assina.c .ic { background:#a7b67f; }
+.mm-assina.e { color:#26311f; border:1px solid rgba(38,49,31,.45); background:rgba(255,255,255,.35); box-shadow:inset 0 1px 0 rgba(255,255,255,.8); }
+.mm-assina.e .ic { background:#33402c; }

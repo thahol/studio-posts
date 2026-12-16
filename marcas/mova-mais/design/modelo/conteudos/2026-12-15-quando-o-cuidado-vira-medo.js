@@ -44,15 +44,14 @@ window.CARROSSEL = {
       elementos: [
         foto('capa3-base.png'),
         // palavra-grafismo: "peso" tom sobre tom, sangrando pela borda, POR TRAS do corpo
-        { tipo: 'bloco', camada: 'atras', nome: 'grafismo-peso', x: 0, y: 0, w: 1080, h: 1350, html: '<svg width="1080" height="1350" viewBox="0 0 1080 1350" style="overflow:hidden"><text x="600" y="850" font-family="MM Serif" font-style="italic" font-weight="700" font-size="215" letter-spacing="-8" fill="#6f8052" fill-opacity=".42">peso</text></svg>' },
-        bloco('mm-micro', 'Dor lombar', 80, 80, 400, { css: 'color:#141a10;font-weight:700' }),
+        { tipo: 'bloco', camada: 'atras', nome: 'grafismo-peso', x: 0, y: 0, w: 1080, h: 1350, html: '<svg width="1080" height="1350" viewBox="0 0 1080 1350" style="overflow:hidden"><text x="290" y="1010" font-family="MM Serif" font-style="italic" font-weight="700" font-size="580" letter-spacing="-26" fill="#6f8052" fill-opacity=".5">peso</text></svg>' },
         bloco('mm-micro d', '01 / 04', 780, 80, 220, {}),
         // quadro de vidro verde que abraca pre-titulo + titulo (o corpo passa por cima da borda de baixo)
-        { tipo: 'bloco', camada: 'atras', nome: 'painel-vidro', x: 56, y: 124, w: 900, h: 480, classe: 'mm-painel-vidro', html: '' },
-        bloco('mm-apoio-c', 'Há alguns anos, você teve uma <b>crise de dor lombar</b>,<br>foi ao médico e recebeu a orientação de <b>evitar<br>carregar peso</b> enquanto estivesse com dor.', 104, 160, 800, { css: 'font-size:30px;line-height:1.38;color:#eef2e4' }),
-        bloco('mm-disp-c', 'A crise passou,<br>mas até hoje você evita<br><i>carregar peso.</i>', 104, 318, 840, { css: 'font-size:72px;line-height:1.08;white-space:nowrap' }),
+        { tipo: 'bloco', camada: 'atras', nome: 'painel-vidro', x: 80, y: 130, w: 920, h: 596, classe: 'mm-painel-vidro', html: '' },
+        bloco('mm-apoio-c', 'Há alguns anos, você teve uma <b>crise de dor lombar</b>,<br>foi ao médico e recebeu a orientação de <b>evitar<br>carregar peso</b> enquanto estivesse com dor.', 128, 184, 800, { css: 'font-size:30px;line-height:1.38;color:#eef2e4' }),
+        bloco('mm-disp-c', 'A crise passou,<br>mas até hoje você evita<br><i>carregar peso.</i>', 128, 352, 840, { css: 'font-size:80px;line-height:1.08;white-space:nowrap' }),
         { tipo: 'imagem', arq: '../imagens/ia/capa3-sujeito.png', x: 0, y: 0, w: 1080, h: 1350 },
-        bloco('mm-vidro', '@espacomovamais', 640, 1218, 360, {}),
+        bloco('mm-assina v', '<span class="ic"><img src="../imagens/simbolo-claro.png"></span><span>@espacomovamais</span>', 620, 1218, 380, {}),
       ],
     },
     // 2. LEITURA (arquetipo B): intro curta, lista com numerais italicos sem divisorias, a frase final e o destaque.
@@ -69,7 +68,7 @@ window.CARROSSEL = {
         bloco('mm-num', '03', 80, 680, 110, {}),
         bloco('mm-lista', 'Procure o Pilates por ser uma<br>atividade sem impacto.', 200, 688, 760, {}),
         bloco('mm-disp', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 80, 830, 920, { css: 'font-size:62px;color:#33402c;line-height:1.1' }),
-        bloco('mm-contorno-esc', '@espacomovamais', 640, 1218, 360, {}),
+        bloco('mm-assina e', '<span class="ic"><img src="../imagens/simbolo-claro.png"></span><span>@espacomovamais</span>', 620, 1218, 380, {}),
       ],
     },
     // 3. REINTERPRETACAO (arquetipo D, manifesto): a frase inteira e o grafismo; um arco fino estrutural.
@@ -80,7 +79,7 @@ window.CARROSSEL = {
         bloco('mm-micro-c d', '03 / 04', 780, 80, 220, {}),
         bloco('mm-disp-c', 'Inclusive, os movimentos que você precisou evitar durante uma crise <i>podem fazer parte do tratamento.</i>', 80, 190, 920, { css: 'font-size:84px;line-height:1.05' }),
         bloco('mm-apoio-c', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 540, 960, 460, {}),
-        bloco('mm-contorno', '@espacomovamais', 640, 1218, 360, {}),
+        bloco('mm-assina c', '<span class="ic"><img src="../imagens/simbolo-escuro.png"></span><span>@espacomovamais</span>', 620, 1218, 380, {}),
       ],
     },
     // 4. ENCERRAMENTO (arquetipo F): still life assimetrico, frase em escala secundaria, assinatura.
@@ -90,7 +89,7 @@ window.CARROSSEL = {
         { ...foto('post01-fecho-magic-circle.png'), w: 1188, h: 1485 },
         bloco('mm-micro', '04 / 04', 80, 1232, 220, { css: 'color:#26311f' }),
         bloco('mm-disp', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física, podemos trabalhar <i>justamente essas dificuldades</i> durante a fisioterapia.', 80, 770, 880, { css: 'font-size:52px;color:#1f291a;line-height:1.1' }),
-        bloco('mm-vidro', '@espacomovamais', 640, 1218, 360, {}),
+        bloco('mm-assina v', '<span class="ic"><img src="../imagens/simbolo-claro.png"></span><span>@espacomovamais</span>', 620, 1218, 380, {}),
       ],
     },
   ],
