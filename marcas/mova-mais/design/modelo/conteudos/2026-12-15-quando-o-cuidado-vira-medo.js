@@ -47,9 +47,10 @@ window.CARROSSEL = {
         { tipo: 'bloco', camada: 'atras', nome: 'grafismo-peso', x: 0, y: 0, w: 1080, h: 1350, html: '<svg width="1080" height="1350" viewBox="0 0 1080 1350" style="overflow:hidden"><text x="440" y="1010" font-family="MM Display" font-style="italic" font-size="580" letter-spacing="-29" fill="#6f8052" fill-opacity=".42">peso</text></svg>' },
         bloco('mm-micro', 'Dor lombar', 80, 80, 400, { css: 'color:#141a10;font-weight:700' }),
         bloco('mm-micro d', '01 / 04', 780, 80, 220, {}),
-        bloco('mm-disp', 'A crise passou,<br>mas até hoje<br>você evita<br><i style="font-size:108px;line-height:1.1">carregar peso.</i>', 80, 172, 640, { css: 'font-size:76px' }),
-        { tipo: 'bloco', camada: 'atras', nome: 'fio', x: 706, y: 186, w: 2, h: 300, html: '<div style="width:1.5px;height:300px;background:#26311f;opacity:.55"></div>' },
-        bloco('mm-nota', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 730, 180, 270, {}),
+        // quadro de vidro verde que abraca pre-titulo + titulo (o corpo passa por cima da borda de baixo)
+        { tipo: 'bloco', camada: 'atras', nome: 'painel-vidro', x: 56, y: 124, w: 852, h: 540, classe: 'mm-painel-vidro', html: '' },
+        bloco('mm-apoio-c', 'Há alguns anos, você teve uma <b>crise de dor lombar</b>,<br>foi ao médico e recebeu a orientação de <b>evitar<br>carregar peso</b> enquanto estivesse com dor.', 104, 164, 780, { css: 'font-size:26px;line-height:1.4;color:#dfe6d0' }),
+        bloco('mm-disp-c', 'A crise passou,<br>mas até hoje<br>você evita<br><i style="font-size:104px;line-height:.82;white-space:nowrap;display:inline-block;margin-top:6px">carregar peso.</i>', 104, 282, 780, { css: 'font-size:76px' }),
         { tipo: 'imagem', arq: '../imagens/ia/capa3-sujeito.png', x: 0, y: 0, w: 1080, h: 1350 },
         bloco('mm-vidro', '@espacomovamais', 640, 1218, 360, {}),
       ],
@@ -68,7 +69,7 @@ window.CARROSSEL = {
         bloco('mm-num', '03', 80, 680, 110, {}),
         bloco('mm-lista', 'Procure o Pilates por ser uma<br>atividade sem impacto.', 200, 688, 760, {}),
         bloco('mm-disp', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 80, 830, 920, { css: 'font-size:62px;color:#33402c;line-height:1.1' }),
-        bloco('mm-contorno-esc', '@espacomovamais', 80, 1218, 360, {}),
+        bloco('mm-contorno-esc', '@espacomovamais', 640, 1218, 360, {}),
       ],
     },
     // 3. REINTERPRETACAO (arquetipo D, manifesto): a frase inteira e o grafismo; um arco fino estrutural.

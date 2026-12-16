@@ -104,8 +104,8 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 3.32,
-      "de": 41
+      "c": 3.27,
+      "de": 40
      }
     },
     {
@@ -163,7 +163,84 @@
      "id": "t3",
      "papel": "texto",
      "classe": "ed-el",
-     "texto": "A crise passou, / mas até hoje / você evita / carregar / peso.",
+     "texto": "Há alguns anos, você teve uma crise de dor lombar , / foi ao médico e recebeu a orientação",
+     "tam": 26,
+     "fonte": "MM Sans",
+     "opacidade": 1,
+     "desfoque": 0,
+     "girado": false,
+     "decorativo": false,
+     "naCaixa": null,
+     "caixa": {
+      "x": 104,
+      "y": 171,
+      "x2": 728.5,
+      "y2": 269.8,
+      "w": 624.5,
+      "h": 98.8
+     },
+     "linhas": [
+      {
+       "texto": "Há alguns anos, você teve uma crise de dor lombar ,",
+       "tam": 26,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 106,
+        "y": 171,
+        "x2": 728.5,
+        "y2": 197,
+        "w": 622.5,
+        "h": 26
+       }
+      },
+      {
+       "texto": "foi ao médico e recebeu a orientação de evitar",
+       "tam": 26,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 104,
+        "y": 207.4,
+        "x2": 658.7,
+        "y2": 232.4,
+        "w": 554.7,
+        "h": 25
+       }
+      },
+      {
+       "texto": "carregar peso enquanto estivesse com dor.",
+       "tam": 26,
+       "fonte": "MM Sans",
+       "caixa": {
+        "x": 105,
+        "y": 243.8,
+        "x2": 622.4,
+        "y2": 269.8,
+        "w": 517.4,
+        "h": 26
+       }
+      }
+     ],
+     "margens": {
+      "esquerda": 104,
+      "direita": 351.5,
+      "cima": 171,
+      "baixo": 1080.2
+     },
+     "visivel": true,
+     "sobre": [
+      "frente-1"
+     ],
+     "cobertura": 0,
+     "contraste": {
+      "c": 4.78,
+      "de": 49
+     }
+    },
+    {
+     "id": "t4",
+     "papel": "texto",
+     "classe": "ed-el",
+     "texto": "A crise passou, / mas até hoje / você evita",
      "tam": 76,
      "fonte": "MM Sans",
      "opacidade": 1,
@@ -172,12 +249,12 @@
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 76,
-      "y": 186,
-      "x2": 581.3,
-      "y2": 653.9,
-      "w": 505.3,
-      "h": 467.9
+      "x": 104,
+      "y": 296,
+      "x2": 605.3,
+      "y2": 509.1,
+      "w": 501.3,
+      "h": 213.1
      },
      "linhas": [
       {
@@ -185,10 +262,10 @@
        "tam": 76,
        "fonte": "MM Sans",
        "caixa": {
-        "x": 81,
-        "y": 186,
-        "x2": 581.3,
-        "y2": 257,
+        "x": 105,
+        "y": 296,
+        "x2": 605.3,
+        "y2": 367,
         "w": 500.3,
         "h": 71
        }
@@ -198,10 +275,10 @@
        "tam": 76,
        "fonte": "MM Sans",
        "caixa": {
-        "x": 85,
-        "y": 261,
-        "x2": 508.5,
-        "y2": 336,
+        "x": 109,
+        "y": 371,
+        "x2": 532.5,
+        "y2": 446,
         "w": 423.5,
         "h": 75
        }
@@ -211,46 +288,20 @@
        "tam": 76,
        "fonte": "MM Sans",
        "caixa": {
-        "x": 80,
-        "y": 340.1,
-        "x2": 413.2,
-        "y2": 399.1,
+        "x": 104,
+        "y": 450.1,
+        "x2": 437.2,
+        "y2": 509.1,
         "w": 333.2,
         "h": 59
-       }
-      },
-      {
-       "texto": "carregar",
-       "tam": 108,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 84,
-        "y": 446.1,
-        "x2": 567.6,
-        "y2": 535.1,
-        "w": 483.6,
-        "h": 89
-       }
-      },
-      {
-       "texto": "peso.",
-       "tam": 108,
-       "fonte": "MM Serif",
-       "caixa": {
-        "x": 76,
-        "y": 568.9,
-        "x2": 342.9,
-        "y2": 653.9,
-        "w": 266.9,
-        "h": 85
        }
       }
      ],
      "margens": {
-      "esquerda": 76,
-      "direita": 498.7,
-      "cima": 186,
-      "baixo": 696.1
+      "esquerda": 104,
+      "direita": 474.7,
+      "cima": 296,
+      "baixo": 840.9
      },
      "visivel": true,
      "sobre": [
@@ -258,141 +309,50 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 2.37,
-      "de": 29
+      "c": 5.88,
+      "de": 58
      }
     },
     {
-     "id": "t4",
+     "id": "t5",
      "papel": "texto",
-     "classe": "ed-el",
-     "texto": "Há alguns anos, você / teve uma crise de dor / lombar, foi ao médico / e recebeu a / orien",
-     "tam": 26,
-     "fonte": "MM Sans",
+     "classe": "i",
+     "texto": "carregar peso.",
+     "tam": 104,
+     "fonte": "MM Serif",
      "opacidade": 1,
      "desfoque": 0,
      "girado": false,
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 730,
-      "y": 187,
-      "x2": 987,
-      "y2": 466.3,
-      "w": 257,
-      "h": 279.3
+      "x": 108,
+      "y": 547.1,
+      "x2": 850,
+      "y2": 633.1,
+      "w": 742,
+      "h": 86
      },
      "linhas": [
       {
-       "texto": "Há alguns anos, você",
-       "tam": 26,
-       "fonte": "MM Sans",
+       "texto": "carregar peso.",
+       "tam": 104,
+       "fonte": "MM Serif",
        "caixa": {
-        "x": 732,
-        "y": 187,
-        "x2": 984.9,
-        "y2": 213,
-        "w": 252.9,
-        "h": 26
-       }
-      },
-      {
-       "texto": "teve uma crise de dor",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 730,
-        "y": 223.9,
-        "x2": 987,
-        "y2": 244.9,
-        "w": 257,
-        "h": 21
-       }
-      },
-      {
-       "texto": "lombar, foi ao médico",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 732,
-        "y": 260.8,
-        "x2": 985.5,
-        "y2": 283.8,
-        "w": 253.5,
-        "h": 23
-       }
-      },
-      {
-       "texto": "e recebeu a",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 731,
-        "y": 297.7,
-        "x2": 866.6,
-        "y2": 318.7,
-        "w": 135.6,
-        "h": 21
-       }
-      },
-      {
-       "texto": "orientação de evitar",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 731,
-        "y": 334.6,
-        "x2": 969.9,
-        "y2": 359.6,
-        "w": 238.9,
-        "h": 25
-       }
-      },
-      {
-       "texto": "carregar peso",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 731,
-        "y": 377.5,
-        "x2": 895.4,
-        "y2": 397.5,
-        "w": 164.4,
-        "h": 20
-       }
-      },
-      {
-       "texto": "enquanto estivesse",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 731,
-        "y": 409.4,
-        "x2": 960.2,
-        "y2": 434.4,
-        "w": 229.2,
-        "h": 25
-       }
-      },
-      {
-       "texto": "com dor.",
-       "tam": 26,
-       "fonte": "MM Sans",
-       "caixa": {
-        "x": 731,
-        "y": 445.3,
-        "x2": 831.4,
-        "y2": 466.3,
-        "w": 100.4,
-        "h": 21
+        "x": 108,
+        "y": 547.1,
+        "x2": 850,
+        "y2": 633.1,
+        "w": 742,
+        "h": 86
        }
       }
      ],
      "margens": {
-      "esquerda": 730,
-      "direita": 93,
-      "cima": 187,
-      "baixo": 883.7
+      "esquerda": 108,
+      "direita": 230,
+      "cima": 547.1,
+      "baixo": 716.9
      },
      "visivel": true,
      "sobre": [
@@ -400,12 +360,12 @@
      ],
      "cobertura": 0,
      "contraste": {
-      "c": 4.89,
-      "de": 46
+      "c": 5.04,
+      "de": 50
      }
     },
     {
-     "id": "t5",
+     "id": "t6",
      "papel": "texto",
      "classe": "ed-el",
      "texto": "@espacomovamais",
@@ -1247,9 +1207,9 @@
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 134.4,
+      "x": 694.4,
       "y": 1240,
-      "x2": 384.6,
+      "x2": 944.6,
       "y2": 1265,
       "w": 250.2,
       "h": 25
@@ -1260,9 +1220,9 @@
        "tam": 26,
        "fonte": "MM Sans",
        "caixa": {
-        "x": 134.4,
+        "x": 694.4,
         "y": 1240,
-        "x2": 384.6,
+        "x2": 944.6,
         "y2": 1265,
         "w": 250.2,
         "h": 25
@@ -1270,8 +1230,8 @@
       }
      ],
      "margens": {
-      "esquerda": 134.4,
-      "direita": 695.4,
+      "esquerda": 694.4,
+      "direita": 135.4,
       "cima": 1240,
       "baixo": 85
      },
@@ -1279,8 +1239,8 @@
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 11.03,
-      "de": 73
+      "c": 10.75,
+      "de": 72
      }
     }
    ],
