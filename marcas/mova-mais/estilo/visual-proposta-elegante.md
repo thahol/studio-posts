@@ -28,3 +28,9 @@ B) Com foto (equipe, espaço, depoimentos, alguns educativos). Foto em close, se
 
 ## Mudanças no post 01
 Capa: fundo verde escuro com círculos finos; frase em serifa grande com "medo" ou "carregar peso" em itálico; sem barra e sem caixa. Slides 2-3: menos caixas, mais ar. Slide 4 fecha no verde da capa.
+
+## Fotografia com IA (diretriz da Thaís, 2026-12-16: estilo/diretrizes-fotografia-ia.md)
+- Duas categorias que não se misturam: institucional autêntica (fotos reais da Mova Mais: equipe, espaço, atendimento) e editorial conceitual (IA, representa ideia, nunca simula a clínica, pessoas reais da equipe ou atendimento).
+- IA: sem rosto quando possível, close de corpo, gesto, tecido, still life, luz de janela, sem texto/logo na imagem, espaço negativo planejado para o texto.
+- Imagem gerada que possa ser confundida com registro real deve ser identificada como ilustrativa.
+- Antes de gerar: prompt = conceito + assunto + linguagem + composição + luz + cor + espaço do texto + master prompt + restrições. Magnific só com "pode".
