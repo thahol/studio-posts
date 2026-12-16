@@ -42,11 +42,13 @@ window.CARROSSEL = {
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
-        foto('post01-capa-bola-pilates-tratada.png'),
+        foto('post01-capa-base.png'),
         simbolo('simbolo-escuro.png', 80, 86, 62),
         caps('Espaço Mova Mais', 160, 84, 560),
         caps('01 / 04', 780, 84, 220, true),
-        bloco('mm-h mm-sobre-foto', 'A crise passou,<br>mas até hoje<br>você evita<br><i>carregar peso.</i>', 80, 200, 940, { css: 'font-size:112px' }),
+        bloco('mm-h mm-centro', 'A crise passou,<br>mas até hoje<br>você evita<br><i style="color:#f1f1f1">carregar peso.</i>', 110, 322, 860, { css: 'font-size:92px;color:#f1f1f1' }),
+        // o sujeito (mao + bola) fica POR CIMA do texto, com a sombra projetada: a mao cobre a base da frase
+        { tipo: 'imagem', arq: '../imagens/ia/post01-capa-sujeito.png', x: 0, y: 0, w: 1080, h: 1350 },
       ],
     },
     // 2. LEITURA: contexto + lista com numeros grandes; a frase final e o destaque. Sem divisorias de tabela.
