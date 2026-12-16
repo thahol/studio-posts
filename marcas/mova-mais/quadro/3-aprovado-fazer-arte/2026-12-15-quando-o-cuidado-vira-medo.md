@@ -67,3 +67,4 @@ capa: posts/2026-12-15-quando-o-cuidado-vira-medo/arte/01.png
 - 2026-12-16: v5 capa com foto nova de dor lombar (post01-capa-lombar), circulo de vidro fosco verde com a headline, aro fino; slides 2 a 4 inalterados.
 - 2026-12-16: v6 capa com foto curvada (post01-capa-curvada): circulo verde atras, corpo recortado POR CIMA da headline (sobreposicao), marca em creme no canto inferior esquerdo.
 - 2026-12-16: v7 capa: foto descida (270 px), sans bold + serif italico no destaque, 'peso.' gigante por tras do corpo, paragrafo de contexto menor no topo, marca so como pilula @espacomovamais embaixo.
+- 2026-12-16: v8 refeita do zero apos releitura dos pareceres e das 17 referencias: Instrument Serif + Mulish leve, eixos comuns, palavra 'peso' tom sobre tom atras do corpo na capa, 4 arquetipos (capa, leitura, manifesto, encerramento), pilula @espacomovamais. Conferencia 0 erro/0 aviso.
