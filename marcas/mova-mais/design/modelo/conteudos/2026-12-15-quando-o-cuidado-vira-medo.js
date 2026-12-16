@@ -11,13 +11,18 @@ const onda = (cor, op, d, larg = 64) => ({
   tipo: 'bloco', camada: 'atras', nome: 'onda', x: 0, y: 0, w: 1080, h: 1350,
   html: `<svg class="mm-onda" width="1080" height="1350" viewBox="0 0 1080 1350"><path d="${d}" fill="none" stroke="${cor}" stroke-opacity="${op}" stroke-width="${larg}" stroke-linecap="round"/></svg>`,
 });
+// Foto de IA em sangria total, atras do texto (geradas pela Thais com os prompts de design/imagens/prompts/).
+const foto = (arq) => ({ tipo: 'imagem', arq: '../imagens/ia/' + arq, camada: 'atras', nome: 'foto', x: 0, y: 0, w: 1080, h: 1350 });
 const logo = (arq) => ({ tipo: 'imagem', arq, x: 430, y: 1215, w: 220 });
+// Logo no canto de baixo a esquerda (alinhado a margem de 80), para nao cair em cima do objeto da foto.
+const logoCanto = (arq) => ({ tipo: 'imagem', arq, x: 80, y: 1225, w: 190 });
 // Circulos de traco fino, grandes e cortados pela borda (Matriori, Luana Dutra). cs = [[cx, cy, r], ...]
 const circulos = (cor, op, cs) => ({
   tipo: 'bloco', camada: 'atras', nome: 'circulos', x: 0, y: 0, w: 1080, h: 1350,
   html: `<svg class="mm-circulos" width="1080" height="1350" viewBox="0 0 1080 1350">${cs.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${cor}" stroke-opacity="${op}" stroke-width="2"/>`).join('')}</svg>`,
 });
-const cab = (n) => ({ tipo: 'bloco', classe: 'mm-mic', x: 80, y: 80, w: 920, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
+const cab = (n, extra = '') => ({ tipo: 'bloco', classe: 'mm-mic' + extra, x: 80, y: 80, w: 920, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
+const cabEsq = (n) => ({ tipo: 'bloco', classe: 'mm-mic mm-mic-esq mm-sobre-foto', x: 80, y: 80, w: 920, html: `<span>@espacomovamais</span><span>${n} / 4</span>` });
 const bloco = (classe, html, x, y, w, extra = {}) => ({ tipo: 'bloco', classe, html, x, y, w, ...extra });
 
 window.CARROSSEL = {
@@ -32,13 +37,13 @@ window.CARROSSEL = {
   slides: [
     // 1. A CAPA EDITORIAL (foto de detalhe na metade de baixo quando chegar; metade de cima reservada ao texto).
     {
-      tipo: 'capa-editorial', tom: 'profundo',
+      tipo: 'capa-editorial', tom: 'claro',
       elementos: [
-        cab(1),
-        circulos('#b9c5a6', 0.4, [[880, 420, 560], [250, 1180, 480]]),
-        bloco('mm-ap', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 80, 180, 780, { css: 'font-size:31px' }),
-        bloco('mm-h', 'A crise passou, mas<br>até hoje você evita<br><i>carregar peso.</i>', 80, 360, 920, { css: 'font-size:100px' }),
-        logo(LOGO_CLARO),
+        foto('post01-capa-bola-pilates-tratada.png'),
+        cab(1, ' mm-sobre-foto'),
+        bloco('mm-ap mm-sobre-foto', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 80, 170, 780, { css: 'font-size:31px' }),
+        bloco('mm-h mm-sobre-foto', 'A crise passou, mas<br>até hoje você evita<br><i>carregar peso.</i>', 80, 345, 920, { css: 'font-size:96px' }),
+        logoCanto(LOGO_ESCURO),
       ],
     },
     // 2. B PAGINA TEXTUAL (claro, so tipografia): contexto e lista com fios finos.
@@ -64,13 +69,13 @@ window.CARROSSEL = {
     },
     // 4. F ENCERRAMENTO (fundo da capa; still life no alto quando chegar; texto na metade de baixo, composição invertida).
     {
-      tipo: 'capa-editorial', tom: 'profundo',
+      tipo: 'capa-editorial', tom: 'claro',
       elementos: [
-        cab(4),
-        circulos('#b9c5a6', 0.4, [[200, 420, 560], [830, 1180, 480]]),
-        bloco('mm-ap', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 80, 690, 800, { css: 'font-size:31px' }),
-        bloco('mm-h', 'podemos trabalhar<br><i>justamente essas</i><br><i>dificuldades</i> durante<br>a fisioterapia.', 90, 790, 920, { css: 'font-size:70px' }),
-        logo(LOGO_CLARO),
+        foto('post01-fecho-magic-circle.png'),
+        cabEsq(4),
+        bloco('mm-ap mm-sobre-foto', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 80, 690, 800, { css: 'font-size:31px' }),
+        bloco('mm-h mm-sobre-foto', 'podemos trabalhar<br><i>justamente essas</i><br><i>dificuldades</i> durante<br>a fisioterapia.', 90, 790, 920, { css: 'font-size:70px' }),
+        logoCanto(LOGO_ESCURO),
       ],
     },
   ],

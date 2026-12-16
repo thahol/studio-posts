@@ -7,20 +7,7 @@
   4
  ],
  "erros": [],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "slide": 1,
-   "id": "imagem-some-no-fundo",
-   "texto": "a borda de logo-claro-sobre-fundo-escuro some no fundo em 87% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
-  },
-  {
-   "nivel": "aviso",
-   "slide": 4,
-   "id": "imagem-some-no-fundo",
-   "texto": "a borda de logo-claro-sobre-fundo-escuro some no fundo em 87% do contorno: ponha sombra: true nesse cartão (a sombra da marca aparece nesse fundo)"
-  }
- ],
+ "avisos": [],
  "travessias": [],
  "medidas": [
   {
@@ -29,7 +16,7 @@
    "tipo": "capa-editorial",
    "editorial": true,
    "tema": "",
-   "tom": "profundo",
+   "tom": "claro",
    "infinito": false,
    "quadro": {
     "x": 0,
@@ -115,8 +102,8 @@
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 6.07,
-      "de": 53
+      "c": 5.57,
+      "de": 50
      }
     },
     {
@@ -164,8 +151,8 @@
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 6.52,
-      "de": 55
+      "c": 4.56,
+      "de": 44
      }
     },
     {
@@ -182,9 +169,9 @@
      "naCaixa": null,
      "caixa": {
       "x": 81,
-      "y": 189,
+      "y": 179,
       "x2": 856.3,
-      "y2": 306.8,
+      "y2": 296.8,
       "w": 775.3,
       "h": 117.8
      },
@@ -195,9 +182,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 82,
-        "y": 189,
+        "y": 179,
         "x2": 856.3,
-        "y2": 220,
+        "y2": 210,
         "w": 774.3,
         "h": 31
        }
@@ -208,9 +195,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 81,
-        "y": 232.4,
+        "y": 222.4,
         "x2": 823.9,
-        "y2": 263.4,
+        "y2": 253.4,
         "w": 742.9,
         "h": 31
        }
@@ -221,9 +208,9 @@
        "fonte": "MM Sans",
        "caixa": {
         "x": 82,
-        "y": 276.8,
+        "y": 266.8,
         "x2": 561.5,
-        "y2": 306.8,
+        "y2": 296.8,
         "w": 479.5,
         "h": 30
        }
@@ -232,15 +219,15 @@
      "margens": {
       "esquerda": 81,
       "direita": 223.7,
-      "cima": 189,
-      "baixo": 1043.2
+      "cima": 179,
+      "baixo": 1053.2
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 5.78,
-      "de": 51
+      "c": 4.92,
+      "de": 46
      }
     },
     {
@@ -248,7 +235,7 @@
      "papel": "texto",
      "classe": "ed-el",
      "texto": "A crise passou, mas / até hoje você evita / carregar peso.",
-     "tam": 100,
+     "tam": 96,
      "fonte": "MM Serif",
      "opacidade": 1,
      "desfoque": 0,
@@ -257,73 +244,135 @@
      "naCaixa": null,
      "caixa": {
       "x": 80,
-      "y": 376,
-      "x2": 956.3,
-      "y2": 688,
-      "w": 876.3,
-      "h": 312
+      "y": 360,
+      "x2": 921.9,
+      "y2": 660.5,
+      "w": 841.9,
+      "h": 300.5
      },
      "linhas": [
       {
        "texto": "A crise passou, mas",
-       "tam": 100,
+       "tam": 96,
        "fonte": "MM Serif",
        "caixa": {
         "x": 80,
-        "y": 376,
-        "x2": 956.3,
-        "y2": 476,
-        "w": 876.3,
-        "h": 100
+        "y": 360,
+        "x2": 921.9,
+        "y2": 457,
+        "w": 841.9,
+        "h": 97
        }
       },
       {
        "texto": "até hoje você evita",
-       "tam": 100,
+       "tam": 96,
        "fonte": "MM Serif",
        "caixa": {
-        "x": 85,
-        "y": 481,
-        "x2": 911.6,
-        "y2": 582,
-        "w": 826.6,
-        "h": 101
+        "x": 84,
+        "y": 460.8,
+        "x2": 878.4,
+        "y2": 558.8,
+        "w": 794.4,
+        "h": 98
        }
       },
       {
        "texto": "carregar peso.",
-       "tam": 100,
+       "tam": 96,
        "fonte": "MM Serif",
        "caixa": {
         "x": 84,
-        "y": 605,
-        "x2": 708.1,
-        "y2": 688,
-        "w": 624.1,
-        "h": 83
+        "y": 579.5,
+        "x2": 682.6,
+        "y2": 660.5,
+        "w": 598.6,
+        "h": 81
        }
       }
      ],
      "margens": {
       "esquerda": 80,
-      "direita": 123.7,
-      "cima": 376,
-      "baixo": 662
+      "direita": 158.1,
+      "cima": 360,
+      "baixo": 689.5
      },
      "visivel": true,
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 5.3,
-      "de": 49
+      "c": 4.03,
+      "de": 40
      }
     }
    ],
    "titulo": null,
    "elementos": [
     {
+     "id": "atras-1",
+     "arq": "post01-capa-bola-pilates-tratada",
+     "camada": "atras",
+     "z": null,
+     "zMapa": 0,
+     "blur": 0,
+     "op": 1,
+     "sat": null,
+     "luz": null,
+     "sombra": null,
+     "rastro": null,
+     "fundo": false,
+     "suave": false,
+     "vidro": false,
+     "contorno": false,
+     "escurece": false,
+     "mistura": null,
+     "caixaDeTexto": false,
+     "soEscala": false,
+     "naJanela": false,
+     "cartao": {
+      "cantos": [
+       [
+        0,
+        0
+       ],
+       [
+        1080,
+        0
+       ],
+       [
+        1080,
+        1350
+       ],
+       [
+        0,
+        1350
+       ]
+      ],
+      "raio": 0,
+      "sombra": false,
+      "contorno": false
+     },
+     "caixa": {
+      "x": 0,
+      "y": 0,
+      "x2": 1080,
+      "y2": 1350,
+      "w": 1080,
+      "h": 1350
+     },
+     "largura": 1080,
+     "altura": 1350,
+     "angulo": 0,
+     "natural": 1122,
+     "vetor": false,
+     "escala": 0.963,
+     "especie": "post",
+     "visivel": true,
+     "atravessa": null
+    },
+    {
      "id": "frente-1",
-     "arq": "logo-claro-sobre-fundo-escuro",
+     "arq": "logo-escuro-sobre-fundo-claro",
      "camada": "frente",
      "z": null,
      "zMapa": 0,
@@ -345,20 +394,20 @@
      "cartao": {
       "cantos": [
        [
-        430,
-        1215.1
+        80,
+        1224.9
        ],
        [
-        650,
-        1215.1
+        270,
+        1224.9
        ],
        [
-        650,
-        1306.1
+        270,
+        1303.9
        ],
        [
-        430,
-        1306.1
+        80,
+        1303.9
        ]
       ],
       "raio": 0,
@@ -366,20 +415,20 @@
       "contorno": false
      },
      "caixa": {
-      "x": 430,
-      "y": 1215,
-      "x2": 650,
-      "y2": 1306.2,
-      "w": 220,
-      "h": 91.2
+      "x": 80,
+      "y": 1225,
+      "x2": 270,
+      "y2": 1303.8,
+      "w": 190,
+      "h": 78.8
      },
-     "largura": 220,
-     "altura": 91,
+     "largura": 190,
+     "altura": 79,
      "angulo": 0,
      "natural": null,
      "vetor": true,
      "escala": null,
-     "especie": "forma-1hr2fja",
+     "especie": "forma-1btq3qg",
      "visivel": true,
      "atravessa": null
     }
@@ -1221,7 +1270,7 @@
    "tipo": "capa-editorial",
    "editorial": true,
    "tema": "",
-   "tom": "profundo",
+   "tom": "claro",
    "infinito": false,
    "quadro": {
     "x": 0,
@@ -1307,8 +1356,8 @@
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 6.07,
-      "de": 53
+      "c": 4.29,
+      "de": 43
      }
     },
     {
@@ -1324,9 +1373,9 @@
      "decorativo": false,
      "naCaixa": null,
      "caixa": {
-      "x": 939.3,
+      "x": 376,
       "y": 86,
-      "x2": 998.5,
+      "x2": 435.1,
       "y2": 109,
       "w": 59.1,
       "h": 23
@@ -1337,9 +1386,9 @@
        "tam": 27,
        "fonte": "MM Sans",
        "caixa": {
-        "x": 939.3,
+        "x": 376,
         "y": 86,
-        "x2": 998.5,
+        "x2": 435.1,
         "y2": 109,
         "w": 59.1,
         "h": 23
@@ -1347,8 +1396,8 @@
       }
      ],
      "margens": {
-      "esquerda": 939.3,
-      "direita": 81.5,
+      "esquerda": 376,
+      "direita": 644.9,
       "cima": 86,
       "baixo": 1241
      },
@@ -1356,8 +1405,8 @@
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 6.52,
-      "de": 55
+      "c": 3.99,
+      "de": 41
      }
     },
     {
@@ -1418,7 +1467,7 @@
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 5.04,
+      "c": 4.94,
       "de": 47
      }
     },
@@ -1506,16 +1555,78 @@
      "sobre": [],
      "cobertura": 0,
      "contraste": {
-      "c": 4.75,
-      "de": 46
+      "c": 3.57,
+      "de": 39
      }
     }
    ],
    "titulo": null,
    "elementos": [
     {
+     "id": "atras-1",
+     "arq": "post01-fecho-magic-circle",
+     "camada": "atras",
+     "z": null,
+     "zMapa": 0,
+     "blur": 0,
+     "op": 1,
+     "sat": null,
+     "luz": null,
+     "sombra": null,
+     "rastro": null,
+     "fundo": false,
+     "suave": false,
+     "vidro": false,
+     "contorno": false,
+     "escurece": false,
+     "mistura": null,
+     "caixaDeTexto": false,
+     "soEscala": false,
+     "naJanela": false,
+     "cartao": {
+      "cantos": [
+       [
+        0,
+        0
+       ],
+       [
+        1080,
+        0
+       ],
+       [
+        1080,
+        1350
+       ],
+       [
+        0,
+        1350
+       ]
+      ],
+      "raio": 0,
+      "sombra": false,
+      "contorno": false
+     },
+     "caixa": {
+      "x": 0,
+      "y": 0,
+      "x2": 1080,
+      "y2": 1350,
+      "w": 1080,
+      "h": 1350
+     },
+     "largura": 1080,
+     "altura": 1350,
+     "angulo": 0,
+     "natural": 1122,
+     "vetor": false,
+     "escala": 0.963,
+     "especie": "post",
+     "visivel": true,
+     "atravessa": null
+    },
+    {
      "id": "frente-1",
-     "arq": "logo-claro-sobre-fundo-escuro",
+     "arq": "logo-escuro-sobre-fundo-claro",
      "camada": "frente",
      "z": null,
      "zMapa": 0,
@@ -1537,20 +1648,20 @@
      "cartao": {
       "cantos": [
        [
-        430,
-        1215.1
+        80,
+        1224.9
        ],
        [
-        650,
-        1215.1
+        270,
+        1224.9
        ],
        [
-        650,
-        1306.1
+        270,
+        1303.9
        ],
        [
-        430,
-        1306.1
+        80,
+        1303.9
        ]
       ],
       "raio": 0,
@@ -1558,20 +1669,20 @@
       "contorno": false
      },
      "caixa": {
-      "x": 430,
-      "y": 1215,
-      "x2": 650,
-      "y2": 1306.2,
-      "w": 220,
-      "h": 91.2
+      "x": 80,
+      "y": 1225,
+      "x2": 270,
+      "y2": 1303.8,
+      "w": 190,
+      "h": 78.8
      },
-     "largura": 220,
-     "altura": 91,
+     "largura": 190,
+     "altura": 79,
      "angulo": 0,
      "natural": null,
      "vetor": true,
      "escala": null,
-     "especie": "forma-1hr2fja",
+     "especie": "forma-1btq3qg",
      "visivel": true,
      "atravessa": null
     }

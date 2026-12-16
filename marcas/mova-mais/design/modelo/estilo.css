@@ -164,3 +164,9 @@
 /* cabecalho editorial: @ e paginacao, pequeno, nas pontas */
 .mm-mic { display: flex; justify-content: space-between; font-family: 'MM Sans', sans-serif; font-weight: 600; font-size: 27px; letter-spacing: 0.05em; color: #b9c5a6; }
 .tom-claro .mm-mic, .tom-salvia .mm-mic { color: #33402c; }
+
+/* Texto sobre foto (post 01, capa e fecho): italico mais escuro para segurar o contraste no bege. */
+.tom-claro .mm-sobre-foto i { color: #3f4d31; }
+/* Cabecalho com a pagina colada no arroba (quando a foto ocupa o canto de cima a direita). */
+.mm-mic.mm-mic-esq { justify-content: flex-start; gap: 28px; }
+.tom-claro .mm-ap.mm-sobre-foto, .tom-claro .mm-mic.mm-sobre-foto { color: #26311f; }
