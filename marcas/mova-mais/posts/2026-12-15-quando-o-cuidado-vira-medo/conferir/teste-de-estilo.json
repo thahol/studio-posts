@@ -8,13 +8,15 @@
     "ref-05-pessoa-talyta.png"
   ],
   "resumo": {
-    "bate": 11,
-    "perto": 0,
-    "longe": 1,
+    "bate": 6,
+    "perto": 1,
+    "longe": 5,
     "nao_medi": 10
   },
   "ajustar_primeiro": [
-    "contraste"
+    "tom",
+    "margem_esquerda",
+    "niveis"
   ],
   "itens": [
     {
@@ -171,7 +173,7 @@
       "id": "tom",
       "prioridade": 1,
       "nome": "Tom (claro ou escuro)",
-      "capa": 56.8,
+      "capa": 28.3,
       "referencias": [
         52.5,
         42.8,
@@ -186,15 +188,15 @@
         63.9
       ],
       "mediana": 57.1,
-      "status": "bate",
-      "distancia": 0,
-      "frase": "Tom (claro ou escuro): bate (capa 56,8 de luz; suas referências 52,5 de luz a 63,9 de luz, sem a mais alta e a mais baixa)."
+      "status": "longe",
+      "distancia": 18.2,
+      "frase": "A capa está mais escura que as referências (capa 28,3 de luz; suas referências 52,5 de luz a 63,9 de luz, sem a mais alta e a mais baixa; 0 é preto e 100 é branco)."
     },
     {
       "id": "contraste",
       "prioridade": 5,
       "nome": "Contraste geral",
-      "capa": 10.6,
+      "capa": 7.8,
       "referencias": [
         67.5,
         72.5,
@@ -210,8 +212,8 @@
       ],
       "mediana": 72.5,
       "status": "longe",
-      "distancia": 48.9,
-      "frase": "A capa tem menos contraste que as referências (capa 10,6; suas referências 67,5 a 72,5, sem a mais alta e a mais baixa)."
+      "distancia": 51.7,
+      "frase": "A capa tem menos contraste que as referências (capa 7,8; suas referências 67,5 a 72,5, sem a mais alta e a mais baixa)."
     },
     {
       "id": "paleta",
@@ -234,7 +236,7 @@
       "id": "fundo",
       "prioridade": 2,
       "nome": "Cor de fundo",
-      "capa": "#8d9b6a",
+      "capa": "#3d4a35",
       "referencias": [
         "#8d9a6b",
         "#939293",
@@ -242,15 +244,15 @@
         "#8d9a6b",
         "#8d9a6b"
       ],
-      "distancia": 0.003545878515161097,
-      "status": "bate",
-      "frase": "Cor de fundo: bate (#8d9b6a)."
+      "distancia": 0.27290260534581107,
+      "status": "perto",
+      "frase": "O fundo da capa (#3d4a35) é diferente do fundo das referências (#8d9a6b, #939293, #f1f1f1, #8d9a6b, #8d9a6b)."
     },
     {
       "id": "margem_cima",
       "prioridade": 3,
       "nome": "Margem de cima do texto",
-      "capa": 23.7,
+      "capa": 15.6,
       "referencias": [
         28.1,
         39,
@@ -267,13 +269,13 @@
       "mediana": 16.8,
       "status": "bate",
       "distancia": 0,
-      "frase": "Margem de cima do texto: bate (capa 23,7%; suas referências 16,8% a 28,1%, sem a mais alta e a mais baixa)."
+      "frase": "Margem de cima do texto: bate (capa 15,6%; suas referências 16,8% a 28,1%, sem a mais alta e a mais baixa)."
     },
     {
       "id": "margem_baixo",
       "prioridade": 4,
       "nome": "Margem de baixo do texto",
-      "capa": 5.6,
+      "capa": 5.3,
       "referencias": [
         4.3,
         18.2,
@@ -290,13 +292,13 @@
       "mediana": 18.2,
       "status": "bate",
       "distancia": 0,
-      "frase": "Margem de baixo do texto: bate (capa 5,6%; suas referências 4,3% a 31,1%, sem a mais alta e a mais baixa)."
+      "frase": "Margem de baixo do texto: bate (capa 5,3%; suas referências 4,3% a 31,1%, sem a mais alta e a mais baixa)."
     },
     {
       "id": "margem_esquerda",
       "prioridade": 3,
       "nome": "Margem da esquerda do texto",
-      "capa": 10.1,
+      "capa": 0.8,
       "referencias": [
         9.9,
         12.3,
@@ -311,15 +313,15 @@
         10.7
       ],
       "mediana": 10,
-      "status": "bate",
-      "distancia": 0,
-      "frase": "Margem da esquerda do texto: bate (capa 10,1%; suas referências 9,9% a 10,7%, sem a mais alta e a mais baixa)."
+      "status": "longe",
+      "distancia": 7.6000000000000005,
+      "frase": "A margem da esquerda do texto está menor (texto mais perto da borda) que nas referências (capa 0,8%; suas referências 9,9% a 10,7%, sem a mais alta e a mais baixa)."
     },
     {
       "id": "margem_direita",
       "prioridade": 4,
       "nome": "Margem da direita do texto",
-      "capa": 18.8,
+      "capa": 15.5,
       "referencias": [
         8.2,
         24.2,
@@ -336,13 +338,13 @@
       "mediana": 11.8,
       "status": "bate",
       "distancia": 0,
-      "frase": "Margem da direita do texto: bate (capa 18,8%; suas referências 8,2% a 24,2%, sem a mais alta e a mais baixa)."
+      "frase": "Margem da direita do texto: bate (capa 15,5%; suas referências 8,2% a 24,2%, sem a mais alta e a mais baixa)."
     },
     {
       "id": "niveis",
       "prioridade": 4,
       "nome": "Níveis de tamanho de texto",
-      "capa": 2,
+      "capa": 4,
       "referencias": [
         3,
         4,
@@ -357,15 +359,15 @@
         3
       ],
       "mediana": 3,
-      "status": "bate",
-      "distancia": 0,
-      "frase": "Níveis de tamanho de texto: bate (capa 2,0; suas referências 2,0 a 3,0, sem a mais alta e a mais baixa)."
+      "status": "longe",
+      "distancia": 1,
+      "frase": "A capa tem mais tamanhos de texto diferentes que as referências (capa 4,0; suas referências 2,0 a 3,0, sem a mais alta e a mais baixa)."
     },
     {
       "id": "micro",
       "prioridade": 5,
       "nome": "Micro textos",
-      "capa": 1,
+      "capa": 7,
       "referencias": [
         0,
         1,
@@ -380,15 +382,15 @@
         0
       ],
       "mediana": 0,
-      "status": "bate",
-      "distancia": 0,
-      "frase": "Micro textos: bate (capa 1,0; suas referências 0,0 a 0,0, sem a mais alta e a mais baixa)."
+      "status": "longe",
+      "distancia": 6,
+      "frase": "A capa tem mais micro textos que as referências (capa 7,0; suas referências 0,0 a 0,0, sem a mais alta e a mais baixa)."
     },
     {
       "id": "grao",
       "prioridade": 4,
       "nome": "Grão",
-      "capa": 0.69,
+      "capa": 0.8,
       "referencias": [
         0.43,
         2.06,
@@ -405,13 +407,13 @@
       "mediana": 0.45,
       "status": "bate",
       "distancia": 0,
-      "frase": "Grão: bate (capa 0,7; suas referências 0,4 a 0,5, sem a mais alta e a mais baixa)."
+      "frase": "Grão: bate (capa 0,8; suas referências 0,4 a 0,5, sem a mais alta e a mais baixa)."
     },
     {
       "id": "vinheta",
       "prioridade": 5,
       "nome": "Vinheta (bordas mais escuras)",
-      "capa": 2.1,
+      "capa": 1.9,
       "referencias": [
         8.9,
         2,
@@ -428,7 +430,7 @@
       "mediana": 7.6,
       "status": "bate",
       "distancia": 0,
-      "frase": "Vinheta (bordas mais escuras): bate (capa 2,1 pontos; suas referências 2,0 pontos a 8,1 pontos, sem a mais alta e a mais baixa)."
+      "frase": "Vinheta (bordas mais escuras): bate (capa 1,9 pontos; suas referências 2,0 pontos a 8,1 pontos, sem a mais alta e a mais baixa)."
     }
   ]
 }

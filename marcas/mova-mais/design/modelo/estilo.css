@@ -127,3 +127,28 @@
 .mm-lista li { position: relative; padding-left: 38px; margin-bottom: 18px; }
 .mm-lista li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 14px; height: 14px; border-radius: 50%; background: var(--mm-verde-claro); }
 .mm-onda { position: absolute; inset: 0; pointer-events: none; }
+
+/* ===== LINGUAGEM EDITORIAL ELEGANTE (proposta 2026-12-16, estilo/visual-proposta-elegante.md) ===== */
+.slide.ed.tom-profundo {
+  --ed-fundo: #3a4733; --ed-fundo-luz: #44523b; --ed-fundo-borda: #2e3a28;
+  --ed-luz-x: 25%; --ed-luz-y: 80%;
+  --ed-palavra-cor: #b9c5a6; --ed-tinta: #b9c5a6; --ed-negrito-cor: #ffffff; --ed-titulo-cor: #b9c5a6;
+  --ed-tinta-suave: #a5b39a; --ed-divisor: rgba(255, 255, 255, 0.2);
+}
+/* headline: serifa regular, entrelinha compacta, itálico em UMA palavra-chave */
+.mm-h { font-family: 'MM Serif', serif; font-weight: 400; font-style: normal; line-height: 1.06; letter-spacing: -0.025em; color: #b9c5a6; }
+.mm-h i { font-style: italic; color: #ffffff; }
+.tom-claro .mm-h { color: #33402c; }
+.tom-claro .mm-h i { color: #5f7a4a; }
+/* apoio: Mulish leve, pequeno, subordinado */
+.mm-ap { font-family: 'MM Sans', sans-serif; font-weight: 400; line-height: 1.4; color: #b9c5a6; }
+.mm-ap b { font-weight: 700; color: #ffffff; }
+.tom-claro .mm-ap { color: #33402c; }
+.tom-claro .mm-ap b { color: #33402c; }
+/* lista: linhas finas entre os itens, sem caixa */
+.mm-fio { font-family: 'MM Sans', sans-serif; font-weight: 400; color: #33402c; line-height: 1.3; }
+.mm-fio p { margin: 0; padding: 22px 0; border-top: 2px solid rgba(51, 64, 44, 0.28); }
+.mm-fio p:last-child { border-bottom: 2px solid rgba(51, 64, 44, 0.28); }
+/* moldura fina (destaque de uma frase, como na Florence) */
+.mm-moldura { display: inline-block; border: 2px solid currentColor; padding: 4px 22px 8px; margin-top: 10px; }
+.mm-circulos { position: absolute; left: 0; top: 0; }

@@ -1,6 +1,6 @@
 // Post 01 do planejamento de dezembro: "Quando o cuidado vira medo". Carrossel de 4 páginas, copy aprovada pela Thaís
 // (marcas/mova-mais/conteudos/2026-12-planejamento-editorial.md). A arte não muda uma palavra do texto.
-// Estilo: KV de abril/2026 (ref-01 verde com texto serifado em itálico, ref-03 fundo gelo, ref-04 caixa verde escura
+// ESTILO EDITORIAL ELEGANTE (2026-12-16): tipografia + circulos finos, sem caixas. Antes: KV de abril/2026 (ref-01 verde com texto serifado em itálico, ref-03 fundo gelo, ref-04 caixa verde escura
 // de destaque, ref-02 fundo escuro) + a curva de onda dos fundos do KV. Sem foto neste primeiro teste: o carrossel é
 // só texto na copy; a foto entra quando a Thaís escolher uma no Drive.
 const LOGO_CLARO = 'logo-claro-sobre-fundo-escuro.svg';
@@ -11,7 +11,12 @@ const onda = (cor, op, d, larg = 64) => ({
   tipo: 'bloco', camada: 'atras', nome: 'onda', x: 0, y: 0, w: 1080, h: 1350,
   html: `<svg class="mm-onda" width="1080" height="1350" viewBox="0 0 1080 1350"><path d="${d}" fill="none" stroke="${cor}" stroke-opacity="${op}" stroke-width="${larg}" stroke-linecap="round"/></svg>`,
 });
-const logo = (arq) => ({ tipo: 'imagem', arq, x: 390, y: 1170, w: 300 });
+const logo = (arq) => ({ tipo: 'imagem', arq, x: 420, y: 1180, w: 240 });
+// Circulos de traco fino, grandes e cortados pela borda (Matriori, Luana Dutra). cs = [[cx, cy, r], ...]
+const circulos = (cor, op, cs) => ({
+  tipo: 'bloco', camada: 'atras', nome: 'circulos', x: 0, y: 0, w: 1080, h: 1350,
+  html: `<svg class="mm-circulos" width="1080" height="1350" viewBox="0 0 1080 1350">${cs.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${cor}" stroke-opacity="${op}" stroke-width="2"/>`).join('')}</svg>`,
+});
 const bloco = (classe, html, x, y, w, extra = {}) => ({ tipo: 'bloco', classe, html, x, y, w, ...extra });
 
 window.CARROSSEL = {
@@ -24,45 +29,44 @@ window.CARROSSEL = {
     'Parte do meu trabalho como fisioterapeuta é entender quais atividades o paciente deixou de realizar, por que deixou de realizá-las e o que podemos fazer para recuperá-las.',
   ].join('\n\n'),
   slides: [
-    // 1. CAPA, fundo verde (ref-01: verde + texto serifado em itálico, uma frase leve e outra forte). Eixo: tudo na
-    // margem esquerda de 107 px (a medida das referências). A onda cruza por trás, como nos fundos do KV.
+    // 1. CAPA (profundo): apoio pequeno em cima, headline grande, "carregar peso." em italico. Circulos finos cortados.
     {
-      tipo: 'capa-editorial',
+      tipo: 'capa-editorial', tom: 'profundo',
       elementos: [
-        onda('#a7b67f', 0.55, 'M-80 1180 C 150 900, 420 1180, 640 860 S 1000 380, 1180 560', 70),
-        bloco('mm-serif-leve', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 107, 250, 866, { css: 'font-size:50px' }),
-        bloco('mm-serif-forte mm-barra', 'A crise passou, mas<br>até hoje você evita<br>carregar peso.', 107, 710, 866, { css: 'font-size:68px' }),
+        circulos('#b9c5a6', 0.4, [[880, 420, 560], [250, 1180, 480]]),
+        bloco('mm-ap', 'Há alguns anos, você teve uma crise de dor lombar, foi ao médico e recebeu a orientação de evitar carregar peso enquanto estivesse com dor.', 107, 200, 760, { css: 'font-size:31px' }),
+        bloco('mm-h', 'A crise passou, mas<br>até hoje você evita<br><i>carregar peso.</i>', 107, 560, 866, { css: 'font-size:92px' }),
         logo(LOGO_CLARO),
       ],
     },
-    // 2. Fundo gelo (ref-03). A lista na caixa verde escura com sombra (ref-04); a conclusão com a barra vertical (ref-01).
+    // 2. (claro) intro em serifa, lista com fios finos, conclusao com "pelo resto da vida." em italico.
     {
       tipo: 'capa-editorial', tom: 'claro',
       elementos: [
-        onda('#a7b67f', 0.28, 'M1180 1120 C 900 1260, 700 980, 420 1100 S -60 1000, -100 760', 70),
-        bloco('mm-serif-forte', 'Talvez você também tenha recebido outras orientações ao longo da vida:', 107, 150, 866, { css: 'font-size:52px' }),
-        bloco('mm-caixa-escura', '<ul class="mm-lista"><li>Mantenha a coluna reta ao se abaixar.</li><li>Evite exercícios de impacto.</li><li>Procure o Pilates por ser<br>uma atividade sem impacto.</li></ul>', 107, 410, 866, { css: 'font-size:38px' }),
-        bloco('mm-texto mm-barra', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <b>pelo resto da vida.</b>', 107, 880, 866, { css: 'font-size:40px;color:#33402c' }),
+        circulos('#33402c', 0.2, [[1000, 1000, 520]]),
+        bloco('mm-h', 'Talvez você também tenha recebido <i>outras orientações</i> ao longo da vida:', 107, 130, 866, { css: 'font-size:58px' }),
+        bloco('mm-fio', '<p>Mantenha a coluna reta ao se abaixar.</p><p>Evite exercícios de impacto.</p><p>Procure o Pilates por ser uma atividade sem impacto.</p>', 107, 440, 866, { css: 'font-size:33px' }),
+        bloco('mm-h', 'Adaptações necessárias enquanto você sente dor não precisam e nem devem ser mantidas <i>pelo resto da vida.</i>', 107, 830, 866, { css: 'font-size:44px' }),
         logo(LOGO_ESCURO),
       ],
     },
-    // 3. Fundo escuro (ref-02). Texto branco: Mulish na ideia de apoio, serifa forte na ideia central.
+    // 3. (profundo) apoio pequeno e a ideia central grande, "tratamento." em italico.
     {
-      tipo: 'capa-editorial', tom: 'escuro',
+      tipo: 'capa-editorial', tom: 'profundo',
       elementos: [
-        onda('#a7b67f', 0.2, 'M1180 220 C 900 120, 760 520, 520 480 S 120 300, -120 520', 70),
-        bloco('mm-texto', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 107, 270, 866, { css: 'font-size:44px;color:#fff' }),
-        bloco('mm-serif-forte mm-barra-clara', 'Inclusive, os movimentos que você precisou evitar durante uma crise podem fazer parte<br>do seu tratamento.', 107, 650, 866, { css: 'font-size:56px;color:#fff' }),
+        circulos('#b9c5a6', 0.35, [[120, 300, 520], [1000, 1250, 440]]),
+        bloco('mm-ap', 'Conforme os sintomas melhoram e a sua capacidade física aumenta, essas orientações também precisam ser <b>reavaliadas.</b>', 107, 190, 780, { css: 'font-size:31px' }),
+        bloco('mm-h', 'Inclusive, os movimentos<br>que você precisou evitar<br>durante uma crise podem<br>fazer parte do <i>tratamento.</i>', 107, 520, 866, { css: 'font-size:64px' }),
         logo(LOGO_CLARO),
       ],
     },
-    // 4. FECHO no fundo verde da capa (fecha onde abriu): a frase leve e a caixa escura de destaque (ref-04).
+    // 4. FECHO no mesmo fundo da capa: apoio pequeno e a resposta em serifa grande.
     {
-      tipo: 'capa-editorial',
+      tipo: 'capa-editorial', tom: 'profundo',
       elementos: [
-        onda('#a7b67f', 0.5, 'M-80 1100 C 200 1280, 480 900, 720 1060 S 1040 760, 1180 900', 70),
-        bloco('mm-serif-leve', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 107, 300, 866, { css: 'font-size:52px' }),
-        bloco('mm-caixa-escura', '<b>podemos trabalhar<br>justamente essas dificuldades<br>durante a fisioterapia.</b>', 107, 640, 866, { css: 'font-size:50px;font-style:italic' }),
+        circulos('#b9c5a6', 0.4, [[880, 420, 560], [250, 1180, 480]]),
+        bloco('mm-ap', 'Se hoje você tem dificuldade para carregar peso, se abaixar ou realizar alguma atividade física,', 107, 230, 760, { css: 'font-size:31px' }),
+        bloco('mm-h', 'podemos trabalhar<br><i>justamente essas</i><br><i>dificuldades</i> durante<br>a fisioterapia.', 118, 520, 866, { css: 'font-size:74px' }),
         logo(LOGO_CLARO),
       ],
     },

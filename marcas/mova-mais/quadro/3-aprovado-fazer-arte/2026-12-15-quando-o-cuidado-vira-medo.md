@@ -56,3 +56,6 @@ capa: posts/2026-12-15-quando-o-cuidado-vira-medo/arte/01.png
 
 - 2026-12-15 16:20 · copy do item 01 recebida da Thaís (planejamento editorial, aprovada por ela) e card criado (coluna 3)
 - 2026-12-15 16:40 · arte feita pela skill design-alto-padrao com ficha provisória; aguardando olho da Thaís
+
+## Histórico (2026-12-16)
+- Arte refeita no estilo editorial elegante (proposta estilo/visual-proposta-elegante.md): fundo verde profundo, círculos finos, serifa regular com itálico em uma palavra, sem caixas e sem onda. Copy intacta. Conferência 0 erro (avisos só dos logos). Aguardando ajustes da Thaís.
